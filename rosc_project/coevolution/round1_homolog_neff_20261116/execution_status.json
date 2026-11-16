@@ -1,0 +1,100 @@
+{
+  "started_utc": "2026-11-16T00:50:13.424117+00:00",
+  "toolkit_source_hashes_verified": {
+    "./README.md": "2913cc872bcde5be23b0418ab7b9095c2bc56487fdb3278271d0ffb3a7e6c006",
+    "./RosC_BAM35932.1.fasta": "c450ac3bf2ff936e594e8b41175253b6b4cde70291434df6d77aad65bf413b25",
+    "./RosD_BAM35933.1.fasta": "c6f976b61138ee8254096dcf00bf220f9f1b1862d878e4c23565a4d8355e8331",
+    "./rosc_stage1.py": "1fc71c2d22a46db9ec83b81215663db9e2467123f5defac01f38e06eeb659c65",
+    "./tests/integration_mock.py": "a456e83e1d0aa02a31507ab22d3eade3cb743ec69e9bf596bb05fe095da4ee60",
+    "./tests/smoke.py": "01923297cc2ec37b8b20ade61b6749bbde97001295487735b03d76c164717d04"
+  },
+  "commands": [
+    {
+      "stage": "smoke_test",
+      "argv": [
+        "/usr/bin/python3",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_v1/RosC_Stage1_Toolkit/tests/smoke.py"
+      ],
+      "started_utc": "2026-11-16T00:50:13.424215+00:00",
+      "log": "logs/smoke_test.log",
+      "finished_utc": "2026-11-16T00:50:13.733498+00:00",
+      "returncode": 0
+    },
+    {
+      "stage": "integration_mock_test",
+      "argv": [
+        "/usr/bin/python3",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_v1/RosC_Stage1_Toolkit/tests/integration_mock.py"
+      ],
+      "started_utc": "2026-11-16T00:50:13.752669+00:00",
+      "log": "logs/integration_mock_test.log",
+      "finished_utc": "2026-11-16T00:50:14.632438+00:00",
+      "returncode": 0
+    },
+    {
+      "stage": "normalize",
+      "argv": [
+        "/usr/bin/python3",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_v1/RosC_Stage1_Toolkit/rosc_stage1.py",
+        "normalize",
+        "--rosc",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/data/raw/ncbi/BAM35932.1_RosC_Micromonospora_rosaria_IFO13697.fasta",
+        "--rosd",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/data/raw/ncbi/BAM35933.1_RosD_Micromonospora_rosaria_IFO13697.fasta",
+        "--inputs",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116/01_search/batch01_clusterednr_actinomycetota/RosC_batch01_complete.fasta",
+        "--out",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116/02_intake"
+      ],
+      "started_utc": "2026-11-16T00:50:14.646645+00:00",
+      "log": "logs/normalize.log",
+      "finished_utc": "2026-11-16T00:50:14.920759+00:00",
+      "returncode": 0
+    },
+    {
+      "stage": "screen",
+      "argv": [
+        "/usr/bin/python3",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_v1/RosC_Stage1_Toolkit/rosc_stage1.py",
+        "screen",
+        "--intake",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116/02_intake",
+        "--out",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116/02_intake/screen",
+        "--threads",
+        "4"
+      ],
+      "started_utc": "2026-11-16T00:50:14.932226+00:00",
+      "log": "logs/screen.log",
+      "finished_utc": "2026-11-16T00:50:15.804636+00:00",
+      "returncode": 0
+    },
+    {
+      "stage": "msa_neff",
+      "argv": [
+        "/usr/bin/python3",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_v1/RosC_Stage1_Toolkit/rosc_stage1.py",
+        "msa-neff",
+        "--fasta",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116/02_intake/screen/rosc_provisional_plus_ref.faa",
+        "--reference",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116/02_intake/rosc_ref.faa",
+        "--out",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116",
+        "--threads",
+        "4"
+      ],
+      "started_utc": "2026-11-16T00:50:15.814921+00:00",
+      "log": "logs/msa_neff.log",
+      "finished_utc": "2026-11-16T00:50:36.336895+00:00",
+      "returncode": 0
+    }
+  ],
+  "status": "COMPLETE_VALIDATED",
+  "stage_scope": "homolog_MSA_Neff_only",
+  "MIp_DCA_run": false,
+  "completed_utc": "2026-11-16T00:50:36.348514+00:00",
+  "finalized_utc": "2026-11-16T00:55:29.739921+00:00",
+  "independent_validation": "05_qc/independent_validation.json",
+  "biological_decision": "HOLD"
+}

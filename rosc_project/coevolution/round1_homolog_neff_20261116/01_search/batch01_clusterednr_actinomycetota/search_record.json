@@ -1,0 +1,58 @@
+{
+  "started_utc": "2026-11-16T00:46:52.496346+00:00",
+  "client_date": "2026-11-16",
+  "parameters": {
+    "CMD": "Put",
+    "PROGRAM": "blastp",
+    "DATABASE": "clustered_nr",
+    "QUERY": ">BAM35932.1 cytochrome P450 [Micromonospora rosaria]\nMTQTDNAPAPPLDLPKGADAQGLLDWFAYMREHWPVSWDENRQAWHVFNYRDYLTVTTNPLIFSSDFSPA\nFPVPPELALLMGPGTIGGIDPPRHGPMRKLVSQAFTPRRIAQMEARIETITADILRQVRDQERIDIAADL\nAYPLPVTVIADMLGIPNEDHEKFREWVDIILSNEGLEYPNLPDDFTETVGPAIAEWSEFLYAQIAEKRAR\nPQDDLMSGLLAVEVEGRKLTDEEVVNIVALLLTAGHISSATLLSNLFLVLEEHPEALAAVRADRSLVPGV\nVEETLRWRSPFNCIFRLLAQDTEIFGQPMRKGQMVIAWIASANRDTEVFTDPDTFDIRRESNKHLAFGYG\nIHHCLGAFLARQEAKVFLNQVLDEFSEFSIDHDGVEFYDPDQLTARRLPVQVVRG\n\n",
+    "ENTREZ_QUERY": "txid201174[ORGN]",
+    "EXPECT": "1e-20",
+    "HITLIST_SIZE": "250",
+    "MATRIX": "BLOSUM62",
+    "WORD_SIZE": "3",
+    "GAPCOSTS": "11 1",
+    "COMPOSITION_BASED_STATISTICS": "2",
+    "FILTER": "F",
+    "TOOL": "BEEP_RosC_stage1"
+  },
+  "endpoint": "https://blast.ncbi.nlm.nih.gov/Blast.cgi",
+  "query_file": "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/data/raw/ncbi/BAM35932.1_RosC_Micromonospora_rosaria_IFO13697.fasta",
+  "query_sha256": "b7f73543facc5c06b45e6761c693d92f13c97d34f151d4676c988d50f8305f6a",
+  "status": "COMPLETE",
+  "email_provided": false,
+  "RID": "FMMKXJ5W014",
+  "submitted_utc": "2026-11-16T00:46:53.848878+00:00",
+  "RTOE_seconds": 30,
+  "last_checked_utc": "2026-11-16T00:48:02.820186+00:00",
+  "server_messages": [
+    "Status=READY",
+    "ThereAreHits=yes"
+  ],
+  "retrieved_utc": "2026-11-16T00:48:21.911548+00:00",
+  "unique_hits": 250,
+  "returned_database": "clustered_nr",
+  "server_blast_version": "BLASTP 2.17.0+",
+  "database_statistics": {
+    "db-num": "582258031",
+    "db-len": "184760657546",
+    "hsp-len": "150",
+    "eff-space": "2628486707295",
+    "kappa": "0.041",
+    "lambda": "0.267",
+    "entropy": "0.14"
+  },
+  "returned_parameters": {
+    "matrix": "BLOSUM62",
+    "expect": "1e-20",
+    "gap-open": "11",
+    "gap-extend": "1",
+    "filter": "F",
+    "entrez-query": "txid201174[ORGN]",
+    "cbs": "2"
+  },
+  "result_sha256": "98f36b1b8b18c9a49e3dd45aa19185bb23e0f262d0748f3a2d1e019b53967ce0",
+  "complete_fasta_sha256": "b72a1105e65a501eccfde14eb4323551ed337663e4a1b226434a9213ce76e32a",
+  "complete_sequences": 250,
+  "completed_utc": "2026-11-16T00:49:28.264439+00:00"
+}

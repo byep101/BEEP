@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "verified_utc": "2026-11-16T00:48:02.445032+00:00",
+  "client_date": "2026-11-16",
+  "references": {
+    "RosC": {
+      "accession": "BAM35932.1",
+      "length": 405,
+      "analysis_id": "RosC_REF_BAM35932.1",
+      "sequence_sha256": "1df43df3a00b69e83096b7fb3fe59a8aa77966a8d4092b538e5408dbbb83c463",
+      "source_path": "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/data/raw/ncbi/BAM35932.1_RosC_Micromonospora_rosaria_IFO13697.fasta",
+      "source_sha256": "b7f73543facc5c06b45e6761c693d92f13c97d34f151d4676c988d50f8305f6a",
+      "source_genbank_sha256": "6a0ccb8f6326e80fe66a61d96051cdb1ef64e4d4a5d09c2cceab0fd2420c2633",
+      "cds_location": "[4632:5850](-)",
+      "matches_genbank_translation": true,
+      "matches_cds_translation": true,
+      "verified_residues": {
+        "107": "P",
+        "176": "L",
+        "248": "S",
+        "254": "S",
+        "277": "V",
+        "283": "E",
+        "286": "R",
+        "319": "I",
+        "354": "C"
+      }
+    },
+    "RosD": {
+      "accession": "BAM35933.1",
+      "length": 403,
+      "analysis_id": "RosD_CONTROL_BAM35933.1",
+      "sequence_sha256": "163565105cc0c8c789bc93fca45c7dfec1831d3cd148be311c0606e0bc600baa",
+      "source_path": "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/data/raw/ncbi/BAM35933.1_RosD_Micromonospora_rosaria_IFO13697.fasta",
+      "source_sha256": "42fee6f21477f7391b8056503563224c641af159b02373a89b13510d12f32fdb",
+      "source_genbank_sha256": "6a0ccb8f6326e80fe66a61d96051cdb1ef64e4d4a5d09c2cceab0fd2420c2633",
+      "cds_location": "[6472:7684](+)",
+      "matches_genbank_translation": true,
+      "matches_cds_translation": true
+    }
+  },
+  "environment": {
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "biopython": "1.79",
+    "mafft": "v7.490 (2021/Oct/30)",
+    "blastp": "blastp: 2.12.0+\n Package: blast 2.12.0, build Mar  8 2022 16:19:08",
+    "makeblastdb": "makeblastdb: 2.12.0+\n Package: blast 2.12.0, build Mar  8 2022 16:19:08"
+  },
+  "manual_sha256": "3866c6042751fdd40646a772faa763e1951633e17139a8851de5da8f0c5d81b9",
+  "source_split": "Reference: M. rosaria / AB740326.1. MIBiG: M. carbonacea / CP058322.1; not interchangeable.",
+  "observation_residues_not_hard_filters": [
+    107,
+    176,
+    248,
+    254,
+    277,
+    319
+  ]
+}

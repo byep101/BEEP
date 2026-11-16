@@ -1,0 +1,210 @@
+RosC 共进化分析 · 第一阶段操作手册
+Homolog 收集 → 双参考 QC → MSA → Neff → MIp/DCA 可行性判断
+文档版本
+研究范围
+形成日期
+v1.0 · BEEP / RosC
+仅进行 homolog、MSA 与 Neff；不运行 MIp/DCA
+2026年11月16日
+ 
+本阶段验收目标
+取得可追溯的 RosC 暂定同源序列池，排查 RosD 等旁系同源混入风险；构建 RosC 参考编号的 focus MSA，记录权重、Neff、Neff/L、motif QC，并做 GO / HOLD 判断。即使 Neff/L 超过 0.3，也不等于 RosC 同功能或直系同源已得到验证。
+ 
+01  起点：仓库已完成什么？
+GitHub 的 BEEP 仓库在 2026-11-16 更新了根目录 README / todo。TamI 第二轮（457×401，Neff≈190.20）已作为历史 benchmark；TxtC 2026-11-10 扩充结果属于 broad-P450 探索集，不能照搬其“大 Neff = 功能可靠”的推断。
+对象
+现有文件 / 应注意之处
+RosC 参考
+BAM35932.1；405 aa；源自 Micromonospora rosaria IFO 13697 的 AB740326.1
+RosD 阴性对照
+BAM35933.1；403 aa；在 AB740326.1 同一邻域，承担不同氧化步骤
+功能与结构
+P107、L176（突变/构象对照），S248（论文结构解释）；9VGM、9VGN、9VGO、9VGP、9VGQ
+BGC 出处差异
+MIBiG BGC0002086.3 对应 Micromonospora carbonacea / CP058322.1；不可直接等同于 RosC 的 M. rosaria / AB740326.1
+尚未建立
+rosc_project/ 中当前只有 raw 与 metadata，尚无共进化 run、RosC homolog MSA 或 Neff 结果
+ 
+02  关键规则（先读）
+参考编号固定使用 RosC BAM35932.1，分析 ID 写为 RosC_REF_BAM35932.1；不要使用 RosD、MIBiG 其他来源蛋白或某条 PDB 链冒充 reference。
+RosC 的三处 motif 初筛锚点为 E283、R286、C354。P107、L176、S248（以及项目记录的 S254、V277、I319）是观察位点，不应被设为“所有序列必须相同”的硬性保守阈值。
+序列相似度、motif 完整和 RosC>RosD 的比对分数只是初筛；系统发育、基因邻域/BGC 与实际功能支持仍需后续核对。
+冻结本阶段参数；新批次用新 run 名称保存。保留原始 FASTA / CSV 原样，不覆盖 TamI、TxtC 及 RosC raw。
+03  计划中的流程与产物
+阶段
+要做的事
+输出
+0. 核对
+确认 RosC/RosD source、参考长度与位置
+参考 FASTA、校验日志
+1. 检索
+ClusteredNR / Actinomycetota 小批量获取完整蛋白
+01_search/*.fasta、原始 CSV、RID
+2. 合并
+统一 accession；精确去重；保存 provenance
+02_intake/candidate_index.tsv
+3. 双参考 QC
+用本地 BLAST 分别比对 RosC、RosD；固定数值 QC
+02_intake/screen/screen_audit.tsv
+4. 构建 MSA
+MAFFT full MSA；按 RosC reference 投影
+03_msa/RosC_full_MSA.faa
+5. motif / prepare
+E283/R286/C354 检查、coverage、occupancy、focus 去重
+04_prepare/focus_cov70.faa、column_map.tsv
+6. Neff
+θ=0.8；共同观测≥0.7L；1/邻居数
+04_prepare/weights.txt；05_qc/Neff_QC_summary.json
+7. 判定
+Neff/L + paralog/BGC 证据分别审核
+GO / HOLD 决策与下一批搜索计划
+ 
+04  WSL：准备目录与程序
+建议在 WSL 的 Linux 文件系统中运行计算，GitHub 文件仍可从 Windows 读取。仓库实际路径须自行核对；以下以 ~/projects/BEEP 为例。如果本地已有 BEEP 工作树，直接设置 REPO，而不要重复克隆。
+mkdir -p "$HOME/projects" "$HOME/tools"# 仅在尚无本地工作树时执行：git clone https://github.com/byep101/BEEP.git "$HOME/projects/BEEP"REPO="$HOME/projects/BEEP"git -C "$REPO" status --shorttest -f "$REPO/rosc_project/metadata/core_bgc_p450_dataset_v0.1_RosC.csv"
+ 
+如果本地已存在更改，请先检查 git status，不要直接用 git pull 覆盖。确保已安装 WSL Ubuntu、Python 3.10+、MAFFT 和 BLAST+：
+python3 --versionmafft --versionblastp -versionmakeblastdb -version
+ 
+下载的 RosC_Stage1_Toolkit_v1.zip 解压至 WSL 的 ~/tools/RosC_Stage1_Toolkit。Windows 下载目录内的 ZIP 也可以用 unzip -d 复制到 Linux。
+KIT="$HOME/tools/RosC_Stage1_Toolkit"python3 "$KIT/tests/smoke.py"python3 "$KIT/tests/integration_mock.py"
+ 
+两项测试通过后，创建本次独立 run。不要复用已存在的 run 名称。
+RUN="$REPO/rosc_project/coevolution/round1_homolog_neff_20261116"mkdir -p "$RUN/01_search"RC="$REPO/rosc_project/data/raw/ncbi/BAM35932.1_RosC_Micromonospora_rosaria_IFO13697.fasta"RD="$REPO/rosc_project/data/raw/ncbi/BAM35933.1_RosD_Micromonospora_rosaria_IFO13697.fasta"test -s "$RC" && test -s "$RD"
+ 
+05  Step 1 · 建立 RosC homolog 候选池
+使用 NCBI Protein BLAST (https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE=Proteins) 以 BAM35932.1 为正向 query。先做 250 条的小批量检索，确认返回正常结果后再扩大；不要使用 RosD 作为 RosC 的正向扩充 query。
+参数
+第一批建议设置
+Protein query
+BAM35932.1，完整 405 aa
+Database
+ClusteredNR（或可正常返回的 RefSeq protein）
+Organism
+Actinomycetota；如仍资源超限，先缩到 Micromonosporaceae 再逐步扩大
+Algorithm
+blastp，默认矩阵与 gaps
+Expect
+1e-20
+Max target
+250，成功后考虑 500–1000；网页资源超限时不强行设 5000
+导出文件
+FASTA (complete sequence) + Hit Table (CSV)；同时保存 RID、日期、数据库、参数
+ 
+TamI 曾出现过的 CSV 字段错误
+此前 ClusteredNR 下载表的第 13 列实际为 ppos（percent positives），却曾被当成 qcovs。RosC 这一轮不从该列猜测 coverage；原始 CSV 只保留为来源审计，所有候选均重新通过本地 RosC BLAST 明确输出 pident / qcovs / ppos。
+ 
+下载后将两份原文件保留在 RUN/01_search，推荐命名如下：
+RosC_clusteredNR_batch01.fastaRosC_clusteredNR_batch01_hits.csv
+ 
+检查 FASTA 确实是完整 protein 序列（不是比对的 aligned segment）；记录文件的 SHA256。若网页仍出现 CPU limit 或 SIGXFSZ，减小分类群范围/单批结果数并使用 ClusteredNR，不把报错页面的 “No significant similarity” 当成零命中。
+sha256sum "$RUN/01_search/RosC_clusteredNR_batch01.fasta" \  "$RUN/01_search/RosC_clusteredNR_batch01_hits.csv" \  > "$RUN/01_search/SOURCE_SHA256SUMS.txt"grep -c "^>" "$RUN/01_search/RosC_clusteredNR_batch01.fasta"
+ 
+06  Step 2 · 合并、去重、计算真实 coverage
+运行配套脚本 normalize：输入完整 RosC reference、RosD 对照和各批次下载 FASTA，形成唯一候选集合。脚本保留 original accession、来源文件与序列 hash，并单独标注 exact RosD 和 reference 重复。
+python3 "$KIT/rosc_stage1.py" normalize \  --rosc "$RC" --rosd "$RD" \  --inputs "$RUN/01_search/RosC_clusteredNR_batch01.fasta" \  --out "$RUN/02_intake"
+ 
+再运行 screen：工具先建立本地 BLAST 蛋白库，然后分别使用 RosC 和 RosD 作为 query 计算所有候选的配对分数。屏蔽网页 CSV 的列语义歧义。
+python3 "$KIT/rosc_stage1.py" screen \  --intake "$RUN/02_intake" \  --out "$RUN/02_intake/screen" --threads 4cat "$RUN/02_intake/screen/screen_summary.json"
+ 
+固定规则
+含义
+25% ≤ identity ≤ 95%
+沿用 TamI 数值 intake 的第一轮探索区间；超出者保留来源记录，不等于非同源
+E-value ≤ 1e-20
+只检查 RosC 本地 BLAST 最佳 HSP
+qcovs ≥ 70%；best HSP span ≥ 70%
+两项都检查；真实 qcovs 单独计算，不使用 ppos
+长度比 0.75–1.25
+相对 RosC 405 aa（约 304–506 aa）
+非标准氨基酸 ≤ 1%
+X/B/Z/J/U/O 等计入；异常值记录在审计表
+RosC vs RosD bitscore
+RosC > RosD 5% 为暂定 RosC-preferred；差距小或 RosD 较高则单独待审
+ 
+这一步产生三个集合：① RosC-preferred 的暂定候选；② RosD-preferred/边界模糊待审；③ 数值 QC 不通过的审计记录。RosC-preferred 只是“更靠近 RosC”，并非已经确认同功能或 ortholog。
+07  Step 3 · MAFFT 与 RosC 参考位点 QC
+初筛通过的暂定 RosC 集合已经包含 reference。随后调用 MAFFT：≤200 条用 localpair + maxiterate1000；>200 条用 auto。所有 motif 与功能位点都按 BAM35932.1 序列编号投影。
+python3 "$KIT/rosc_stage1.py" msa-neff \  --fasta "$RUN/02_intake/screen/rosc_provisional_plus_ref.faa" \  --reference "$RUN/02_intake/rosc_ref.faa" \  --out "$RUN" --threads 4
+ 
+脚本将按下列顺序处理 MSA：① 确认 RosC reference 405 aa 未改变；② 只保留 RosC reference 非 gap 的 focus 列；③ 初筛序列覆盖≥70%；④ 逐条检查 E283/R286/C354；⑤ 根据 occupancy≥70% 保留位点；⑥ 在模型投影后精确去重；⑦ 重新计算权重。
+不要移植 TamI 的 anchor 坐标
+TamI E287/R290/C359 与 RosC E283/R286/C354 不是相同编号。RosC 已根据 BAM35932.1 reference 校验：P107、L176、S248、E283、R286、C354；它们的 retained/filtered 状态必须以 RosC 的 column_map.tsv 为准。
+ 
+MSA 附件中必须能找到 RosC reference 这一条；若过多序列被 motif/coverage 剔除，应先查看 exclusion_audit.tsv，可能是 RosD 或广义 P450 混入，不应通过降低阈值强行继续。
+08  Step 4 · Neff 的定义、计算与复核
+沿用 TamI 项目中明确的 sequence weighting：在 model focus alignment 上，两个序列共同观测的标准氨基酸位置不少于 0.7L，且这些位置上的 pairwise identity ≥0.8，就视为邻居。每条序列包含自身，wᵢ=1/n_neighborsᵢ，Neff=Σwᵢ，Neff/L=Neff÷L。
+这一加权方法可以纠正高度相似序列的过度计数，但不能弥补异功能 P450 混入造成的 family-scope 问题；与旧 TamI 数值不能直接作为酶间预测性能比较。
+cat "$RUN/05_qc/Neff_QC_summary.json"head -n 8 "$RUN/04_prepare/column_map.tsv"head -n 8 "$RUN/04_prepare/sequence_weights.tsv"wc -l "$RUN/04_prepare/weights.txt"sha256sum "$RUN/04_prepare/focus_cov70.faa"
+ 
+确认所有四个数字 N、L、Neff、Neff/L 都被写入同一份 JSON；weights.txt 的行数应等于 N，各权重为正且≤1；sum(weights) 应等于 Neff；E283/R286/C354 的 column_map 标记 retained。
+本工具包使用标准库朴素权重计算，单次限制为 N≤1500；更大的集合应切换经过交叉验证的加速实现，并在 run manifest 记录改动。不能悄悄将前 1500 条当成全体序列。
+09  是否进入 MIp/DCA：决策矩阵
+检查结果
+本轮结论
+后续动作
+Neff/L < 0.15
+低深度；HOLD
+保留 MSA/QC，优先检查家族范围与第二批代表 query，暂缓 DCA
+0.15 ≤ Neff/L < 0.30
+有所改善；HOLD / REVIEW
+增加分支多样性、复查 RosD/BGC 与位点 coverage，必要时探索性 MIp
+Neff/L ≥ 0.30，但 RosD/BGC 未审
+技术规划目标达到；仍 HOLD 生物学解释
+系统发育、基因邻域、旁系同源分群、alignment 重跑稳定性审查
+≥0.30 且同源群来源/系统发育可信
+CONDITIONAL GO
+冻结 curated MSA、weights、hash，再制定 MIp/DCA 参数与优化/空模型检验
+ 
+0.30 只是 BEEP 的预设规划阈值，不是公认的 DCA 正确性界限。不能因为 Neff 高就宣称有功能决定残基；即使低于该值，也可以合理停止并报告信息量限制。
+10  后续扩充策略：先丰富分支，不盲目堆数据
+若第一批通过的候选主要集中于某些 Micromonospora / Streptomyces 高度相似克隆，优先选择 RosC-preferred 暂定集不同分支的代表作为新 query；每批仍重新对 RosC 与 RosD 本地筛查。
+扩到更宽细菌 P450 时，保留 broad-P450 对照集与 RosC-focused 候选集两套数据，不能把 broad 集的高 Neff 直接转为 RosC 功能结论。
+下一阶段用 RosC 原始 BGC (AB740326.1) 的 rosC/rosD/rosAI 邻域审查，另将 MIBiG 的 CP058322.1 作为另一来源记录；对存在两个相似 P450 的 BGC 单独识别 paralogs。
+当同源群获得足够支持，再建立系统发育树、按 RosC reference 和 PDB 的显式映射研究 P107、L176、S248 周围网络。
+11  常见失败与停止条件
+现象
+排查与处理
+BLAST 网页 CPU limit / SIGXFSZ
+缩到 ClusteredNR + Actinomycetota / Micromonosporaceae、单批 250；保存 RID，不能把任务失败当无同源
+CSV 第13列究竟是什么？
+禁止猜测；原样归档 CSV，使用本地 blastp 的明确字段 qcovs 与 ppos
+BLAST+ / MAFFT not found
+在 WSL 重新检查 which blastp、which makeblastdb、which mafft；只在确认环境后安装
+SCREEN 后只有参考序列
+RosD 对照或 QC 过严/搜索偏差；查看 screen_audit.tsv，先复核，不以 reference 单序列运行 Neff
+anchor 不通过 / occupancy 不足
+检查是否 RosD-like、截短或对齐偏移；先看 column_map 与 exclusion_audit，不改 reference 序列
+输出目录已存在 / FileExistsError
+这是防覆盖机制；创建新的 run ID，不删除既有结果重跑
+N 很大但 Neff 很小
+重复克隆/低多样性；查看 neighbor_count 分布；不要只追求命中数量
+N 大且 Neff/L 很高
+仍需核查 RosC/RosD 及广义 P450 混杂；高 Neff 不是家族纯度或催化功能证明
+ 
+12  完成这一阶段时请提交哪些文件？
+发送以下文件即可进行下一轮共同审计：screen_summary.json、screen_audit.tsv、Neff_QC_summary.json、column_map.tsv、sequence_weights.tsv、exclusion_audit.tsv，以及保留参考序列的 MSA。原始数据与哈希 manifest 留在仓库对应 run 目录。
+文件路径（相对于 RUN）
+用途
+01_search/*.fasta / *_hits.csv
+原始检索输入与不可变来源证据
+02_intake/candidate_index.tsv
+原始 accession 与精确序列去重审计
+02_intake/screen/screen_audit.tsv
+RosC/RosD 逐条 BLAST、coverage 与功能未定状态
+03_msa/RosC_full_MSA.faa
+参考全长对齐
+04_prepare/focus_cov70.faa
+后续潜在共进化算法的冻结输入
+04_prepare/weights.txt、column_map.tsv
+有效样本数和 reference 编号一致性
+05_qc/Neff_QC_summary.json
+N/L/Neff/Neff/L、参数与输入 SHA256
+ 
+参考与核对入口
+项目依据：BEEP / README.md、todo.md、rosc_project/metadata/core_bgc_p450_dataset_v0.1_RosC.csv、rosc_project/data/raw/ncbi/AB740326.1_RosC_RosD_Micromonospora_rosaria_IFO13697.gb。
+GitHub 仓库：https://github.com/byep101/BEEP
+NCBI Protein BLAST：https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE=Proteins
+RosC 结构：https://www.rcsb.org/structure/9VGM
+RosC 文献：Iizaka et al., Applied Microbiology and Biotechnology (2025), DOI: 10.1007/s00253-025-13648-2。
+MAFFT 官方文档：https://mafft.cbrc.jp/alignment/software/ ; https://mafft.ddbj.nig.ac.jp/alignment/software/tips.html

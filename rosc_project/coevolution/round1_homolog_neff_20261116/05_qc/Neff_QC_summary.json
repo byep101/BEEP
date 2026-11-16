@@ -1,0 +1,61 @@
+{
+  "analysis_id": "round1_homolog_neff_20261116",
+  "generated_utc": "2026-11-16T00:50:36.300960+00:00",
+  "stage": "MSA Neff only",
+  "status": "depth_target_met_biology_unvalidated",
+  "reference_id": "RosC_REF_BAM35932.1",
+  "N": 250,
+  "L": 382,
+  "Neff": 136.1173853923854,
+  "Neff_over_L": 0.35632823401148006,
+  "planning_threshold_0_3": 0.3,
+  "theta": 0.8,
+  "minimum_jointly_observed_fraction": 0.7,
+  "self_included": true,
+  "weight_formula": "1 / number_of_neighbor_sequences",
+  "estimated_model_scope": "provisional RosC-preferred P450 sequences; NOT confirmed orthologs",
+  "reference_motif_anchors": {
+    "283": "E",
+    "286": "R",
+    "354": "C"
+  },
+  "benchmark_positions": {
+    "107": "P",
+    "176": "L",
+    "248": "S",
+    "254": "S",
+    "277": "V",
+    "319": "I"
+  },
+  "run_MI_or_DCA": false,
+  "mafft_command": [
+    "mafft",
+    "--auto",
+    "--thread",
+    "4",
+    "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116/02_intake/screen/rosc_provisional_plus_ref.faa"
+  ],
+  "qc": {
+    "full_msa_length": 697,
+    "initial_rows": 250,
+    "final_rows": 250,
+    "model_length": 382,
+    "RosC_positions": {
+      "283": "E",
+      "286": "R",
+      "354": "C",
+      "107": "P",
+      "176": "L",
+      "248": "S",
+      "254": "S",
+      "277": "V",
+      "319": "I"
+    }
+  },
+  "hashes": {
+    "03_msa/RosC_full_MSA.faa": "1e28fc7bfd8c95b3be6876bfac5a5326a4f8fada57d7493b1e09e1d86a3adfee",
+    "04_prepare/focus_cov70.faa": "a2d564d1d70202467660ea6e546d82ca500cc4a73cd3ac11851b63e1dff98cd7",
+    "04_prepare/column_map.tsv": "69120bd7d7ff22d7942ee6e63d2e7788e3525a1d2d55fd162ab0d24e22171788",
+    "04_prepare/weights.txt": "bf4ec28d350b8b443a16c9d1e88e4341bd62aa15a4314bcb437210bc984e0ad8"
+  }
+}
