@@ -4,17 +4,18 @@ BEEP (BGC-Heme Enzyme Evolution Project) は、生合成遺伝子クラスター
 
 本プロジェクトの目的は、BGC レベルの代謝経路情報、P450 配列の共進化シグナル、三次元構造情報、文献証拠を統合し、機能決定残基 Functional Determinant Residues (FDetR) を推定するための再利用可能な解析基盤を構築することである。
 
-最終更新日: 2026-10-20
+最終更新日: 2026-11-16
 
 ## 現在の進捗
 
 - データセット標準化 (TamI, TxtC, RosC, MpaDE_MpaD): v0.1 完了。
 - TamI 共進化解析 (round 2): MSA 拡張、Neff、MIp/APC、DCA まで完了（`tami_project/coevolution/`）。最終 MSA は 457 配列 × 401 位置、Neff=190.20、Neff/L=0.474。DCA は `MINIMUMSTEP` で未収束扱い。既知 Leu 位点 (101/244/295) は residue top20 外。詳細は `tami_project/coevolution/TamI_round2_supplemental_search_v1/README_FINAL.md`。
-- 次段階: TamI の構造マッピング (6XA2/6XA3)、TxtC 側の homolog 拡張と共進化解析、候補残基ランキング。
+- TxtC 共進化 round-one 拡張解析を 2026-11-10 に実行し、入力・QC・MIp/DCA・構造接触結果を `txtc_project/coevolution/round1_expanded_20261110/` に独立保存。これは broad-P450 の探索結果であり、TxtC-specific 結論ではなく、plmc も `MAXIMUMITERATION` で未収束扱い。
+- 次段階: RosC/RosD と MpaDE_MpaD のデータ出典・番号体系・domain 境界を確認したうえで、共進化解析の run 構造を各 project に整備する。TxtC は orthology/BGC context と DCA 最適化状態を再確認する。
 
 ## 現在の範囲
 
-benchmark データセットの標準化は v0.1 まで完了し、現在は TamI の共進化解析結果を構造・BGC 証拠と統合する段階にある。データ整理では、出典、ファイル、ハッシュ、配列対応、構造対応を追跡できるローカルデータパッケージを作成し、その後に MSA、MIp/DCA/EVcouplings、構造マッピング、候補残基ランキングへ進む。
+benchmark データセットの標準化は v0.1 まで完了し、TamI の拡張共進化解析と TxtC の探索的 round-one 解析を記録済み。今後は結果の限界を保ったまま構造・BGC 証拠との統合を進め、整備済みの RosC/RosD、MpaDE_MpaD の共進化解析へ展開する。各解析では出典、ファイル、ハッシュ、配列対応、構造対応を追跡できるデータパッケージを維持する。
 
 現在の core dataset v0.1 統合版に入っている benchmark 系は以下の通り。
 
@@ -27,7 +28,7 @@ benchmark データセットの標準化は v0.1 まで完了し、現在は Tam
 
 今後の候補系として、さらに thalianol、avenacin、ginkgolide などの比較進化系を想定している。
 
-統合版 master CSV は `metadata/core_bgc_p450_dataset_v0.1_master.csv` に置く。体系別の normalized row は `metadata/per_system/` に保存し、既存の `tami_project/` と `txtc_project/` の原始データパッケージは移動せず保持する。
+統合版 master CSV は `metadata/core_bgc_p450_dataset_v0.1_master.csv` に置く。体系別の normalized row は `metadata/per_system/` に保存し、各 `*_project/` の原始データパッケージは移動せず保持する。
 
 ## リポジトリ構成
 
@@ -42,14 +43,6 @@ BEEP/
     validation_checklist_master_v0.1.md
     per_system/
   tami_project/
-    data/
-      raw/
-      processed/
-    metadata/
-    literature_notes/
-    manuals/
-    reports/
-  tami_project/
     data/ metadata/ literature_notes/ manuals/ reports/
     coevolution/           # TamI 共進化解析（索引: coevolution/README.md）
       round1_pilot/        # round 1: 最小キット MIp pilot（pilot MSA/系統樹は metadata/msa/TamI 等）
@@ -57,8 +50,11 @@ BEEP/
         TamI_round2_manual_input/ ... TamI_round2_execution/
         TamI_round2_supplemental_search_v1/   # 最終結果
   txtc_project/
-    (同上)
-  rosc_project/, mpade_mpad_project/
+    data/ metadata/ literature_notes/ manuals/ reports/
+    coevolution/
+      round1_pilot/              # 8-sequence low-depth pipeline snapshot
+      round1_expanded_20261110/  # exploratory broad-P450 analysis, separate from the pilot
+  rosc_project/, mpade_mpad_project/ # normalized project skeletons for upcoming analyses
   config/, scripts/, tests/, reports/
   backup/
 ```
@@ -71,7 +67,7 @@ BEEP/
 - `literature_notes/`: 文献証拠、反応機構、benchmark residue の整理。
 - `manuals/`: データ整理の操作手順書。
 - `reports/`: 進捗報告、会議資料、解析レポート（TamI round 2 Neff レポートを含む）。
-- `coevolution/`: 共進化解析の入力・結果・実行スクリプト（現在は TamI のみ）。
+- `coevolution/`: 共進化解析を benchmark/round ごとに分けて保存する。pilot、拡張 run は並列に置き、`results/` の下に別の round を重ねない。
 
 ## データセットの状態
 
@@ -101,6 +97,8 @@ TamI は、residue-level coevolution が既知の機能部位や基質ポケッ�
 - Candidate mechanism residues: Q8VS75/PDB 番号系における Ser280, Thr385
 
 重要な注意点: AAW49320.1 と Q8VS75 はどちらも 395 aa だが、40 箇所でアミノ酸が異なる。Ser280 は Q8VS75/PDB 番号系では Ser だが、AAW49320.1 の同じ位置では Ala である。残基レベルで解釈する前に、`txtc_project/metadata/TxtC_AAW49320.1_vs_Q8VS75_sequence_mismatches_v0.1.csv` を参照する。
+
+TxtC 共進化の成果は `coevolution/round1_pilot/` (低深度の初期 pipeline snapshot) と `coevolution/round1_expanded_20261110/` (拡張探索 run) に分離する。後者は broad-P450 の探索解析であり、TxtC/TxtE paralog・BGC context の確認と plmc convergence review が完了するまでは TxtC-specific 結果として扱わない。
 
 ### RosC
 

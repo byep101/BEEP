@@ -1,13 +1,14 @@
 ﻿# BEEP To-Do
 
-最終更新日: 2026-10-20
+最終更新日: 2026-11-16
 
 ## Phase 0: リポジトリ整理
 
 - [x] 文字化けしていた root `README.md` を、読めるプロジェクト概要に置き換える。
 - [x] 文字化けしていた root `todo.md` を、現在の進捗に合わせたタスクリストに置き換える。
 - [x] root の主要 Markdown を日本語で統一する。
-- [ ] `concept.md` を今後どの粒度で維持するか決める。短い研究概要にするか、詳細な研究計画書にするかを選ぶ。
+- [x] `concept.md` を研究概要と作業仮説・直近方針をまとめるコンセプト文書として維持する。
+- [x] TxtC の 2026-11-10 拡張解析を `coevolution/round1_expanded_20261110/` に分離し、round-one pilot snapshot と混在しないようにする。
 - [x] root `metadata/` に core dataset v0.1 の master CSV と体系別 normalized row を追加する。
 
 ## Phase 1: Benchmark データセット基盤
@@ -35,9 +36,9 @@
 ## Phase 3: 次の Benchmark 系
 
 - [x] RosC/RosD の対象 BGC、protein IDs、PDB availability、文献証拠を確認し、master CSV に統合する。
-- [ ] `rosc_project` の初期構造を作成する。
+- [x] `rosc_project` の初期構造を作成する。
 - [x] MpaD、MpaE、MpaDE を一つの fusion/domain 比較体系として扱う方針を決め、master CSV に統合する。
-- [ ] `mpa_project` または `mpade_project` の初期構造を作成する。
+- [x] `mpade_mpad_project` の初期構造を作成する。
 - [x] 新規系ごとに、MIBiG、NCBI、PDB または literature の source URLs を master log に記録する。
 - [x] 新規系ごとに、metadata CSV、data collection log、validation checklist を共進化解析より前に作成する。
 
@@ -52,7 +53,8 @@
 - [x] TamI: 最初の軽量 baseline として MIp/APC を実行する。80,200 pair。2026-10-20。
 - [x] TamI: DCA (plmc) を実行する。80,200 pair。最適化状態は `MINIMUMSTEP`（未収束扱い、`scores_generated_optimization_review`）。2026-10-20。
 - [ ] TamI: DCA の最適化状態を構造マッピング・BGC 証拠と併せて再確認する。MIp/DCA の top20 重複は 4/20、top50 は 10/50。
-- [ ] TxtC: 拡張 homolog set の構築、Neff 算出、MIp/DCA を実行する（TamI と同じ手順を適用）。
+- [x] TxtC: 拡張 broad-P450 set で探索的 Neff/MIp/DCA と構造接触解析を実行し、run を独立保存する。TxtC orthology 未確認、plmc は `MAXIMUMITERATION` のため biological conclusion には使わない。
+- [ ] TxtC: TxtC/TxtE paralog と BGC context を確認した curated homolog set を作り、Neff/MIp/DCA を再実行する。現行 broad-P450 run は curated ortholog set の代替にしない。
 - [ ] TamI: 新規追加配列の TamI orthology と BGC 近傍を確認する（現状は P450 注釈、数値 QC、motif のみ）。
 - [x] pilot 解析コマンドと parameter を、再実行可能な script、config、IQ-TREE log に保存する。
 
@@ -72,6 +74,6 @@
 
 ## 現在の優先事項
 
-1. TamI: MSA/MIp/DCA は完了（`tami_project/coevolution/`）。次は 6XA2/6XA3 への構造マッピングと DCA 最適化状態の再確認。
-2. TxtC では Q8VS75/PDB numbering と AAW49320.1 BGC anchor の二列 mapping を維持して解析する。
-3. RosC と MpaDE_MpaD は、Issues_to_check に残した source split、chain ID、domain boundary を解消してから構造マッピングへ進める。
+1. RosC/RosD と MpaDE_MpaD の共進化開始前に、project metadata・source split・chain ID・domain boundary を再確認し、共通の run 構造で解析ディレクトリを作る。
+2. TxtC は `coevolution/round1_pilot/` と `coevolution/round1_expanded_20261110/` を分けて保持する。Q8VS75/PDB numbering と AAW49320.1 BGC anchor の対応を保ち、expanded broad-P450 run の限界を README に明記する。
+3. TamI: MSA/MIp/DCA は完了（`tami_project/coevolution/`）。次は 6XA2/6XA3 への構造マッピングと DCA 最適化状態の再確認。

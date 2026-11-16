@@ -79,10 +79,12 @@ FDetR_score =
 
 ## 直近の研究方針
 
-短期的には、TamI と TxtC を用いて、データ整理、配列検証、構造マッピング、候補残基整理の標準手順を固める。次に TamI の MSA/coevolution MVP を実行し、既知残基 Leu101、Leu244、Leu295 がどの程度回収されるかを確認する。
+短期的には、TamI と TxtC を用いて、データ整理、配列検証、構造マッピング、候補残基整理の標準手順を固める。TamI では MSA/MIp/DCA の初回解析が済んでいるが、DCA は未収束扱いで、既知残基 Leu101、Leu244、Leu295 も residue top20 外であるため、構造・BGC 証拠を含めて再評価する。
 
-TxtC では、Q8VS75/PDB 番号系と AAW49320.1/BGC 番号系の違いを明示的に扱い、Ser280/Thr385 のような candidate mechanism residues を過剰に benchmark residue として扱わないようにする。
+TxtC では、Q8VS75/PDB 番号系と AAW49320.1/BGC 番号系の違いを明示的に扱い、Ser280/Thr385 のような candidate mechanism residues を過剰に benchmark residue として扱わないようにする。2026-11-10 の拡張解析は Neff/L 閾値を満たした一方、broad-P450 集合であり TxtC orthology/BGC context は未検証、plmc は `MAXIMUMITERATION` のため、探索結果に限定して解釈する。
 
-中期的には、RosC/RosD と MpaD/MpaE/MpaDE を追加し、loop dynamics、多段階酸化、fusion enzyme interface など、TamI/TxtC だけでは見えにくい機能分化のパターンを比較する。
+共進化解析のファイルは体系ごとに管理し、pilot と拡張 run を別ディレクトリに置く。TxtC の拡張解析は `txtc_project/coevolution/round1_expanded_20261110/`、初期低深度 snapshot は `txtc_project/coevolution/round1_pilot/` に分離し、run を `round1_pilot/results/` の中へ重ねない。
+
+次段階では、整備済みの RosC/RosD と MpaD/MpaE/MpaDE dataset package を使い、source/numbering/domain-boundary の確認後に共進化解析を開始する。これにより loop dynamics、多段階酸化、fusion enzyme interface など、TamI/TxtC だけでは見えにくい機能分化パターンを比較する。
 
 最終的には、未知または未注釈 BGC 中の P450 に対して、根拠付きの候補機能残基リストと mutation-priority report を出力できる解析基盤を構築する。
