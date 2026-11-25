@@ -1,6 +1,6 @@
 ﻿# BEEP To-Do
 
-最終更新日: 2026-11-16
+最終更新日: 2026-11-25
 
 ## Phase 0: リポジトリ整理
 
@@ -57,6 +57,10 @@
 - [ ] TxtC: TxtC/TxtE paralog と BGC context を確認した curated homolog set を作り、Neff/MIp/DCA を再実行する。現行 broad-P450 run は curated ortholog set の代替にしない。
 - [ ] TamI: 新規追加配列の TamI orthology と BGC 近傍を確認する（現状は P450 注釈、数値 QC、motif のみ）。
 - [x] pilot 解析コマンドと parameter を、再実行可能な script、config、IQ-TREE log に保存する。
+- [x] RosC: 同一250配列の L-INS-i 再アラインメント、残基索引による FG loop 感度確認、診断用 Neff 再計算を完了する。L176 は 226/250 配列で対応が変化。
+- [x] RosC: 全249候補のゲノム位置を調査し、248候補の代表 CDS と翻訳を検証する。残る1候補は IPG の位置情報なしとして明記する。
+- [x] RosC: TylI を近縁機能対照として追加し、全候補の比較表と探索樹を保存する。RosC偏好12、TylI偏好87、境界150。自動的な機能認定は行わない。
+- [ ] RosC: KC207・ACA25 と他の macrolide 途径の完全な近傍比較を進め、curated family と FG loop 対応を確定してから最終 Neff/MIp/DCA を検討する。第2段階の正式樹状態は run レポートで追跡する。
 
 ## Phase 5: 構造マッピング
 
@@ -74,6 +78,6 @@
 
 ## 現在の優先事項
 
-1. RosC/RosD と MpaDE_MpaD の共進化開始前に、project metadata・source split・chain ID・domain boundary を再確認し、共通の run 構造で解析ディレクトリを作る。
+1. RosC は [第2段階レポート](rosc_project/coevolution/round2_alignment_phylogeny_20261124/README.md) の機能範囲・FG loop の未解決点を優先する。MpaDE_MpaD は共進化開始前に domain boundary を確認する。
 2. TxtC は `coevolution/round1_pilot/` と `coevolution/round1_expanded_20261110/` を分けて保持する。Q8VS75/PDB numbering と AAW49320.1 BGC anchor の対応を保ち、expanded broad-P450 run の限界を README に明記する。
 3. TamI: MSA/MIp/DCA は完了（`tami_project/coevolution/`）。次は 6XA2/6XA3 への構造マッピングと DCA 最適化状態の再確認。

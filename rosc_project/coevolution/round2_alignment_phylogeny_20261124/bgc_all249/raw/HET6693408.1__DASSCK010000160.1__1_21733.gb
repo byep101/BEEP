@@ -1,0 +1,649 @@
+LOCUS       DASSCK010000160        16517 bp    DNA     linear   ENV 31-JAN-2024
+DEFINITION  MAG TPA_asm: Pedococcus sp. isolate SMAG_U919 k141_12502, whole
+            genome sequence.
+ACCESSION   DASSCK010000160 DASSCK010000000
+VERSION     DASSCK010000160.1
+DBLINK      BioProject: PRJNA983538
+            BioSample: SAMN37963092
+            Sequence Read Archive: SRR25158430
+KEYWORDS    WGS; ENV; Metagenome Assembled Genome; MAG; Third Party Data; TPA;
+            TPA:assembly.
+SOURCE      Pedococcus sp. (soil metagenome)
+  ORGANISM  Pedococcus sp.
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes; Micrococcales;
+            Intrasporangiaceae; Pedococcus.
+REFERENCE   1  (bases 1 to 16517)
+  AUTHORS   Ma,B., Lu,C., Wang,Y., Yu,J., Zhao,K., Xue,R., Ren,H., Lv,X.,
+            Pan,R., Zhang,J., Zhu,Y. and Xu,J.
+  TITLE     A genomic catalogue of soil microbiomes boosts mining of
+            biodiversity and genetic resources
+  JOURNAL   Nat Commun 14 (1), 7318 (2023)
+   PUBMED   37951952
+  REMARK    Erratum:[Nat Commun. 2023 Dec 6;14(1):8079. PMID: 38057423]
+REFERENCE   2  (bases 1 to 16517)
+  AUTHORS   Caiyu,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (25-OCT-2023) Soil Science, Zhejiang University, Jianshe
+            Three Road 733, Hangzhou, Zhejiang 311200, China
+COMMENT     The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: Megahit v. 1.2.9; Metawrap v. 1.2.1
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: Not Applicable
+            Sequencing Technology  :: Illumina HiSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI
+            Annotation Date                   :: 01/10/2024 02:31:04
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.6
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 2,234
+            CDSs (total)                      :: 2,212
+            Genes (coding)                    :: 2,204
+            CDSs (with protein)               :: 2,204
+            Genes (RNA)                       :: 22
+            tRNAs                             :: 21
+            ncRNAs                            :: 1
+            Pseudo Genes (total)              :: 8
+            CDSs (without protein)            :: 8
+            Pseudo Genes (ambiguous residues) :: 0 of 8
+            Pseudo Genes (frameshifted)       :: 0 of 8
+            Pseudo Genes (incomplete)         :: 8 of 8
+            Pseudo Genes (internal stop)      :: 0 of 8
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..16517
+                     /organism="Pedococcus sp."
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="k141_12502"
+                     /isolate="SMAG_U919"
+                     /isolation_source="soil"
+                     /db_xref="taxon:2860345"
+                     /environmental_sample
+                     /geo_loc_name="China"
+                     /lat_lon="34.27472222 N 112.24 E"
+                     /metagenome_source="soil metagenome"
+                     /note="metagenomic"
+     gene            complement(<1..183)
+                     /locus_tag="VFG97_03820"
+     CDS             complement(<1..183)
+                     /locus_tag="VFG97_03820"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_018775492.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="Zn-dependent oxidoreductase, NADPH:quinone
+                     reductase"
+                     /protein_id="HET6693407.1"
+                     /translation="MKRVVVDHFGGPEVVRIVEDVDPRPGRGEVRVRVLASGVSFTDA
+                     QIRAGTYLGGPKPPFTP"
+     gene            405..1733
+                     /locus_tag="VFG97_03825"
+     CDS             405..1733
+                     /locus_tag="VFG97_03825"
+                     /inference="COORDINATES: protein motif:HMM:NF012296.4"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0004497 - monooxygenase activity [Evidence
+                     IEA];
+                     GO_function: GO:0005506 - iron ion binding [Evidence IEA];
+                     GO_function: GO:0016705 - oxidoreductase activity, acting
+                     on paired donors, with incorporation or reduction of
+                     molecular oxygen [Evidence IEA];
+                     GO_function: GO:0020037 - heme binding [Evidence IEA]"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="cytochrome P450"
+                     /protein_id="HET6693408.1"
+                     /translation="MSSTSPSRPVAADSGPVADRPDAAPRGSRPVLDDPAQPVLDWWQ
+                     AMLETDPVHQDEQGAWHVFRHADVSQVLADPATFSSDTSALLPDQEDLRLFSRGNIVN
+                     MDPPHHRQVRTLVNQAFTPRVVAGLEPRIVEVTTALLDRVRGRQGFDLVDALAYPLPV
+                     TVIAELLGVPARDMALFRSWADGLFSVQATDATVLPTEEQTAEVAPFVREMNDYLLQH
+                     IRHRRTHPADDLLGRLTTAGVQDRGRDAARHAGDGLTDPGLTEAGLTDEEIVGLAGVL
+                     LLAGHITTTALLGNAVLAFDRHPAAGAEVRGDRSLVPDAIEEVLRWRTPFPRLGRVTT
+                     RDAELAGAVIPARSIVVPWIGAANHDPRRFPDPERFDIHRSTQGQLAFGHGIHFCLGA
+                     PLARLEARVALNLLMDRYSTLAVDHAHVRYQNPWIMNSMLSLPVQVSSSS"
+     gene            1940..2908
+                     /locus_tag="VFG97_03830"
+     CDS             1940..2908
+                     /locus_tag="VFG97_03830"
+                     /inference="COORDINATES: protein motif:HMM:NF013862.4"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="patatin-like phospholipase family protein"
+                     /protein_id="HET6693409.1"
+                     /translation="MSGIGLVLGAGGVVGQAYHAGVLAMLEHDVGWDPRKADVIVGTS
+                     AGSITGALLRAGVPASELAAWTVRAPLSAEGGLLHRLVGADIPEFPPFRPLHALKRRP
+                     DLPGWEMLLHAAVRPRHFRPRVAALALIAPGEHDIVEQLGMLREVEGQSWPERDLWIC
+                     AVRRSDGRRIVFGRQGSPVAPLHLAIAGSCALPGYFAPVRIDHDSYIDGGAHSPTNAA
+                     ILRDLDLDLVVVVSPMSGPAGLPMDMYGASRWHAGRLARREVNALRRSGTDVVVFRPG
+                     RAEHEAMGNDLMARERVDQVVQQSFLGAGSYAARPEVRELLTGIPG"
+     gene            complement(3018..4682)
+                     /locus_tag="VFG97_03835"
+     CDS             complement(3018..4682)
+                     /locus_tag="VFG97_03835"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_005273985.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="catalase"
+                     /protein_id="HET6693410.1"
+                     /translation="MTDVERQDSKVGDDRPILTNRQGHPVYDNQNQRTVGARGPATLE
+                     NYQFLEKISHFDRERIPERVVHARGATAFGYFEAYGACGDQPIAQFTRAKLFQEKGKQ
+                     TDVALRFSTVAGGRDSSEVARDPRGFAVKFYTEDGNWDLVGNNLGVFFIRDAIKFPDF
+                     IHSQKPDPVNFFRQDPNRAFDFISQTPESMHMVTLVFSPRGIPANYRTQQGFGVNTYK
+                     WVNTAGETRLIKYHWLPKQGVKSLTAADAANIQANELGSATKDLYDAIAAGDYPEWEL
+                     HVQMMDDHEHPELDFDPLDDTKVWPEEQFPLHAVGRMVLDRAPENFFAENEQIAFGTG
+                     VLVDGLDFSDDKMLVGRTFSYSDTQRYRVGPNYLQLPVNQPKNAKVATNQRDGQMAYG
+                     VDLAPGANPHVNYEPSILGGPREAEHPAHDEQGPVIEGRLTRKRIPRTNDYQQAGERY
+                     LLSEQWEKDDLVANLVDALSQCDRAIQERMVWHFFLCEDELGQRVGDGLGLSADDVRH
+                     LPPLATQTLSEAEQERLSNLGKNGPRDVSGHVMTHCVPNERVTVER"
+     gene            complement(4693..5160)
+                     /locus_tag="VFG97_03840"
+     CDS             complement(4693..5160)
+                     /locus_tag="VFG97_03840"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_010849202.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0003700 - DNA-binding transcription factor
+                     activity [Evidence IEA];
+                     GO_process: GO:0006355 - regulation of DNA-templated
+                     transcription [Evidence IEA]"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="Fur family transcriptional regulator"
+                     /protein_id="HET6693411.1"
+                     /translation="MTTTAPDRLRATGLRVTRPRTAVLAVLDQAQARHEHLAVADVAG
+                     RARAVLGTVSTQAVYDCLEALADAGLARRIRPAGHPARYESRVGDNHHHLVCRACGAT
+                     VDVDCAIGAAPCLTPSSTNGFVVEEAEVVFWGLCPECLIPSGAVSPAVSSNPH"
+     gene            5233..5637
+                     /locus_tag="VFG97_03845"
+     CDS             5233..5637
+                     /locus_tag="VFG97_03845"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_006888964.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="ankyrin repeat domain-containing protein"
+                     /protein_id="HET6693412.1"
+                     /translation="MTDLTDDELAFLQGAFDLAREGQAAQLADHVDSGLPVNLTNSVG
+                     DTLLILAAYHSHPETVRALLERGADHARVNDRGQTALGAAVFRQSGEIVRALLDAGAD
+                     PDLGPRSAREVAAFFGLDEMTRQLDESGDHAP"
+     gene            5996..7021
+                     /locus_tag="VFG97_03850"
+     CDS             5996..7021
+                     /locus_tag="VFG97_03850"
+                     /inference="COORDINATES: ab initio
+                     prediction:GeneMarkS-2+"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: GeneMarkS-2+."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="HET6693413.1"
+                     /translation="MTSIVMDGGIAYLGGNFAKVRNPNGTWVNRTRLAAVNTSTCAVL
+                     PWAPSANAEVSALHVVGSTVYIGGTFTSVNSTARNRLAAVDAASGALKSFNPNMNNTV
+                     RAITSLDGRLFVGGEFSAAGGVTRKKLAAFDLQGGTLVSAWKPVASGKVTTLTPSPNG
+                     VRLYVGGSFTSLAGSSASPYLGAVSPSDGSLDKAFLPKPGWPLYVVAADSRGVYVGGG
+                     GSGGHFGIWELDGSKRRVYQTDGGVQAVAVDGDSVYAGGHFTNYCVGDTGSGSPFVCT
+                     NPLERRRLFEVSLSTGNLTSWAPKLNSAHGVWTTAIEPTTHDLWTGGDFTKVGSSSIS
+                     RLAVFPE"
+     gene            7239..8504
+                     /locus_tag="VFG97_03855"
+     CDS             7239..8504
+                     /locus_tag="VFG97_03855"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_018155583.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0022857 - transmembrane transporter
+                     activity [Evidence IEA];
+                     GO_process: GO:0055085 - transmembrane transport [Evidence
+                     IEA]"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="MFS transporter"
+                     /protein_id="HET6693414.1"
+                     /translation="MPIHGAVTASDHAIQRRTVTTLVGSQMLGGVGVSSGIAVGSLLA
+                     EEILGSPDLAGLGGTFQVLGSALIAIPMARIMAARGRRPGLGFGYLLGIAGALLLTVS
+                     GVLGSFTLLLAGSILFGGATAANNQARYAAADLAEERHRGRDLSVVVWATTIGAVLGP
+                     NLVGVAGSMARSLGVPALTGPFLFSLAGFVLAGTLLTLRLRPDPLLYARQRAQAQAEE
+                     PLQHHGSVVRGLRVALRTPPALLGLITVALGHAVMVSVMVMTPLHMHHGGAELRVIGL
+                     VISIHVLGMFAFSPLVGFAVDRFGARPVALVGSAVLVTAALLAAQAPTGWSAGLTVAL
+                     FLLGLGWSCTLVSGSTLIAGAVPVAERAGVQGASDLAMGLAAGGGGALAGVIVGRLGY
+                     DVLGLGAAVAAAVIAVTALVLRERESVSA"
+     gene            8583..12902
+                     /locus_tag="VFG97_03860"
+     CDS             8583..12902
+                     /locus_tag="VFG97_03860"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_013491727.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0004386 - helicase activity [Evidence
+                     IEA]"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="AAA domain-containing protein"
+                     /protein_id="HET6693415.1"
+                     /translation="MTPRPTDPALPHTGGATPDEAEHEPAPATRPAEGDPRADRVAAA
+                     VGVWQRHLVDLGGRNTLLWYRDLPSGTLDLTTAHPGGVAMLLAGRPTKLSDLVREPAA
+                     LDEARRRVRTIRAKTLELAEERGIAAGFIAIGMASWTVRGASRPPAAPVLLRSCVLKP
+                     TGAAQDDFSIDLGTDVELNPVLEHYLRSEQGLEIDTAALEDLSTAGNGFDPYPVYAAL
+                     GDLCSAIPEFSVTPRLVVGTFSYAKLPMVADLAAQGASLADHDVVAALAGDPGALRAV
+                     RAHVPDSPPNPDPSREHLILDADSTQQAAIDAVRSGAHLVIKGPPGTGKSQTIANLIA
+                     SLAGEGKRVLFVAEKRAAIDAVLTRLARVGLSDLVLDAYDGASNKRRLAQEFGAALER
+                     GSAAEDPDTAAVERTLVERRDRLVEHARALHEVRQPWGVSAHQAQEAIATLSARAHPP
+                     TSRVRVRGEQLAALSRQRVDELGGELAEAASLGAWSAGDTADPWFGARVATSEEAVRA
+                     QDIAGRLAHGGLKEVQESIDEVFAEATLPQADRVSDWGAVLDTVGRVRDTLEVFRPEV
+                     FDIPLGDLVAATGTREYREADGVALGWYARWRLRRQARGLLRPGAPPADLHAALLDAQ
+                     LQRQAWQQMAGAGGRPEIPVDLDRARAAYDTLADELTWLGERLAPTAAGGNLLSAELP
+                     GLQARMAELAARPERLAVIPRVLGTLDSLRAAGMGPLVDDLARRGIAPDDVQSELEFV
+                     WWTSLAEHLTVADAAYGAHDGDHLRRIAREYIDADHAHLAGTAQRVKAAAGRRLREVL
+                     ADHPEQESLVRAEAGKSRRHRPLRDLLPRAGETLTAIKPAWAMSPLVVASVLPPGRWF
+                     DVVIFDEASQIPPAQAISAISRAHQVVVAGDERQLPPTSFFTAAVDEESTPETDALTE
+                     GFESVLDVLAASLPTRRLSWHYRSLDERLVAFANQQMYDGGLITFPGTGTEPVVRLEP
+                     VEGAGVVQPGEEAIESTEAEVDRVVELVLEHARTRPQESLGVIALGIKHAHRIEEALR
+                     RALAGAEGLGRFFDEDHPERFFVKNLERVQGDERDAIILSIGYGKTPHGRVLHRFGPL
+                     NLEGGERRLNVAITRSRRRMTVVSSLVAADLDPSRLKARGAVMLRDFLAYAESSAAVL
+                     PLGAAGSDAETTVAGNQHRGAAGTTSRPGSGAPAGHDGSPAPLRAEFVRRLRDAGLVV
+                     HESYGTAQPIDIAVEDPKRPGRVLVAVETDGPRYAAMRSTRDRDRLRVEQLGRLGWEH
+                     VRVWSTDLFRDPARDVARVVAAATRASERAVAAQAAGGEPAAPAPAAPAPGAPAPGAP
+                     APGAPAASDPAASDTASAAPSSAEPGAASPDPDLNEEGQGLLDLGLWDTQTGGMSENP
+                     EGALRSEPDDVVRKRRLMRRRPKRPPEQTLDDTDRGWGEHSDQSEHDRWLQEQRPPHW
+                     GRD"
+     gene            complement(12993..13364)
+                     /gene="mscL"
+                     /locus_tag="VFG97_03865"
+     CDS             complement(12993..13364)
+                     /gene="mscL"
+                     /locus_tag="VFG97_03865"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_009777653.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0008381 - mechanosensitive monoatomic ion
+                     channel activity [Evidence IEA];
+                     GO_process: GO:0006810 - transport [Evidence IEA]"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="large conductance mechanosensitive channel
+                     protein MscL"
+                     /protein_id="HET6693416.1"
+                     /translation="MKGFRDFIMRGNLVEIAVAFVIGAAFATVVKTFTDMLLSILGKF
+                     GGNPDFTNYKPGGVPVGAFMTALVAFVIVAAVVYFFVVKPYEAARARFVRTEEDAAPD
+                     ENVVVLKEIRDLLAGRPSGSV"
+     gene            complement(13456..14118)
+                     /locus_tag="VFG97_03870"
+     CDS             complement(13456..14118)
+                     /locus_tag="VFG97_03870"
+                     /inference="COORDINATES: protein motif:HMM:NF020250.4"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="SAF domain-containing protein"
+                     /protein_id="HET6693417.1"
+                     /translation="MQQVGNGVFGRGRRGAWRRDVARRVVAAGLAAGAVLGCLAVARA
+                     PEGGEKVTVVVAARSLPAGHQLSPGDLAVQQRPAAYAPTGPLSSSADLLGRRLAGPVQ
+                     QGEGLTRARVLGAGLLDGRPGSEVAAHITVTDPGAAAMVQSGDEVDVLSSTGEVLARA
+                     AVVLAVDPGGEAAGALGPTLTPMGSGLVVAVTAVVAVRLAAAPADETGSRAVTVVLSP
+                     RH"
+     gene            complement(14143..14982)
+                     /locus_tag="VFG97_03875"
+     CDS             complement(14143..14982)
+                     /locus_tag="VFG97_03875"
+                     /EC_number="2.4.2.28"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_020144993.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0017061 - S-methyl-5-thioadenosine
+                     phosphorylase activity [Evidence IEA];
+                     GO_process: GO:0009116 - nucleoside metabolic process
+                     [Evidence IEA]"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="S-methyl-5'-thioadenosine phosphorylase"
+                     /protein_id="HET6693418.1"
+                     /translation="MTDAPSARADLGVIGGSGFYEFLTDAERVTVDTPFGPPSDDVVV
+                     GDLEGRRVAFLARHGQGHRFQPHRVNYRANLWALRSVGVRQVLSPCAVGSLKPEFGPG
+                     VIVVPDQVVDRTWGREHTVYAAEGPVVHVAFADPFCPRGRTVALEAARGAGKEAVDGG
+                     TLVVVNGPRFSSKAESLSHQQAGWSIVGMTAMPEAAIARELAICFTTIALVTDHDAGV
+                     AGHESVTHEEVLRVFAQNVEGLKSVLRSALAAMPGSEADDVATCPCRRALDGITLPMA
+                     LPG"
+     gene            complement(15089..15373)
+                     /locus_tag="VFG97_03880"
+     CDS             complement(15089..15373)
+                     /locus_tag="VFG97_03880"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_009777658.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="FmdB family zinc ribbon protein"
+                     /protein_id="HET6693419.1"
+                     /translation="MPTYAYACTACDHRFEIFQSFSEDSLSACPACDGRLRKLFNAVG
+                     VVFKGGGFYRTDSRSGSSSSSVPATSGGDSGSSKTPAATSSSSTSDGSAA"
+     gene            complement(15511..>16517)
+                     /locus_tag="VFG97_03885"
+     CDS             complement(15511..>16517)
+                     /locus_tag="VFG97_03885"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_020144991.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_component: GO:0016020 - membrane [Evidence IEA];
+                     GO_function: GO:0008324 - monoatomic cation transmembrane
+                     transporter activity [Evidence IEA];
+                     GO_process: GO:0006813 - potassium ion transport [Evidence
+                     IEA]"
+                     /codon_start=3
+                     /transl_table=11
+                     /product="potassium/proton antiporter"
+                     /protein_id="HET6693420.1"
+                     /translation="VILVTALAAASADPAHTPAWWVLGWHAALELAGGSLIGLAIGWA
+                     GGQFMRRAASGSSGLFSIGVLSLTVLAYAAAASVHTSGFIACYLAALVLGNMRLPHRS
+                     AVTAFATSMGWFAQIGLFVLLGLLASPSTLDEQVLPAVVIGLVLLLLARPLSVLVSTT
+                     PFRVPWRDQAFLSWAGLRGAVPVVLATVPLTVGAPDVGWIFDLVFVLVVIFTLVQGPT
+                     LPWVARQLRVADTYQALDLAVESTPLEELDAELIQVAVGPASRLHGVEVFELRLPQGA
+                     NVTLVVRGGSGFVPAPNTTIRRGDQLLIVATSETKRRVERRVRAVSQSGRLAGWRNEA
+                     "
+ORIGIN      
+        1 gggcgtgaac ggcggcttcg gcccaccgag gtatgtgccc gcgcgtatct gcgcgtcggt
+       61 gaaggagacc ccggaagcca gaaccctgac gcggacctcg ccccgacccg gccggggatc
+      121 gacgtcctcc acgatcctca cgacctcggg cccgccaaag tggtcgacga ccacacgctt
+      181 catgagccca acctacgcag gcggcagcgt cggggcagag tctttcgact cgcccggcag
+      241 gggcgttcga cccgccgtcg cgcggctgtc ccggggcgcc ggacgcttcg gctctaccga
+      301 ccgtaggagg tggccgccac ctgttcagcc ccctgaccgc ggcgcacact ggagtggaca
+      361 ccggcgcagg tggttgcccg tttctcccgg cgaaggtcgt tgccatgagc agtacatccc
+      421 cgtcccggcc cgtggccgcc gactccggcc cagtggccga caggccagac gcggcgcccc
+      481 ggggctcccg cccggtgctc gacgaccctg cccagccggt gctggactgg tggcaggcca
+      541 tgctcgagac cgatccggtg caccaggacg agcagggcgc ctggcacgtg ttccggcacg
+      601 cggacgtgtc acaggtcctc gctgaccctg ccacgttctc ctccgacacc agcgcgctgc
+      661 ttcccgacca ggaggatctg aggctcttct cgcgcggcaa catcgtgaac atggacccgc
+      721 cacaccaccg tcaggtccgg actctggtca accaggcctt cacgccacgc gtggtcgccg
+      781 gtctggagcc tcgcatcgtc gaggtcacga cagcgttgct ggaccgggtg cgggggcggc
+      841 agggcttcga cctcgtcgac gccctcgcgt accccctgcc ggtgactgtc atcgccgagc
+      901 tgctgggtgt cccagcgcgg gacatggcgc tgttccgttc atgggcggat ggactcttct
+      961 ccgtccaggc cacggatgcc accgtgctgc cgaccgagga gcagaccgcc gaggtcgccc
+     1021 ccttcgtccg cgagatgaac gactacctgc tgcaacacat ccggcatcgg cggacgcacc
+     1081 cggccgacga cctcctcggc cggctcacga cagcgggggt gcaggacagg ggtcgcgacg
+     1141 ctgctcgcca cgctggcgac ggtctcaccg acccgggcct gactgaggcg gggctgaccg
+     1201 acgaggagat cgtgggactg gccggggtgc tgctgctggc cggccacatc accacgaccg
+     1261 cgctgctcgg caacgcggtg ctggccttcg accggcaccc ggcggccggc gccgaggtgc
+     1321 ggggcgaccg ttcgctggtc ccggacgcca tcgaggaggt gctgcgctgg cgcacgccgt
+     1381 tcccccgcct cggccgggtg accacgcggg acgccgagct ggcaggcgcg gtcatcccgg
+     1441 cacggtcgat cgtggtgccc tggatcgggg cggccaacca cgacccgcgc cggttccccg
+     1501 accccgagcg gttcgacatc catcgcagca cccagggaca gctcgccttc gggcacggca
+     1561 tccacttctg cctcggcgct ccgctggccc ggctggaggc gagggtcgcg ctgaacctgc
+     1621 tgatggaccg gtacagcacg ctggccgtgg accatgcgca cgtgcgctac cagaacccct
+     1681 ggatcatgaa ctcgatgctg agcctgccgg tgcaggtgtc cagctcctcc tgacgcaggc
+     1741 gggcgccccg gtgcgctccg cccggccacg gcggccggca ggggtcttgg ggcggccggc
+     1801 aggggtcttg ggcgggccgg cagggtgcct tcggccgggc ccctcggcgc gtgttcgggc
+     1861 gccgcgtacc acgcagccgt gcggcagccg tgcacgtcgg ccctatcgcc gaagcgggtc
+     1921 gcgggccatg atcgagccca tgagcggcat tgggctcgtc ctcggcgcgg gcggggtcgt
+     1981 cggccaggcg taccacgcgg gcgtcctcgc gatgctcgag cacgacgtcg gctgggaccc
+     2041 gcggaaagcc gatgtgatcg tggggacctc cgccgggtcg atcaccggcg ccctgctgcg
+     2101 cgccggcgtt cccgcctcgg aactggctgc ctggacggtt cgagccccgc tgtccgccga
+     2161 aggcggactc ctccaccggc ttgtgggcgc agacatcccg gagttcccgc cgttccgccc
+     2221 gctgcacgcc ctcaagcgtc gaccagatct gccgggctgg gagatgctcc tccacgcggc
+     2281 tgtccgtccg cggcacttcc gcccccgggt ggccgcgctc gccctcatcg cccccgggga
+     2341 gcacgacatc gtcgagcagc tggggatgct gcgtgaggtc gaggggcagt cgtggcccga
+     2401 gcgcgacctc tggatctgcg cggtccgccg gagtgacggc aggcggatcg tcttcggtcg
+     2461 gcaggggagc ccggtcgccc cgctgcacct cgccatcgca gggtcgtgtg cgcttcccgg
+     2521 ctacttcgcc ccggtgcgaa tcgatcacga cagctacatc gacggaggcg ctcactcacc
+     2581 cacgaacgca gcgatcctgc gtgacctcga cctggacctc gtcgtcgtgg tctctccgat
+     2641 gtccggcccc gcaggtcttc cgatggacat gtacggcgcg tcccggtggc acgccggccg
+     2701 tctggcccgg cgcgaggtca atgctctgcg gaggagcggc accgacgtgg tcgtcttccg
+     2761 gccgggacgc gcggagcacg aggcgatggg caacgacctc atggctcggg agcgcgtgga
+     2821 ccaggtcgtc cagcagtctt tcctcggcgc cggctcctac gccgcgagac cggaggtccg
+     2881 tgagctcctg accggcattc ccggctagcg aagcccggaa ccgtcgcggc cggccggcca
+     2941 tggagtgccc gaagagtgac ggaagggccg gcccggtgct cccgggccgg cccctccgtg
+     3001 ccgtgcgctg ctgcgggtca gcgctcgaca gtgacccgct cgttgggcac gcagtgcgtc
+     3061 atcacgtgcc cgctgacatc gcgcgggccg ttcttgccga ggttggacag ccgctcctgc
+     3121 tcggcctcgc tcagcgtctg ggtcgccagc ggcgggaggt ggcggacgtc gtcagcggag
+     3181 aggccgaggc cgtcgcccac acgctggccg agctcgtcct cgcacaggaa gaagtgccag
+     3241 accatgcgct cctggatcgc ccggtcgcac tggctcaggg cgtcgaccag gttggcgacc
+     3301 aggtcgtcct tctcccactg ctccgacagc aggtagcgct cgccggcctg ctggtagtcg
+     3361 ttggtccggg ggatgcgctt gcgggtcagc cggccctcga tgaccgggcc ctgctcgtcg
+     3421 tgtgccgggt gctccgcctc gcgcggcccg ccgaggatcg acggctcgta gttgacgtgc
+     3481 gggttggcgc ccggcgcgag gtcgaccccg taggccatct ggccgtcgcg ctggttcgtg
+     3541 gcgaccttgg cgttcttcgg ctggttcacc ggcagctgca ggtagttcgg cccgacgcgg
+     3601 tagcgctggg tgtcgctgta ggagaacgtg cggccgacca gcatcttgtc gtcggagaag
+     3661 tccaggccgt cgaccagcac gcctgtgccg aaggcgatct gctcgttctc ggcgaagaag
+     3721 ttctccggcg cgcggtcgag gaccatccgg cccacggcgt gcagcgggaa ctgctcctcg
+     3781 ggccacacct tcgtgtcgtc cagcgggtcg aagtcgagct cggggtgctc gtggtcgtcc
+     3841 atcatctgca cgtgcagctc ccactcgggg tagtcgccgg cggcgatggc gtcgtagagg
+     3901 tccttggtcg ccgagccgag ctcgttggcc tggatgttcg cggcgtccgc ggcagtcagc
+     3961 gacttcacgc cctgcttcgg gagccagtgg tacttgatga gcctcgtctc gccggcggtg
+     4021 ttgacccact tgtaggtgtt gaccccgaag ccctgctggg tgcggtagtt ggccgggatg
+     4081 ccccgcgggc tgaacaccag cgtcaccatg tgcatcgact cgggcgtctg gctgatgaag
+     4141 tcgaacgcgc ggttcgggtc ctgtcggaag aagttcaccg ggtccggctt ctgcgagtgg
+     4201 atgaagtcgg ggaatttgat ggcatcacgg atgaagaaga cgccgaggtt gttgccgacg
+     4261 aggtcccagt tgccgtcctc ggtgtagaac ttgacggcga agccgcgggg gtcgcgggcg
+     4321 acctcggagg agtcgcggcc gccggcgacg gtggagaacc ggagcgcgac atcagtttgc
+     4381 ttgcccttct cctggaacag cttggcgcgg gtgaactgtg cgatcggctg gtcgccgcac
+     4441 gccccgtagg cctcgaagta gccgaatgcc gtggcgccac gtgcgtggac gacgcgctcg
+     4501 gggatgcgct cgcggtcgaa gtggctgatc ttctcgagga actggtagtt ctcgagcgtg
+     4561 gccgggcctc gggcgccgac cgtgcgctgg ttctggttgt cgtagaccgg gtgtccctgc
+     4621 ctgttggtca ggatcggccg gtcgtcgccg accttggagt cctggcgttc cacgtctgtc
+     4681 atgggtttcc tctcagtggg ggttgctgct gacggcgggg gagaccgcgc ccgaagggat
+     4741 gaggcactcc gggcacagcc cccagaagac gacctcggcc tcctcgacga cgaagccgtt
+     4801 cgtggaggac ggggtcaggc agggggctgc gccgatggcg cagtccacgt cgacggtggc
+     4861 gccgcatgca cggcacacca ggtggtggtg gttgtcgccg acccggctct cgtagcgtgc
+     4921 ggggtggccc gccggcctga tgcgccgggc cagcccggcg tcggccaggg cctcgaggca
+     4981 gtcgtagacc gcctgcgtcg acaccgtgcc caggacagcc cgcgcccggc cggcgacatc
+     5041 cgcgacggcc aggtgctcgt ggcgggcctg ggcctggtcg aggacggcca gcacggcggt
+     5101 gcgcggccgg gtcacccgaa gcccggtcgc ccggagacgg tccggtgctg tcgtggtcat
+     5161 gggtcgaccc caccagcatt tctggaatca gtcaagtatt ggtgcggact cgcgacggct
+     5221 agagtcgcgg tcgtgaccga tctgaccgat gacgagctgg cgttcctgca gggcgccttc
+     5281 gatctcgccc gcgaggggca ggccgcccag ctcgcggacc acgtcgactc gggcctcccc
+     5341 gtgaacctca ccaacagcgt gggggacacg ctcctgatcc tcgccgcgta ccacagccac
+     5401 cccgagacgg tccgggccct gctcgagcgg ggagccgacc acgcccgcgt gaacgaccgg
+     5461 gggcagacgg ccctgggggc agcggtcttc cgccagtcgg gcgagatcgt gcgcgcgctg
+     5521 ctcgacgccg gagccgaccc cgatctcggg ccccgctctg cgcgagaggt cgcggcgttc
+     5581 ttcggcctcg acgagatgac ccgccagctc gacgagtcgg gcgaccacgc tccctgagcc
+     5641 cctgcccagc gggccaagac ctcccgtgcc ggatggcccc accgtcccgc cgctcgcccc
+     5701 tggcgcctcg cccgggctca ccccctctca tgcagatggc gtaggacatg acgccgcttg
+     5761 ctacgcgttt cgtcgcggtc gcggatacgc cattgctggt tcgctgtccc agggggacac
+     5821 cagtcggctg ctgcgggggc ggccggcgca agagcggggg ctacacgaga tgctcagaac
+     5881 gtcgttggtg gccgcaggcg ttgcggcggt aggaatagcg gtcggctcgg caatgccagc
+     5941 ctccgcgtcg gtggggatca cggcgagcag cagctgcgcg caggcggacg gcagagtgac
+     6001 cagcatcgtg atggacggcg gcatcgccta tctcggcggc aacttcgcca aggtcaggaa
+     6061 ccccaatggc acgtgggtga accgcacccg gctggcggcg gtcaacacca gcacctgtgc
+     6121 ggtgctgccc tgggcgccga gtgcgaacgc ggaggtgtcg gcactgcacg tggtgggaag
+     6181 caccgtctac atcggcggga ccttcacatc ggtgaactcg accgcgcgca accggctggc
+     6241 cgccgtggac gccgcgagcg gggcactgaa gtcgttcaac cccaacatga acaacaccgt
+     6301 ccgggcgatc acgagcctgg acggccggct gttcgtgggc ggtgagttct ctgcggccgg
+     6361 cggggtgacg cgcaagaagc ttgccgcgtt cgacctccag ggcgggaccc tggtgtcggc
+     6421 gtggaagccg gtggcgtcag gcaaggtgac gaccctcacg ccctcgccca acggcgtccg
+     6481 tctctacgtg ggcggctcgt tcacctccct ggctggcagc tcggcgtccc cctacctggg
+     6541 cgccgtgagc cccagtgacg gctccctcga caaggccttc ctccccaagc ctggctggcc
+     6601 cctgtatgtc gtcgccgcgg actcgcgcgg cgtctacgtg ggcggcggtg ggtcgggcgg
+     6661 ccacttcggc atctgggagc tcgacggctc gaagcggcgg gtctaccaga ccgacggcgg
+     6721 ggtccaggcc gtggcagtgg acggcgactc ggtgtacgcg ggcgggcact tcaccaacta
+     6781 ctgcgtcggc gacaccggct cgggctcgcc cttcgtctgc acgaacccgc tcgagcggcg
+     6841 tcggctgttc gaggtgtcgc tgagcacagg caacctcacc tcctgggcac cgaagctgaa
+     6901 cagcgcgcac ggcgtgtgga ccaccgcgat cgagccgacg acccacgacc tgtggaccgg
+     6961 cggcgacttc accaaggtcg gcagctcctc gatctcccgg ctggccgtct tccccgagta
+     7021 ggccggcacg cgccgcgcgg gctgcccctg gcggggcagc ccgcgccatg ttcggcgcca
+     7081 tgtcccgcgc cacgcccggg ccatcgcccg ccgagcgccc gcgccacccc cgggccgtcg
+     7141 ccagccgagc gcccgccgag cgcccgcgcc gtctcctcag cgagacccgg ccgggcacca
+     7201 cgcgcggacg ggacccagcc gaccggcata ctgacccggt gcccatccac ggtgccgtga
+     7261 cggcctccga ccacgcgatc cagcggcgca cggtcaccac cctcgtcggc tcccagatgc
+     7321 tgggcggcgt cggcgtctcc agcggcatcg ccgtcggctc gctgctcgcc gaggagatcc
+     7381 tcggctcccc ggacctcgcg ggcctcgggg gcacgttcca ggtcctcggc agcgccctga
+     7441 tcgccatccc gatggcgcgc atcatggctg cccgcggccg ccgtccaggg ctcggcttcg
+     7501 gctacctcct cggcatcgcc ggcgcgctgc tgctcaccgt ctcgggggtc ctgggctcct
+     7561 tcacgctcct gctggcgggc agcatcctgt tcggcggcgc gacggccgcc aacaaccagg
+     7621 cacggtatgc cgcggccgac ctcgccgagg aacggcaccg tggccgcgac ctctcggtgg
+     7681 tggtctgggc gaccacgatc ggtgccgtgc tggggccgaa cctcgtcggg gtggccggca
+     7741 gcatggcccg cagcctgggt gtcccggcgc tgaccgggcc gttcctcttc tccctcgcgg
+     7801 gcttcgtcct ggccggaacc ctgctcactc tccggctgcg cccggacccg ctgctgtacg
+     7861 cccgacagcg ggcccaggcc caggccgagg agccgctgca gcaccacggc tcggtcgtgc
+     7921 gtgggctgcg cgtggccctg cgcaccccgc cggcgctgct cggcctgatc accgtcgcgc
+     7981 tcgggcacgc cgtcatggtc agcgtcatgg tgatgacccc gctccacatg caccacggcg
+     8041 gcgccgagct gcgggtcatc ggcctggtca tcagcatcca tgtgctcggt atgttcgcct
+     8101 tctccccgct cgtcgggttc gctgtggacc ggttcggcgc gaggcccgtc gccctggtcg
+     8161 gctcggcggt gctggtcacg gctgcgctgc tggcggccca ggccccgacc ggctggtccg
+     8221 ccgggctcac ggtggcgctc ttcctgctgg gcctgggctg gtcgtgcacc ctcgtcagcg
+     8281 gctcgaccct catcgccggg gcggttccgg tcgccgagcg ggccggggtc cagggcgcct
+     8341 ccgacctcgc gatggggctc gccgccggcg gaggcggcgc cctggccggg gtcatcgtgg
+     8401 ggcggctcgg ctacgacgtg ctcggactcg gcgccgccgt cgccgccgcc gtcattgcag
+     8461 tcacggcgct cgtcctccgc gagcgcgagt ccgtctcggc ctgaggcgcc tctgacctcc
+     8521 tggagggccg gcccccgccg cggcgtcgca tctcgggcag cagcgttcgt tagcctgcac
+     8581 gggtgacccc gcgaccaacc gatcctgcgc tcccgcacac cggcggtgcc acacccgacg
+     8641 aggcggagca cgagcccgcc ccggccaccc ggcccgccga gggcgacccc cgcgctgacc
+     8701 gggtcgccgc cgcggtcggt gtctggcagc gccacctcgt cgacctcggc ggccgcaaca
+     8761 cactgctgtg gtaccgggac ctgcccagcg ggacgctgga cctcaccacc gcgcaccccg
+     8821 gcggtgtcgc gatgctcctg gccgggcgtc ccaccaagct ctccgacctg gtgcgcgagc
+     8881 ccgccgccct cgacgaggcc cgtcgccgcg tccgcaccat ccgggcgaag accctcgagc
+     8941 tcgccgagga gcgcggcatc gcggccggtt tcatcgccat cggcatggcc agctggaccg
+     9001 tccgaggagc ctcccggccg ccggccgctc ccgtgctgct gcgatcctgc gtgctcaagc
+     9061 ccacaggcgc ggcccaggac gacttcagca tcgacctcgg taccgatgtc gagctcaacc
+     9121 cggtcctcga gcactacctg cgctcggagc agggcctgga gatcgacacc gccgcgctgg
+     9181 aggacctctc gaccgctggc aacgggttcg acccctaccc cgtgtatgcc gcgctggggg
+     9241 acctgtgctc ggccatcccc gagttctccg tgacgccgcg gctcgtcgtg gggaccttct
+     9301 cctacgccaa gctgcccatg gtggccgacc tcgccgctca gggcgcgtcc ctcgcggacc
+     9361 acgacgtcgt ggctgccctt gcgggcgacc cgggcgcgct gcgggcagtg cgcgcgcacg
+     9421 tgccggacag cccgcccaac cccgacccct cccgcgagca cctcatcctc gatgcggact
+     9481 ccacccagca ggcggccatc gacgccgtgc gcagcggtgc ccacctcgtg atcaagggcc
+     9541 ctcccggcac cggcaagtcc cagaccatcg ccaacctcat cgcctccctt gcaggagagg
+     9601 gcaaacgggt cctcttcgtg gccgagaagc gcgccgccat cgacgcggtg ctcacccgcc
+     9661 tcgcgcgcgt cgggctctcg gacctcgtcc tcgacgccta cgacggggcg agcaacaagc
+     9721 gacggctcgc ccaggagttc ggcgccgcgc tcgagcgtgg cagcgcggcg gaggatcccg
+     9781 acaccgctgc cgtcgagcgg accctcgtcg agcgtcgcga ccggctcgtg gagcacgccc
+     9841 gggccctgca cgaggtgcgg cagccgtggg gggtcagcgc ccaccaggcc caggaggcca
+     9901 tcgccaccct ctcggcccgg gcgcacccgc ccacctcccg ggtgcgcgtg cgcggcgagc
+     9961 agctcgcggc cctcagccgg cagcgggttg acgagctcgg cggcgagctc gccgaggcag
+    10021 cctcgctcgg agcgtggtcg gccggcgaca ccgccgaccc gtggttcggc gccagggtgg
+    10081 ccacctcgga ggaggcggtc cgcgcccagg acatcgccgg caggctcgcc cacggcgggc
+    10141 tcaaggaggt ccaggagtcc atcgacgagg tgttcgccga ggccaccctg ccccaggcgg
+    10201 accgcgtctc cgactggggc gccgtgctcg acaccgtcgg ccgggtccgc gacaccctcg
+    10261 aggtcttccg ccccgaggtg ttcgacattc ccctcggcga cctggtcgcc gcgacgggca
+    10321 cgcgcgagta ccgcgaggcc gacggcgtcg ccctcggctg gtacgcgcgc tggcggctcc
+    10381 ggcgccaggc ccggggcctg ttgaggccgg gcgccccgcc tgccgacctg catgccgcgc
+    10441 tgctcgacgc ccagctccag cgccaggcct ggcagcagat ggccggcgcc ggcgggcgcc
+    10501 ccgagatccc cgtcgacctc gaccgggcgc gcgcggcata cgacaccctc gccgacgagc
+    10561 tcacctggct cggggagcgg ctcgcgccga cggctgccgg cgggaacctc ctgtcggccg
+    10621 agctgcccgg cctgcaggct cgcatggccg agctcgccgc gcggcccgag cgcctcgcgg
+    10681 tcatcccgcg ggtcctcggg acgcttgact ccctccgggc cgcgggcatg ggaccgctcg
+    10741 tcgacgacct cgcccgccgg gggatcgccc ccgacgacgt ccagtccgag ctcgagttcg
+    10801 tgtggtggac ctcgctcgcc gagcacctga ccgttgccga cgccgcctac ggtgcccacg
+    10861 acggggacca cctgcgccgc atcgcccgtg agtacatcga cgccgaccac gcccacctcg
+    10921 ctggcacggc ccagcgcgtg aaggccgccg ccggacgccg cctccgcgag gtgctcgccg
+    10981 accacccgga gcaggagtca ctcgtgcggg ccgaggccgg caagtcgcgc aggcaccggc
+    11041 ctctgcggga cctgctgccc cgggcggggg agaccctcac ggcgatcaag ccggcctggg
+    11101 cgatgagccc cctcgtggtg gcctccgtcc tcccgcccgg ccgctggttc gatgtcgtca
+    11161 tcttcgacga ggcctcccag atcccgccgg cgcaggccat ctcggcgatc tctcgggcgc
+    11221 accaggtcgt cgtcgccggc gacgagcggc agctgccgcc gacctcgttc ttcacggccg
+    11281 ccgtggacga ggagtccacc cccgagaccg acgcactcac cgaggggttc gagtcggtgc
+    11341 tcgacgtcct cgcagcgtcc ctgcccaccc ggcgcctctc gtggcactac cgctccctcg
+    11401 acgagcggct cgtcgcgttc gccaaccagc agatgtacga cggtggtctc atcaccttcc
+    11461 ccggcaccgg gaccgagccc gtcgtgcggc tggagccggt cgagggcgcg ggcgtggtac
+    11521 agcccggtga ggaggcgatc gagtcgacgg aggcggaggt cgaccgtgtc gtcgagctgg
+    11581 tgctcgagca cgcccggacc cgcccccagg agtcgctcgg cgtcatcgcc ctcgggatca
+    11641 agcacgccca ccgcatcgag gaggcgctgc gccgggcgct cgccggtgcc gaggggctcg
+    11701 gccgcttctt cgacgaggac cacccggaac gcttcttcgt caagaacctc gaacgggtcc
+    11761 agggcgacga acgcgatgcg atcatcctct ccatcggcta cggcaagacc ccgcacgggc
+    11821 gggtgctgca ccggttcgga ccgctcaacc tcgagggtgg ggagcgtcgc ctcaacgtcg
+    11881 cgatcacgcg ctcccggcgg cgcatgacgg tcgtgtcgtc gctcgtcgcg gcggacctcg
+    11941 acccctcgcg cctcaaggcc cgcggtgccg tcatgctgag ggacttcctg gcgtatgccg
+    12001 agtcctcggc tgccgtgctt ccgttgggtg ctgctgggtc ggacgccgag acgacggtgg
+    12061 ccggcaacca gcacaggggc gcagccggca cgacgagcag gccgggcagt ggcgcacctg
+    12121 cgggccacga cggctcgccg gcacccctgc gcgctgagtt cgtgcggcgc ctgcgcgacg
+    12181 ccggcctcgt ggtccacgag tcctacggga cggcgcagcc catcgacatc gccgtcgagg
+    12241 acccgaagcg gcccggtcgc gtcctcgtcg ccgtcgagac cgacgggccc cggtatgccg
+    12301 cgatgcgcag cacccgcgac cgggaccggc tgcgcgtgga gcagctgggc aggctcggct
+    12361 gggagcacgt gcgggtctgg agcaccgacc tgttccgcga ccccgcccgg gacgtggcgc
+    12421 gggtcgtcgc ggccgccaca cgagcgtcgg agcgggcggt tgcggcgcag gctgccggag
+    12481 gggagcccgc agccccagca ccggcagccc cagcgccggg agccccagcg ccgggagccc
+    12541 cagcgccggg agcccctgcg gcctctgacc cagcggcgtc cgacacggcg tctgcggcac
+    12601 cgtcctcggc cgaaccgggg gccgcgtcgc cggaccccga cctgaacgag gaggggcagg
+    12661 gcctcttgga cctcggcctc tgggacaccc agactggggg gatgagcgag aatcccgagg
+    12721 gcgcgctcag gtccgaaccg gacgacgtcg tgcgcaagcg acgcctgatg cgtcgccggc
+    12781 cgaagcgtcc gcccgagcag accctcgacg acaccgaccg cggctggggc gagcactccg
+    12841 accagtccga gcacgaccgg tggctccagg agcagcgtcc gccgcactgg ggcagggact
+    12901 gaggacctgc ccgcccacga gagaaggcac cggcccgatg gccggggcct tctctctcgt
+    12961 ctcgagtgct gccgacccgc ggcgcgcggc tgctagaccg agcccgacgg gcgaccggcc
+    13021 aggaggtcgc ggatctcctt gaggaccacg acgttctcgt cgggcgcggc atcctcctcg
+    13081 gtgcgcacga agcgggcccg ggccgcctcg tacggcttga cgacgaagaa gtacacgaca
+    13141 gcggcaacga tgacgaaggc gacgagggcc gtcatgaacg cccccaccgg cacgcccccg
+    13201 ggcttgtagt tggtgaagtc ggggtttccc ccgaacttgc cgaggatgct cagaagcatg
+    13261 tccgtgaacg tcttgaccac cgttgcgaag gccgcaccga tgacgaatgc gacggcaatc
+    13321 tcgaccaggt tgcctcgcat gatgaagtcc ctgaagccct tcatggatgc cccgcctctc
+    13381 acatggatgg aaagccctct gcggtcttca cggtagtggg tgggtcggcc agagccgggc
+    13441 cggagcggct cccggtcagt ggcgggggct cagcaccacc gtgaccgccc ggctcccggt
+    13501 ctcgtcagcc ggggcagcag ccaggcgcac cgccaccacg gcagtgaccg cgacgacgag
+    13561 gccgcttccc atcggcgtca gggtcgggcc gagcgccccc gccgcctctc cgccgggatc
+    13621 caccgcgagg acgacggctg ctcgggcgag cacctcaccg gtgctcgaga gcacgtccac
+    13681 ctcgtcgccg gactgcacca tggcagccgc gccggggtcg gtgaccgtga tgtgggctgc
+    13741 gacctcgctg cccggccgtc cgtcgagcag tcccgccccg aggacgcgcg cgcgggtcag
+    13801 cccctcgccc tgctggaccg gcccggcgag gcgccgaccc aggaggtccg cactcgacga
+    13861 cagcggcccg gtcggtgcgt aggcagccgg gcgctgctgc acggcgaggt cgcccggcga
+    13921 gagctggtgg cctgccggca ggctgcgggc cgccaccacc acggtgacct tctcgccgcc
+    13981 ctcgggggct cgggccacgg ccaggcatcc caggacggcg ccggcggcga gtccggcggc
+    14041 aaccacgcga cgtgcgacgt cgcggcgcca ggccccccgc cggccccggc cgaacacccc
+    14101 gttgccgacc tgctgcaccc cgcccacccc gatcggcctc gatcagcccg gcagcgccat
+    14161 gggcagggtg atgccgtcca gggcgcggcg gcatgggcac gtcgccacgt cgtccgcctc
+    14221 gctccccggc atcgccgcca gggcggaccg caggacggac ttcagtccct cgacgttctg
+    14281 cgcgaagacg cggagcacct cctcgtgggt gactgactcg tgcccggcga cgccggcgtc
+    14341 gtggtcggtc accagcgcga tggtggtgaa gcagatggcc agttcgcggg cgatggctgc
+    14401 ctccggcatc gcggtcatcc ccacgatcga ccagccggcc tgctggtgcg acagcgactc
+    14461 ggccttggag gagaacctcg ggccgttgac cacgaccagg gtcccgccgt cgacggcctc
+    14521 cttgcccgca ccccgtgcgg cctccagtgc gacggtccgc ccccgcgggc agaagggatc
+    14581 ggcaaaggcg acgtgcacga ctgggccctc tgcggcatac acggtgtgct cgcgccccca
+    14641 ggtgcggtcg acgacctggt cgggcacgac gatgacgcct ggaccgaact ccggcttgag
+    14701 cgaaccgacg gcgcaggggg agaggacctg ccggaccccg accgagcgca gcgcccagag
+    14761 gttggcgcgg tagttgaccc ggtgtggctg gaacctgtgg ccctggccgt ggcgggcgag
+    14821 aaacgcgacg cgccgcccct cgaggtcacc gacgacgacg tcgtcgctcg gaggtccgaa
+    14881 cggtgtgtcc acggtgacgc gctcggcgtc ggtgaggaac tcgtagaagc cggagccgcc
+    14941 gatgacaccg agatcggccc gcgcgctggg tgcgtcagtc atggaccgag cctacgcagc
+    15001 gcgcccgggc gggtgcggga gtggaggacg ggtgtggagg gcgcggtccg ggctggggcg
+    15061 cctgtggaca gcgggccccg cgcccgggtc aggcggcgga gccgtccgag gtgctgctgc
+    15121 tcgaggtcgc cgccggcgtc ttcgacgagc cggagtcgcc gccggaggtg gcagggacgg
+    15181 acgacgagga cgagccggag cgcgagtcgg tccggtagaa gccaccgccc ttgaacacga
+    15241 cgccgacggc gttgaagagc ttgcgcaggc gcccgtcgca cgccgggcat gcggagaggg
+    15301 agtcctcgct gaaggactgg aagatctcaa agcggtgatc gcacgcggtg cacgcgtagg
+    15361 cgtacgtcgg cacggaacct cccgattagc actgtcggtc ttcgagtgcc aagtatacgc
+    15421 cgcgccggca gccccctgcg ccatgcgtcc gccgcggagg gggacggccg gctcgcgggc
+    15481 tgcgcgcagc ggcgaccacc gaggagcggg tcaggcctcg ttcctccacc ctgcgagccg
+    15541 cccggactgg ctcacggcgc ggacccggcg ctcgaccctc cgcttggtct cggaggtcgc
+    15601 gacgatcagc agctggtcgc cacggcggat cgtggtgttg ggtgccggca cgaaccccga
+    15661 gccgccgcgc acgaccaggg tgacgttcgc gccctggggg agcctcagct cgaagacctc
+    15721 gaccccgtgg agccgcgacg ccgggccgac ggccacctgg atcagctcgg cgtccagctc
+    15781 ctccagcggc gtggactcca ccgccaggtc gagggcctgg taggtgtccg ccacgcggag
+    15841 ctggcgggca acccacggca gggtgggtcc ctgcacgagg gtgaagatga cgacgaggac
+    15901 gaagacgagg tcaaagatcc agcccacatc gggtgccccc accgtcagcg gcaccgtcgc
+    15961 cagcacgacc ggcaccgcgc ctcggagccc cgcccacgac aggaaggcct ggtcgcgcca
+    16021 cgggacgcgg aagggcgtcg tcgagacgag caccgacagg ggccgggcga gaaggagcag
+    16081 gacgaggccg atcaccaccg ccgggaggac ctgctcgtcg agggtgctcg gcgaggccag
+    16141 cagccccagc agcacgaaga gcccgatctg ggcgaaccac cccatcgacg tcgcgaacgc
+    16201 cgtcaccgcc gagcggtgcg gcaggcgcat gttgccgagg accagggccg cgaggtagca
+    16261 ggcgatgaag ccgctggtgt ggacgctggc agccgcggca tacgccagga ccgtgagcga
+    16321 gagcaccccg atggagaaca ggcccgagga gccggacgcg gcgcggcgca tgaactgtcc
+    16381 gccggcccac ccgatggcca gcccgatcag ggagcccccg gccagctcga gcgcggcgtg
+    16441 ccagccgagc acccaccagg cgggcgtgtg cgcagggtcg gcgctcgccg ccgccagcgc
+    16501 cgtgacgagg atgacca
+//
+

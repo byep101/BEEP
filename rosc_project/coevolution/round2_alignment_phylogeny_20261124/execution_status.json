@@ -1,0 +1,130 @@
+{
+  "run_id": "round2_alignment_phylogeny_20261124",
+  "started_utc": "2026-11-24T08:24:54.800254+00:00",
+  "timezone": "Asia/Tokyo",
+  "status": "ALIGNMENT_COMPLETE_TREE_PENDING",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "script_sha256": "9dd5485ec5d300e9f746d3e0aeb63e5417db43d8c44e3ca16722ac157d81bebb",
+  "commands": [
+    {
+      "stage": "supplied_tests",
+      "argv": [
+        "/usr/bin/python3",
+        "-m",
+        "unittest",
+        "test_stage2.py",
+        "-v"
+      ],
+      "cwd": "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_stage2_20261118/RosC_stage2_package",
+      "started_utc": "2026-11-24T08:24:58.101481+00:00",
+      "log": "logs/supplied_tests.log",
+      "returncode": 0,
+      "finished_utc": "2026-11-24T08:24:59.447629+00:00"
+    },
+    {
+      "stage": "prepare_inputs",
+      "argv": [
+        "/usr/bin/python3",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_stage2_20261118/RosC_stage2_package/prepare_followup.py",
+        "inputs",
+        "--source-root",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_stage2_20261118/RosC_stage2_package/source",
+        "--out",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/inputs"
+      ],
+      "cwd": "/mnt/c/Users/31441/Desktop/work/BEEP",
+      "started_utc": "2026-11-24T08:24:59.453818+00:00",
+      "log": "logs/prepare_inputs.log",
+      "returncode": 0,
+      "finished_utc": "2026-11-24T08:24:59.615910+00:00"
+    },
+    {
+      "stage": "mafft_version",
+      "argv": [
+        "mafft",
+        "--version"
+      ],
+      "cwd": "/mnt/c/Users/31441/Desktop/work/BEEP",
+      "started_utc": "2026-11-24T08:24:59.621744+00:00",
+      "log": "logs/mafft_version.log",
+      "returncode": 0,
+      "finished_utc": "2026-11-24T08:24:59.680204+00:00"
+    },
+    {
+      "stage": "mafft_same250",
+      "argv": [
+        "mafft",
+        "--localpair",
+        "--maxiterate",
+        "1000",
+        "--thread",
+        "4",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/inputs/same250.faa"
+      ],
+      "cwd": "/mnt/c/Users/31441/Desktop/work/BEEP",
+      "started_utc": "2026-11-24T08:24:59.686782+00:00",
+      "log": "logs/mafft_same250.log",
+      "returncode": 0,
+      "finished_utc": "2026-11-24T08:25:30.580730+00:00"
+    },
+    {
+      "stage": "alignment_review",
+      "argv": [
+        "/usr/bin/python3",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_stage2_20261118/RosC_stage2_package/alignment_review.py",
+        "--baseline",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round1_homolog_neff_20261116/03_msa/RosC_full_MSA.faa",
+        "--alternative",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/same250_LINSI.faa",
+        "--out",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/alignment_review"
+      ],
+      "cwd": "/mnt/c/Users/31441/Desktop/work/BEEP",
+      "started_utc": "2026-11-24T08:25:30.586325+00:00",
+      "log": "logs/alignment_review.log",
+      "returncode": 0,
+      "finished_utc": "2026-11-24T08:25:30.870136+00:00"
+    },
+    {
+      "stage": "mafft_with_RosD",
+      "argv": [
+        "mafft",
+        "--localpair",
+        "--maxiterate",
+        "1000",
+        "--thread",
+        "4",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/inputs/with_RosD_251.faa"
+      ],
+      "cwd": "/mnt/c/Users/31441/Desktop/work/BEEP",
+      "started_utc": "2026-11-24T08:25:30.878222+00:00",
+      "log": "logs/mafft_with_RosD.log",
+      "returncode": 0,
+      "finished_utc": "2026-11-24T08:25:56.428933+00:00"
+    },
+    {
+      "stage": "tree_mask",
+      "argv": [
+        "/usr/bin/python3",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_stage2_20261118/RosC_stage2_package/prepare_followup.py",
+        "tree-mask",
+        "--msa",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/with_RosD_LINSI.faa",
+        "--out",
+        "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/tree_input"
+      ],
+      "cwd": "/mnt/c/Users/31441/Desktop/work/BEEP",
+      "started_utc": "2026-11-24T08:25:56.434353+00:00",
+      "log": "logs/tree_mask.log",
+      "returncode": 0,
+      "finished_utc": "2026-11-24T08:25:56.591425+00:00"
+    }
+  ],
+  "MIp_DCA_run": false,
+  "biological_gate": "HOLD",
+  "frozen_stage1_changed": false,
+  "finished_utc": "2026-11-24T08:25:57.283308+00:00",
+  "package_hash_checks": 64,
+  "local_source_hash_checks": 31
+}

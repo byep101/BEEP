@@ -1,0 +1,546 @@
+IQ-TREE multicore version 2.4.0 for Linux x86 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    LAPTOP-UCHHDFAC (AVX2, FMA3, 7 GB RAM)
+Command: /mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/tools/iqtree-2.4.0-Linux-intel/bin/iqtree2 -s /mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/tree_input/RosC_RosD_tree_only.faa -m MFP -B 1000 -alrt 1000 -T AUTO -ntmax 4 -seed 20261118 -pre /mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/phylogeny/RosC_RosD_IQTREE
+Seed:    20261118 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Nov 25 10:26:33 2026
+Kernel:  AVX+FMA - auto-detect threads (16 CPU cores detected)
+
+Reading alignment file /mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/tree_input/RosC_RosD_tree_only.faa ... Fasta format detected
+Reading fasta file: done in 0.00693692 secs using 39.41% CPU
+Alignment most likely contains protein sequences
+Alignment has 251 sequences with 395 columns, 389 distinct patterns
+376 parsimony-informative, 6 singleton sites, 13 constant sites
+                         Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000553551 secs using 491.7% CPU
+   1  RosC_REF_BAM35932.1        0.00%    passed     75.88%
+   2  RosC_H000002               0.00%    passed     56.41%
+   3  RosC_H000003               0.00%    passed     41.74%
+   4  RosC_H000004               0.00%    passed     94.50%
+   5  RosC_H000005               0.00%    passed     78.98%
+   6  RosC_H000006               0.00%    passed     75.93%
+   7  RosC_H000007               0.00%    passed     82.60%
+   8  RosC_H000008               0.00%    passed     14.01%
+   9  RosC_H000009               0.00%    passed     79.86%
+  10  RosC_H000010               0.00%    passed     76.15%
+  11  RosC_H000011               0.00%    passed     70.91%
+  12  RosC_H000012               0.00%    passed     93.07%
+  13  RosC_H000013               0.00%    passed     72.49%
+  14  RosC_H000014               0.00%    passed     27.55%
+  15  RosC_H000015               0.00%    passed     27.43%
+  16  RosC_H000016               0.00%    passed     30.23%
+  17  RosC_H000017               0.00%    passed     37.29%
+  18  RosC_H000018               2.53%    passed     88.80%
+  19  RosC_H000019               0.00%    passed     31.40%
+  20  RosC_H000020               0.00%    passed     31.83%
+  21  RosC_H000021               0.00%    passed     79.00%
+  22  RosC_H000022               0.00%    passed     52.98%
+  23  RosC_H000023               0.51%    passed      9.20%
+  24  RosC_H000024               1.27%    passed     76.33%
+  25  RosC_H000025               0.25%    passed     71.52%
+  26  RosC_H000026               0.25%    passed     99.36%
+  27  RosC_H000027               1.01%    passed     97.36%
+  28  RosC_H000028               0.25%    passed     92.40%
+  29  RosC_H000029               0.51%    passed     80.89%
+  30  RosC_H000030               0.00%    passed     98.63%
+  31  RosC_H000031               1.01%    passed     36.45%
+  32  RosC_H000032               0.51%    passed     87.61%
+  33  RosC_H000033               0.76%    passed     99.42%
+  34  RosC_H000034               0.51%    passed     99.80%
+  35  RosC_H000035               0.25%    passed     98.94%
+  36  RosC_H000036               0.25%    passed     88.45%
+  37  RosC_H000037               0.25%    passed     89.10%
+  38  RosC_H000038               0.51%    passed     81.11%
+  39  RosC_H000039               0.51%    passed     99.31%
+  40  RosC_H000040               1.01%    passed     81.73%
+  41  RosC_H000041               1.01%    passed     81.31%
+  42  RosC_H000042               0.00%    passed     98.68%
+  43  RosC_H000043               0.25%    passed     87.25%
+  44  RosC_H000044               0.51%    passed     66.37%
+  45  RosC_H000045               1.01%    passed     96.57%
+  46  RosC_H000046               7.09%    passed     72.26%
+  47  RosC_H000047               1.01%    passed     90.70%
+  48  RosC_H000048               0.51%    passed     94.60%
+  49  RosC_H000049               1.01%    passed     21.21%
+  50  RosC_H000050               0.51%    passed     90.55%
+  51  RosC_H000051               0.51%    passed     57.48%
+  52  RosC_H000052               3.54%    passed     89.02%
+  53  RosC_H000053               0.51%    passed     99.13%
+  54  RosC_H000054               0.51%    passed     59.66%
+  55  RosC_H000055               0.25%    passed     66.25%
+  56  RosC_H000056               0.76%    passed     61.66%
+  57  RosC_H000057               0.51%    passed     98.79%
+  58  RosC_H000058               0.25%    passed     31.18%
+  59  RosC_H000059               3.29%    passed     75.28%
+  60  RosC_H000060               0.51%    passed     96.32%
+  61  RosC_H000061               0.51%    passed     64.90%
+  62  RosC_H000062               1.27%    passed     99.44%
+  63  RosC_H000063               0.25%    passed     77.81%
+  64  RosC_H000064               0.51%    passed     98.15%
+  65  RosC_H000065               0.51%    passed     74.16%
+  66  RosC_H000066               0.51%    passed    100.00%
+  67  RosC_H000067               0.51%    passed     88.97%
+  68  RosC_H000068               1.77%    passed     84.25%
+  69  RosC_H000069               8.61%    passed     97.93%
+  70  RosC_H000070               0.00%    passed     92.51%
+  71  RosC_H000071               1.52%    passed     79.26%
+  72  RosC_H000072               0.76%    passed     97.12%
+  73  RosC_H000073               1.52%    passed     99.26%
+  74  RosC_H000074               1.52%    passed     62.68%
+  75  RosC_H000075               0.51%    passed     47.21%
+  76  RosC_H000076               0.51%    passed     75.81%
+  77  RosC_H000077               0.25%    passed     60.41%
+  78  RosC_H000078               1.01%    passed     85.28%
+  79  RosC_H000079               1.01%    passed     41.59%
+  80  RosC_H000080               0.00%    passed     95.68%
+  81  RosC_H000081               0.51%    passed     80.23%
+  82  RosC_H000082               0.51%    passed     98.68%
+  83  RosC_H000083               0.51%    passed     91.13%
+  84  RosC_H000084               1.01%    passed     48.27%
+  85  RosC_H000085               1.52%    passed     99.09%
+  86  RosC_H000086               1.52%    passed     99.47%
+  87  RosC_H000087               0.00%    passed     85.20%
+  88  RosC_H000088               0.76%    passed     70.05%
+  89  RosC_H000089               1.52%    passed     94.68%
+  90  RosC_H000090               0.51%    passed     91.01%
+  91  RosC_H000091               1.52%    passed     68.62%
+  92  RosC_H000092               1.52%    passed     99.91%
+  93  RosC_H000093               1.01%    passed     97.57%
+  94  RosC_H000094               0.76%    passed     96.95%
+  95  RosC_H000095               1.52%    passed     85.39%
+  96  RosC_H000096               1.27%    passed     92.56%
+  97  RosC_H000097               1.52%    passed     99.04%
+  98  RosC_H000098               0.00%    passed     97.85%
+  99  RosC_H000099               0.00%    passed     97.84%
+ 100  RosC_H000100               2.03%    passed     69.39%
+ 101  RosC_H000101               2.78%    passed     84.45%
+ 102  RosC_H000102               1.77%    passed     68.03%
+ 103  RosC_H000103               0.51%    passed     86.76%
+ 104  RosC_H000104               0.51%    passed     81.02%
+ 105  RosC_H000105               1.01%    passed     98.21%
+ 106  RosC_H000106               0.51%    passed     64.79%
+ 107  RosC_H000107               1.77%    passed     86.51%
+ 108  RosC_H000108               0.76%    passed     66.75%
+ 109  RosC_H000109               1.01%    passed     78.01%
+ 110  RosC_H000110               0.25%    passed     45.37%
+ 111  RosC_H000111               1.52%    passed     52.07%
+ 112  RosC_H000112               1.01%    passed     95.20%
+ 113  RosC_H000113               0.00%    passed     45.39%
+ 114  RosC_H000114               1.77%    passed     50.08%
+ 115  RosC_H000115               0.51%    passed     97.46%
+ 116  RosC_H000116               1.77%    passed     98.75%
+ 117  RosC_H000117               2.03%    passed     61.55%
+ 118  RosC_H000118               0.25%    passed     97.05%
+ 119  RosC_H000119               0.25%    passed     98.75%
+ 120  RosC_H000120               0.51%    passed     38.80%
+ 121  RosC_H000121               1.52%    passed     56.98%
+ 122  RosC_H000122               3.54%    passed     85.70%
+ 123  RosC_H000123               1.52%    passed     89.20%
+ 124  RosC_H000124               1.77%    passed     49.62%
+ 125  RosC_H000125               0.25%    passed     44.43%
+ 126  RosC_H000126               0.51%    passed     99.18%
+ 127  RosC_H000127               1.77%    passed     98.44%
+ 128  RosC_H000128               1.52%    passed     95.44%
+ 129  RosC_H000129               0.00%    passed     97.79%
+ 130  RosC_H000130               1.77%    passed      5.33%
+ 131  RosC_H000131               1.01%    passed     70.20%
+ 132  RosC_H000132               0.25%    passed     26.39%
+ 133  RosC_H000133               1.52%    passed     70.33%
+ 134  RosC_H000134               1.27%    passed     98.55%
+ 135  RosC_H000135               0.51%    passed     29.69%
+ 136  RosC_H000136               0.76%    passed     89.12%
+ 137  RosC_H000137               0.51%    passed     86.92%
+ 138  RosC_H000138               2.53%    passed     76.45%
+ 139  RosC_H000139               1.52%    passed     99.68%
+ 140  RosC_H000140               0.25%    passed     25.75%
+ 141  RosC_H000141               1.77%    passed     98.46%
+ 142  RosC_H000142               0.76%    passed     86.74%
+ 143  RosC_H000143               0.25%    passed     74.17%
+ 144  RosC_H000144               1.77%    passed     75.75%
+ 145  RosC_H000145               2.03%    passed     53.15%
+ 146  RosC_H000146               1.52%    passed     98.49%
+ 147  RosC_H000147               1.77%    passed     52.29%
+ 148  RosC_H000148               1.52%    passed     78.94%
+ 149  RosC_H000149               1.52%    passed     99.90%
+ 150  RosC_H000150               1.27%    passed     16.14%
+ 151  RosC_H000151               8.35%    passed     95.77%
+ 152  RosC_H000152               1.52%    passed     16.41%
+ 153  RosC_H000153               1.52%    passed     94.08%
+ 154  RosC_H000154               1.52%    passed     96.45%
+ 155  RosC_H000155               0.00%    passed     88.39%
+ 156  RosC_H000156               0.00%    passed     99.88%
+ 157  RosC_H000157               1.27%    passed     95.16%
+ 158  RosC_H000158               1.01%    passed     96.02%
+ 159  RosC_H000159               1.01%    passed     92.79%
+ 160  RosC_H000160               1.52%    passed     98.96%
+ 161  RosC_H000161               0.00%    passed     99.75%
+ 162  RosC_H000162               1.01%    passed     71.19%
+ 163  RosC_H000163               1.77%    passed     31.82%
+ 164  RosC_H000164               2.03%    passed     42.26%
+ 165  RosC_H000165               1.77%    passed     84.00%
+ 166  RosC_H000166               0.76%    passed     96.81%
+ 167  RosC_H000167               1.52%    passed     54.26%
+ 168  RosC_H000168               1.77%    passed     16.43%
+ 169  RosC_H000169               0.00%    passed     98.87%
+ 170  RosC_H000170               0.00%    passed     99.10%
+ 171  RosC_H000171               0.51%    passed     21.60%
+ 172  RosC_H000172               1.77%    passed     98.73%
+ 173  RosC_H000173               0.76%    passed     49.20%
+ 174  RosC_H000174               0.25%    passed     88.32%
+ 175  RosC_H000175               0.00%    passed     64.87%
+ 176  RosC_H000176               2.03%    passed     89.18%
+ 177  RosC_H000177               0.00%    passed     98.56%
+ 178  RosC_H000178               0.76%    passed     24.48%
+ 179  RosC_H000179               1.52%    passed     99.17%
+ 180  RosC_H000180               1.27%    passed     65.69%
+ 181  RosC_H000181               1.77%    passed      5.73%
+ 182  RosC_H000182               0.25%    passed     97.12%
+ 183  RosC_H000183               1.52%    passed     76.50%
+ 184  RosC_H000184               2.28%    passed     93.51%
+ 185  RosC_H000185               1.27%    passed     45.76%
+ 186  RosC_H000186               2.28%    passed     76.32%
+ 187  RosC_H000187               2.28%    passed     99.30%
+ 188  RosC_H000188               2.78%    passed     96.57%
+ 189  RosC_H000189               1.52%    passed     82.28%
+ 190  RosC_H000190               1.77%    passed     84.89%
+ 191  RosC_H000191               4.05%    passed     87.86%
+ 192  RosC_H000192               1.77%    passed     99.27%
+ 193  RosC_H000193               1.27%    passed     95.18%
+ 194  RosC_H000194               0.00%    passed     98.39%
+ 195  RosC_H000195               2.03%    passed     47.04%
+ 196  RosC_H000196               2.03%    passed     65.95%
+ 197  RosC_H000197               4.30%    passed     86.09%
+ 198  RosC_H000198               2.78%    passed     92.28%
+ 199  RosC_H000199               1.52%    passed     96.26%
+ 200  RosC_H000200               2.03%    passed     24.60%
+ 201  RosC_H000201               0.00%    passed     96.18%
+ 202  RosC_H000202               0.51%    passed     54.85%
+ 203  RosC_H000203               1.01%    passed     88.16%
+ 204  RosC_H000204               0.00%    passed     98.16%
+ 205  RosC_H000205               2.03%    passed     43.98%
+ 206  RosC_H000206               1.77%    passed     57.40%
+ 207  RosC_H000207               0.51%    passed     31.05%
+ 208  RosC_H000208               2.53%    passed     64.70%
+ 209  RosC_H000209               1.77%    passed     99.32%
+ 210  RosC_H000210               1.77%    passed     46.45%
+ 211  RosC_H000211               1.01%    passed     54.24%
+ 212  RosC_H000212               6.84%    passed     64.43%
+ 213  RosC_H000213               0.51%    passed     14.37%
+ 214  RosC_H000214               6.84%    passed     97.51%
+ 215  RosC_H000215               2.03%    passed     48.53%
+ 216  RosC_H000216               2.03%    passed     65.95%
+ 217  RosC_H000217               2.03%    passed     84.54%
+ 218  RosC_H000218               2.03%    passed     63.29%
+ 219  RosC_H000219              10.38%    passed     89.95%
+ 220  RosC_H000220               2.28%    passed     37.29%
+ 221  RosC_H000221               1.01%    passed     99.94%
+ 222  RosC_H000222               2.03%    passed     92.60%
+ 223  RosC_H000223               1.52%    passed     99.96%
+ 224  RosC_H000224               0.00%    passed     92.44%
+ 225  RosC_H000225               2.03%    passed      9.51%
+ 226  RosC_H000226               2.03%    passed     49.68%
+ 227  RosC_H000227               2.03%    passed     48.95%
+ 228  RosC_H000228               1.77%    passed     69.10%
+ 229  RosC_H000229               0.76%    passed     99.60%
+ 230  RosC_H000230               1.77%    passed     28.99%
+ 231  RosC_H000231               1.52%    passed     47.45%
+ 232  RosC_H000232               2.78%    passed     93.48%
+ 233  RosC_H000233               1.77%    passed     82.73%
+ 234  RosC_H000234               1.77%    passed     62.75%
+ 235  RosC_H000235               0.00%    passed     88.38%
+ 236  RosC_H000236               1.52%    passed     79.65%
+ 237  RosC_H000237               1.52%    passed     86.02%
+ 238  RosC_H000238               0.51%    passed     50.93%
+ 239  RosC_H000239               0.76%    passed     89.52%
+ 240  RosC_H000240               2.03%    passed     53.29%
+ 241  RosC_H000241               1.52%    passed     96.55%
+ 242  RosC_H000242               2.03%    passed     87.47%
+ 243  RosC_H000243               1.52%    passed     99.47%
+ 244  RosC_H000244               1.52%    passed     56.61%
+ 245  RosC_H000245               0.00%    passed     38.31%
+ 246  RosC_H000246               2.03%    passed     98.05%
+ 247  RosC_H000247               4.81%    passed     59.67%
+ 248  RosC_H000248               1.27%    passed     85.07%
+ 249  RosC_H000249               1.01%    passed     94.45%
+ 250  RosC_H000250               0.00%    passed     99.21%
+ 251  RosD_CONTROL_BAM35933.1    3.29%    passed     73.30%
+****  TOTAL                      1.23%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+NOTE: Restoring information from model checkpoint file /mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/phylogeny/RosC_RosD_IQTREE.model.gz
+
+CHECKPOINT: Initial tree restored
+Measuring multi-threading efficiency up to 4 CPU cores
+Increase to 10 rounds for branch lengths
+3 trees examined
+Threads: 1 / Time: 6.432 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -147363
+Threads: 2 / Time: 3.789 sec / Speedup: 1.697 / Efficiency: 85% / LogL: -147363
+Threads: 3 / Time: 3.049 sec / Speedup: 2.110 / Efficiency: 70% / LogL: -147363
+Threads: 4 / Time: 2.508 sec / Speedup: 2.565 / Efficiency: 64% / LogL: -147363
+BEST NUMBER OF THREADS: 4
+
+Perform fast likelihood tree search using LG+I+G model...
+CHECKPOINT: Tree restored, LogL: -88577.260
+NOTE: ModelFinder requires 161 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 395 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            93075.863    499 187149.725   686149.725   189135.189
+  2  LG+I          92551.194    500 186102.388   687102.388   188091.831
+  3  LG+G4         88615.126    500 178230.251   679230.251   180219.694
+  4  LG+I+G4       88545.827    501 178093.653   681097.653   180087.075
+  5  LG+R2         89547.404    501 180096.809   683100.809   182090.231
+  6  LG+R3         88820.206    503 178646.411   685670.411   180647.791
+  7  LG+R4         88542.382    505 178094.765   689154.765   180104.102
+  8  LG+R5         88439.936    507 177893.873   693005.873   179911.168
+  9  LG+R6         88380.275    509 177778.551   696958.551   179803.803
+ 10  LG+R7         88357.793    511 177737.586   701001.586   179770.797
+ 11  LG+R8         88351.857    513 177729.714   705093.714   179770.883
+ 14  LG+I+R2       89348.797    502 179701.594   684713.594   181698.994
+ 15  LG+I+R3       88740.774    504 178489.549   687529.549   180494.907
+ 16  LG+I+R4       88498.808    506 178009.616   691093.616   180022.932
+ 17  LG+I+R5       88403.579    508 177823.158   694967.158   179844.432
+ 18  LG+I+R6       88359.815    510 177739.631   698959.631   179768.862
+ 19  LG+I+R7       88351.758    512 177727.516   703039.516   179764.706
+ 20  LG+I+R8       88346.268    514 177720.536   707140.536   179765.683
+ 32  LG+F+R7       87140.791    530 175341.582   738201.582   177450.392
+ 33  LG+F+R8       87134.116    532 175332.232   742444.232   177448.999
+ 40  LG+F+I+R6     87147.907    529 175353.814   736093.814   177458.645
+ 41  LG+F+I+R7     87138.742    531 175339.484   740323.484   177452.272
+ 42  LG+F+I+R8     87131.066    533 175328.132   744572.132   177448.878
+ 54  WAG+R7        88429.456    511 177880.913   701144.913   179914.124
+ 55  WAG+R8        88411.956    513 177849.912   705213.912   179891.080
+ 62  WAG+I+R6      88428.744    510 177877.489   699097.489   179906.720
+ 63  WAG+I+R7      88410.951    512 177845.902   703157.902   179883.091
+ 64  WAG+I+R8      88408.023    514 177844.045   707264.045   179889.193
+ 76  WAG+F+R7      87591.312    530 176242.623   739102.623   178351.433
+ 77  WAG+F+R8      87580.755    532 176225.510   743337.510   178342.277
+ 84  WAG+F+I+R6    87593.022    529 176244.043   736984.043   178348.874
+ 85  WAG+F+I+R7    87580.946    531 176223.893   741207.893   178336.681
+ 86  WAG+F+I+R8    87577.874    533 176221.748   745465.748   178342.494
+ 98  JTT+R7        88292.141    511 177606.281   700870.281   179639.492
+ 99  JTT+R8        88284.225    513 177594.450   704958.450   179635.619
+106  JTT+I+R6      88291.356    510 177602.712   698822.712   179631.944
+107  JTT+I+R7      88283.187    512 177590.373   702902.373   179627.563
+108  JTT+I+R8      88280.548    514 177589.095   707009.095   179634.243
+120  JTT+F+R7      87768.796    530 176597.592   739457.592   178706.401
+121  JTT+F+R8      87763.471    532 176590.942   743702.942   178707.709
+128  JTT+F+I+R6    87768.705    529 176595.409   737335.409   178700.240
+129  JTT+F+I+R7    87763.203    531 176588.407   741572.407   178701.195
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+142  Q.pfam+R7     87931.940    511 176885.881   700149.881   178919.092
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+143  Q.pfam+R8     87928.302    513 176882.604   704246.604   178923.773
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+150  Q.pfam+I+R6   87936.792    510 176893.584   698113.584   178922.815
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+151  Q.pfam+I+R7   87932.327    512 176888.653   702200.653   178925.843
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+164  Q.pfam+F+R7   87178.926    530 175417.851   738277.851   177526.661
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+165  Q.pfam+F+R8   87176.459    532 175416.917   742528.917   177533.685
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+172  Q.pfam+F+I+R6 87191.280    529 175440.560   736180.560   177545.391
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+173  Q.pfam+F+I+R7 87186.648    531 175435.296   740419.296   177548.085
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+186  Q.bird+R7     89697.280    511 180416.560   703680.560   182449.771
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+187  Q.bird+R8     89687.777    513 180401.553   707765.553   182442.722
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+194  Q.bird+I+R6   89722.865    510 180465.730   701685.730   182494.962
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+195  Q.bird+I+R7   89689.964    512 180403.928   705715.928   182441.117
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+196  Q.bird+I+R8   89678.420    514 180384.840   709804.840   182429.987
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+208  Q.bird+F+R7   89359.920    530 179779.839   742639.839   181888.649
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+209  Q.bird+F+R8   89351.453    532 179766.905   746878.905   181883.673
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+216  Q.bird+F+I+R6 89372.990    529 179803.979   740543.979   181908.810
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+217  Q.bird+F+I+R7 89355.867    531 179773.734   744757.734   181886.522
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+218  Q.bird+F+I+R8 89343.256    533 179752.511   748996.511   181873.257
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+230  Q.mammal+R7   89086.542    511 179195.084   702459.084   181228.294
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+231  Q.mammal+R8   89075.382    513 179176.764   706540.764   181217.933
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+238  Q.mammal+I+R6 89103.574    510 179227.149   700447.149   181256.380
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+239  Q.mammal+I+R7 89076.226    512 179176.451   704488.451   181213.641
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+240  Q.mammal+I+R8 89068.685    514 179165.370   708585.370   181210.518
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+252  Q.mammal+F+R7 88708.513    530 178477.026   741337.026   180585.835
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+253  Q.mammal+F+R8 88701.837    532 178467.673   745579.673   180584.440
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+260  Q.mammal+F+I+R6 88721.162    529 178500.324   739240.324   180605.154
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+261  Q.mammal+F+I+R7 88713.993    531 178489.986   743473.986   180602.774
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+262  Q.mammal+F+I+R8 88697.324    533 178460.649   747704.649   180581.395
+274  Q.insect+R7   89048.360    511 179118.719   702382.719   181151.930
+275  Q.insect+R8   89043.264    513 179112.529   706476.529   181153.697
+282  Q.insect+I+R6 89049.340    510 179118.679   700338.679   181147.911
+283  Q.insect+I+R7 89043.847    512 179111.694   704423.694   181148.883
+296  Q.insect+F+R7 87507.329    530 176074.657   738934.657   178183.467
+297  Q.insect+F+R8 87504.608    532 176073.217   743185.217   178189.984
+304  Q.insect+F+I+R6 87511.213    529 176080.426   736820.426   178185.256
+305  Q.insect+F+I+R7 87508.068    531 176078.137   741062.137   178190.925
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+318  Q.plant+R7    88878.027    511 178778.054   702042.054   180811.265
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+319  Q.plant+R8    88864.168    513 178754.336   706118.336   180795.504
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+326  Q.plant+I+R6  88879.517    510 178779.033   699999.033   180808.265
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+327  Q.plant+I+R7  88861.456    512 178746.913   704058.913   180784.102
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+328  Q.plant+I+R8  88858.248    514 178744.496   708164.496   180789.643
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+340  Q.plant+F+R7  87829.048    530 176718.097   739578.097   178826.906
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+341  Q.plant+F+R8  87819.464    532 176702.928   743814.928   178819.695
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+348  Q.plant+F+I+R6 87836.978    529 176731.956   737471.956   178836.786
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+349  Q.plant+F+I+R7 87824.857    531 176711.714   741695.714   178824.503
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+350  Q.plant+F+I+R8 87816.179    533 176698.358   745942.358   178819.104
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+362  Q.yeast+R7    89411.639    511 179845.278   703109.278   181878.488
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+363  Q.yeast+R8    89405.157    513 179836.313   707200.313   181877.482
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+370  Q.yeast+I+R6  89414.934    510 179849.868   701069.868   181879.099
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+371  Q.yeast+I+R7  89404.725    512 179833.449   705145.449   181870.639
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+372  Q.yeast+I+R8  89401.598    514 179831.196   709251.196   181876.343
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+384  Q.yeast+F+R7  87265.651    530 175591.302   738451.302   177700.112
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+385  Q.yeast+F+R8  87262.768    532 175589.536   742701.536   177706.303
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+392  Q.yeast+F+I+R6 87272.116    529 175602.231   736342.231   177707.062
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+393  Q.yeast+F+I+R7 87263.405    531 175588.811   740572.811   177701.599
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+394  Q.yeast+F+I+R8 87258.945    533 175583.889   744827.889   177704.635
+406  JTTDCMut+R7   88337.921    511 177697.841   700961.841   179731.052
+407  JTTDCMut+R8   88330.065    513 177686.130   705050.130   179727.298
+414  JTTDCMut+I+R6 88337.183    510 177694.367   698914.367   179723.599
+415  JTTDCMut+I+R7 88335.481    512 177694.961   703006.961   179732.151
+428  JTTDCMut+F+R7 87794.348    530 176648.697   739508.697   178757.506
+429  JTTDCMut+F+R8 87788.564    532 176641.128   743753.128   178757.896
+436  JTTDCMut+F+I+R6 87794.183    529 176646.366   737386.366   178751.197
+437  JTTDCMut+F+I+R7 87792.492    531 176646.985   741630.985   178759.773
+450  DCMut+R7      89455.346    511 179932.692   703196.692   181965.903
+451  DCMut+R8      89444.476    513 179914.952   707278.952   181956.121
+458  DCMut+I+R6    89455.943    510 179931.886   701151.886   181961.118
+459  DCMut+I+R7    89451.425    512 179926.850   705238.850   181964.040
+472  DCMut+F+R7    88681.828    530 178423.656   741283.656   180532.466
+473  DCMut+F+R8    88669.392    532 178402.785   745514.785   180519.552
+480  DCMut+F+I+R6  88684.124    529 178426.249   739166.249   180531.079
+481  DCMut+F+I+R7  88675.130    531 178412.261   743396.261   180525.049
+482  DCMut+F+I+R8  88666.543    533 178399.086   747643.086   180519.833
+494  VT+R7         88779.983    511 178581.966   701845.966   180615.176
+495  VT+R8         88770.616    513 178567.231   705931.231   180608.400
+502  VT+I+R6       88779.482    510 178578.964   699798.964   180608.196
+503  VT+I+R7       88770.039    512 178564.078   703876.078   180601.268
+504  VT+I+R8       88767.512    514 178563.025   707983.025   180608.172
+516  VT+F+R7       87986.438    530 177032.876   739892.876   179141.685
+517  VT+F+R8       87981.067    532 177026.135   744138.135   179142.902
+524  VT+F+I+R6     87986.008    529 177030.016   737770.016   179134.847
+525  VT+F+I+R7     87980.585    531 177023.170   742007.170   179135.958
+538  PMB+R7        89879.624    511 180781.247   704045.247   182814.458
+539  PMB+R8        89866.377    513 180758.754   708122.754   182799.922
+546  PMB+I+R6      89879.014    510 180778.027   701998.027   182807.259
+547  PMB+I+R7      89865.660    512 180755.320   706067.320   182792.510
+548  PMB+I+R8      89862.925    514 180753.851   710173.851   182798.998
+560  PMB+F+R7      89078.102    530 179216.204   742076.204   181325.013
+561  PMB+F+R8      89071.049    532 179206.097   746318.097   181322.864
+568  PMB+F+I+R6    89079.532    529 179217.065   739957.065   181321.895
+569  PMB+F+I+R7    89070.419    531 179202.838   744186.838   181315.626
+570  PMB+F+I+R8    89067.739    533 179201.477   748445.477   181322.223
+582  Blosum62+R7   89951.081    511 180924.161   704188.161   182957.372
+583  Blosum62+R8   89945.693    513 180917.386   708281.386   182958.555
+590  Blosum62+I+R6 89952.788    510 180925.576   702145.576   182954.808
+591  Blosum62+I+R7 89944.470    512 180912.941   706224.941   182950.130
+592  Blosum62+I+R8 89941.360    514 180910.720   710330.720   182955.867
+604  Blosum62+F+R7 88814.574    530 178689.148   741549.148   180797.957
+605  Blosum62+F+R8 88810.624    532 178685.248   745797.248   180802.015
+612  Blosum62+F+I+R6 88818.222    529 178694.443   739434.443   180799.274
+613  Blosum62+F+I+R7 88809.534    531 178681.069   743665.069   180793.857
+614  Blosum62+F+I+R8 88806.711    533 178679.421   747923.421   180800.167
+626  Dayhoff+R7    89437.599    511 179897.197   703161.197   181930.408
+627  Dayhoff+R8    89427.095    513 179880.190   707244.190   181921.359
+634  Dayhoff+I+R6  89438.004    510 179896.007   701116.007   181925.239
+635  Dayhoff+I+R7  89427.462    512 179878.925   705190.925   181916.114
+636  Dayhoff+I+R8  89423.602    514 179875.204   709295.204   181920.352
+648  Dayhoff+F+R7  88664.857    530 178389.713   741249.713   180498.523
+649  Dayhoff+F+R8  88652.191    532 178368.381   745480.381   180485.149
+656  Dayhoff+F+I+R6 88667.078    529 178392.155   739132.155   180496.986
+657  Dayhoff+F+I+R7 88653.970    531 178369.940   743353.940   180482.729
+658  Dayhoff+F+I+R8 88649.611    533 178365.221   747609.221   180485.967
+670  mtREV+R7      94376.594    511 189775.188   713039.188   191808.398
+671  mtREV+R8      94370.851    513 189767.702   717131.702   191808.871
+678  mtREV+I+R6    94400.788    510 189821.575   711041.575   191850.807
+679  mtREV+I+R7    94394.873    512 189813.746   715125.746   191850.936
+692  mtREV+F+R7    89660.981    530 180381.963   743241.963   182490.772
+693  mtREV+F+R8    89649.696    532 180363.392   747475.392   182480.159
+700  mtREV+F+I+R6  89682.604    529 180423.207   741163.207   182528.038
+701  mtREV+F+I+R7  89666.161    531 180394.322   745378.322   182507.110
+702  mtREV+F+I+R8  89646.789    533 180359.579   749603.579   182480.325
+714  mtART+R7      97758.388    511 196538.775   719802.775   198571.986
+715  mtART+R8      97717.411    513 196460.823   723824.823   198501.991
+722  mtART+I+R6    97787.715    510 196595.429   717815.429   198624.661
+723  mtART+I+R7    97745.017    512 196514.035   721826.035   198551.224
+724  mtART+I+R8    97709.065    514 196446.130   725866.130   198491.278
+736  mtART+F+R7    92532.912    530 186125.823   748985.823   188234.633
+737  mtART+F+R8    92504.657    532 186073.315   753185.315   188190.082
+744  mtART+F+I+R6  92551.164    529 186160.328   746900.328   188265.159
+745  mtART+F+I+R7  92507.411    531 186076.822   751060.822   188189.611
+746  mtART+F+I+R8  92486.918    533 186039.835   755283.835   188160.581
+758  mtZOA+R7      93386.739    511 187795.477   711059.477   189828.688
+759  mtZOA+R8      93369.947    513 187765.894   715129.894   189807.063
+766  mtZOA+I+R6    93401.736    510 187823.472   709043.472   189852.704
+767  mtZOA+I+R7    93382.718    512 187789.437   713101.437   189826.626
+768  mtZOA+I+R8    93357.872    514 187743.744   717163.744   189788.891
+780  mtZOA+F+R7    89921.017    530 180902.034   743762.034   183010.843
+781  mtZOA+F+R8    89909.846    532 180883.691   747995.691   183000.459
+788  mtZOA+F+I+R6  89923.000    529 180903.999   741643.999   183008.830
+789  mtZOA+F+I+R7  89900.537    531 180863.074   745847.074   182975.862
+790  mtZOA+F+I+R8  89884.509    533 180835.018   750079.018   182955.764
+802  mtMet+R7      94907.003    511 190836.006   714100.006   192869.217
+803  mtMet+R8      94890.826    513 190807.653   718171.653   192848.821
+810  mtMet+I+R6    94923.165    510 190866.331   712086.331   192895.562
+811  mtMet+I+R7    94894.655    512 190813.310   716125.310   192850.499
+812  mtMet+I+R8    94883.073    514 190794.146   720214.146   192839.293
+824  mtMet+F+R7    89507.728    530 180075.456   742935.456   182184.265
+825  mtMet+F+R8    89481.586    532 180027.173   747139.173   182143.940
+832  mtMet+F+I+R6  89497.488    529 180052.975   740792.975   182157.806
+833  mtMet+F+I+R7  89486.526    531 180035.053   745019.053   182147.841
+834  mtMet+F+I+R8  89480.258    533 180026.515   749270.515   182147.261
+846  mtVer+R7      94719.709    511 190461.419   713725.419   192494.630
+847  mtVer+R8      94707.060    513 190440.120   717804.120   192481.288
+854  mtVer+I+R6    94741.293    510 190502.586   711722.586   192531.818
+855  mtVer+I+R7    94709.149    512 190442.298   715754.298   192479.488
+856  mtVer+I+R8    94698.738    514 190425.477   719845.477   192470.624
+868  mtVer+F+R7    90575.843    530 182211.686   745071.686   184320.495
+869  mtVer+F+R8    90546.040    532 182156.079   749268.079   184272.847
+876  mtVer+F+I+R6  90566.756    529 182191.511   742931.511   184296.342
+877  mtVer+F+I+R7  90552.148    531 182166.296   747150.296   184279.085
+878  mtVer+F+I+R8  90547.534    533 182161.069   751405.069   184281.815
+890  mtInv+R7      95809.031    511 192640.062   715904.062   194673.272
+891  mtInv+R8      95788.631    513 192603.262   719967.262   194644.430
+898  mtInv+I+R6    95814.545    510 192649.091   713869.091   194678.323
+899  mtInv+I+R7    95795.611    512 192615.222   717927.222   194652.412
+900  mtInv+I+R8    95784.788    514 192597.575   722017.575   194642.722
+912  mtInv+F+R7    88856.037    530 178772.073   741632.073   180880.883
+913  mtInv+F+R8    88828.109    532 178720.218   745832.218   180836.986
+920  mtInv+F+I+R6  88850.087    529 178758.174   739498.174   180863.005

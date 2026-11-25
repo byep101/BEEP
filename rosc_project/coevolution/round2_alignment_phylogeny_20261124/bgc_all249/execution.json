@@ -1,0 +1,39 @@
+{
+  "started_utc": "2026-11-24T08:48:03.601780+00:00",
+  "completed_utc": "2026-11-24T08:50:06.961255+00:00",
+  "argv": [
+    "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/scripts/review_stage2_context.py",
+    "--all-candidates"
+  ],
+  "blast_argv": [
+    "blastp",
+    "-query",
+    "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/bgc_all249/reference_markers.faa",
+    "-subject",
+    "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/bgc_all249/neighborhood_proteins.faa",
+    "-evalue",
+    "1e-5",
+    "-max_target_seqs",
+    "10000",
+    "-num_threads",
+    "2",
+    "-seg",
+    "yes",
+    "-outfmt",
+    "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore qcovs"
+  ],
+  "returncode": 0,
+  "script_sha256": "54aa9463e8be6a3f5a0bbec08278c88f50931fbda997e3c18e6e2fab7d4de09c",
+  "review_queue_candidates": 249,
+  "contexts_collected": 249,
+  "errors": [
+    {
+      "sequence_id": "RosC_H000005",
+      "accession": "WP_152486478.1",
+      "error": "No mapped IPG genomic instance; GenPept saved for provenance review"
+    }
+  ],
+  "biological_gate": "HOLD",
+  "functional_assignments": "not certified",
+  "independent_translation_required": true
+}

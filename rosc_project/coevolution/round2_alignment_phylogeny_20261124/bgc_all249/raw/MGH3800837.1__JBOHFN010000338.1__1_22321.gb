@@ -1,0 +1,214 @@
+LOCUS       JBOHFN010000338         3989 bp    DNA     linear   ENV 02-JUN-2025
+DEFINITION  MAG: Pseudonocardiaceae bacterium isolate SE1516_maxbin2.bin.3_sub
+            NODE_1430_length_3989_cov_0.993786, whole genome sequence.
+ACCESSION   JBOHFN010000338 JBOHFN010000000
+VERSION     JBOHFN010000338.1
+DBLINK      BioProject: PRJNA1048116
+            BioSample: SAMN48692360
+KEYWORDS    WGS; ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Pseudonocardiaceae bacterium (cave metagenome)
+  ORGANISM  Pseudonocardiaceae bacterium
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Pseudonocardiales; Pseudonocardiaceae.
+REFERENCE   1  (bases 1 to 3989)
+  AUTHORS   Bay,S., Chown,S. and Greening,C.
+  TITLE     Microbial aerotrophy enables continuous primary production in
+            diverse cave ecosystems
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 3989)
+  AUTHORS   Ni,G.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-MAY-2025) Microbiology, Monash University, Innovation
+            Walk, Melbourne, VIC 3800, Australia
+COMMENT     The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: MAR-2023
+            Assembly Method        :: metaSPAdes v. 3.15.5
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 40x
+            Sequencing Technology  :: Illumina NovaSeq6000 (PE 2x150bp)
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI
+            Annotation Date                   :: 05/28/2025 22:15:31
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 6,755
+            CDSs (total)                      :: 6,697
+            Genes (coding)                    :: 6,512
+            CDSs (with protein)               :: 6,512
+            Genes (RNA)                       :: 58
+            rRNAs                             :: 1, 1 (5S, 23S)
+            partial rRNAs                     :: 1, 1 (5S, 23S)
+            tRNAs                             :: 54
+            ncRNAs                            :: 2
+            Pseudo Genes (total)              :: 185
+            CDSs (without protein)            :: 185
+            Pseudo Genes (ambiguous residues) :: 0 of 185
+            Pseudo Genes (frameshifted)       :: 49 of 185
+            Pseudo Genes (incomplete)         :: 156 of 185
+            Pseudo Genes (internal stop)      :: 12 of 185
+            Pseudo Genes (multiple problems)  :: 31 of 185
+            CRISPR Arrays                     :: 1
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..3989
+                     /organism="Pseudonocardiaceae bacterium"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="NODE_1430_length_3989_cov_0.993786"
+                     /isolate="SE1516_maxbin2.bin.3_sub"
+                     /isolation_source="biofilm from cave"
+                     /db_xref="taxon:1873463"
+                     /environmental_sample
+                     /geo_loc_name="Australia: Victoria"
+                     /collection_date="2021-11"
+                     /metagenome_source="cave metagenome"
+                     /note="metagenomic"
+     gene            <1..1045
+                     /locus_tag="ACRDTD_11980"
+     CDS             <1..1045
+                     /locus_tag="ACRDTD_11980"
+                     /inference="COORDINATES: protein motif:HMM:NF019310.6"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0022857 - transmembrane transporter
+                     activity [Evidence IEA];
+                     GO_process: GO:0055085 - transmembrane transport [Evidence
+                     IEA]"
+                     /codon_start=2
+                     /transl_table=11
+                     /product="MFS transporter"
+                     /protein_id="MGH3800836.1"
+                     /translation="ITGLPFSGPVVHRLGPARAVLAASLTVTTGLLPLAAGLQIGIVG
+                     LAAVGFVLIGLGIGIWDVAMNVAGADVEQRLGRSLMPRLHAAFSLGTVAGAGVGAASA
+                     AAGVPLAVQVLVVAALVAVAMAVAVRFFLPVHHDAAQKASGGSGVLAAWREPRTLLIG
+                     LLVLGFAFIEGSANDWIAVAMVDGYGTSEAVGAIGFGLFVSAMTVGRLIGGSALERFG
+                     RVAVLRATAVTTLAGLLVVSLGGSTLLALTGAALWGLGASLGFPVGMSAAADDPARAA
+                     ARVSVVSSIGYAAFLAGPPLIGLVAESAGIRRALLVVLGALALGVLASGASRPLATPD
+                     EEPSTRCDGGRAG"
+     gene            complement(1107..2321)
+                     /locus_tag="ACRDTD_11985"
+     CDS             complement(1107..2321)
+                     /locus_tag="ACRDTD_11985"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_018331226.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0004497 - monooxygenase activity [Evidence
+                     IEA];
+                     GO_function: GO:0005506 - iron ion binding [Evidence IEA];
+                     GO_function: GO:0016705 - oxidoreductase activity, acting
+                     on paired donors, with incorporation or reduction of
+                     molecular oxygen [Evidence IEA];
+                     GO_function: GO:0020037 - heme binding [Evidence IEA]"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="cytochrome P450"
+                     /protein_id="MGH3800837.1"
+                     /translation="MTKLRVGSTSPTTQFTVPPTTEDGGHALLPWLREMRDEHPVWRD
+                     AHDVWHVFRYADVARVISDPQVFSSDVGRVLPAAQRFSAGNLLQTDPPRHHQLRRLVG
+                     AAFSPKVVTGLASRIAEVTRELLDATGGATEFDLISALAYPLPVTVIAELLGLPASDR
+                     ELFRTWADKLLTLDVAGPDDPEFARKIDEATAELLDYLHEHCRDRRGHPRDDLISRLA
+                     VVEADGQRLTDEEVVNFSLVLLLAGHITTTALLGNTVLCLDAHPEVWAALHADRSLVE
+                     ATLEEVLRYRSSFTLVTRVTMVETELAGQVIPADALILPWLLSANRDDRQFANPDRFD
+                     IYRSSRHHLAFGHGIHFCIGQLLARVEARVAVGVLLDRYAEIRLTPGVPLEFYGQGIF
+                     AARNLPVTVRYA"
+     gene            complement(2509..3669)
+                     /locus_tag="ACRDTD_11990"
+     CDS             complement(2509..3669)
+                     /locus_tag="ACRDTD_11990"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_016697536.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology.
+                     GO_function: GO:0003677 - DNA binding [Evidence IEA]"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="helix-turn-helix domain-containing protein"
+                     /protein_id="MGH3800838.1"
+                     /translation="MAREPEPIVERRRALGAQLATFREAAELTQGRLAQAAHCDRTTV
+                     NHIEKGRSRGDERFWEATDKAVQANGALLAGFYEVEAAKQGCDQQQQAAHLADVRAKA
+                     DAWRSGRRAEGIVDTFTLASDTASGSTFDEADRLAYVADNPRQVDRVVLKSLAVVLHE
+                     SRRLEDAIGAVPLLPAVRAQLVLFERLVVEARGPFRRRVVLLGSQYAQFAAWLHSSAD
+                     QPHRAHAYYDRATEWGLEADDPNMVATVLSMKGHLACRLNQLGPMLGLSEAAGQHKRA
+                     SPGVRSLAVQQAARAHALLGDGDACNHGLDMATVLADRAAARLDREPPWIYFFSPDYL
+                     VMQRGRAYRYLGRYQQAEELLAAGLAALPPEIRHAEWALTYERDLEAVRERV"
+ORIGIN      
+        1 gatcacagga ctgccgttct ccgggccggt cgtgcaccgg ctcggcccgg cccgcgccgt
+       61 gctggctgcc tccttgacgg tcacgacggg gctactcccc ctggccgccg ggctgcagat
+      121 cggcattgtc ggtctggcgg cggtcggttt cgtgctcatc gggctcggaa tcgggatctg
+      181 ggacgtcgcg atgaacgtgg cgggcgccga cgtcgagcag cggctgggcc gatccctgat
+      241 gccgcggctg cacgccgcgt tcagtctcgg cacggtggcg ggggccggcg tcggggcggc
+      301 gtcggcggcc gccggtgtgc cgctggccgt gcaggtactc gtcgtcgcgg cgctggtggc
+      361 cgtggcgatg gccgtcgcgg tccgcttctt tctgcccgtg caccacgacg ccgcgcagaa
+      421 ggcatccggc ggttccgggg tgctggcggc ctggcgcgag ccgcggacat tgctgatcgg
+      481 gttgctggtg ctcgggttcg ccttcatcga gggttcggcc aacgactgga tcgccgtggc
+      541 gatggtcgac ggttacggca cgagcgaggc cgtcggtgcg atcggcttcg gtctgttcgt
+      601 ctcggcgatg accgtcggcc ggctgatcgg gggctcggct ttggagcggt tcggtcgcgt
+      661 cgccgtactg cgggcgaccg ccgtcaccac tttggccggc ttgcttgtcg tctcgctggg
+      721 cggcagcacc ctattagcgc tgaccggggc cgcgctgtgg ggcctggggg cgtcgctggg
+      781 gtttccggtc gggatgagcg cggccgccga cgacccggcg agggccgccg ctcgggtgtc
+      841 ggtggtgagc tcgatcggct acgcagcgtt cttagccggt ccgccgctca tcggtctggt
+      901 agcggagagc gcggggatcc ggcgagcgct gttggtcgtg ctcggcgcgc tcgcgctcgg
+      961 cgtgctggcg tcgggtgcgt cgcggccgct cgccacgccg gacgaggagc ccagcacccg
+     1021 ctgcgacggc ggtcgtgccg gctgacctgt gcactggttc ttggccgaca tgtcacctgc
+     1081 ggacggcgtt cacgggtgcg cttggttcag gcataacgca cggtcaccgg gaggttccgg
+     1141 gcggcgaaga tgccctggcc gtagaactcc agcggtaccc cgggggtcag gcggatctcg
+     1201 gcgtagcggt cgagcagcac acctaccgcg accctggcct ccactcgggc cagtagctgg
+     1261 ccgatgcaga agtggatgcc gtgaccaaag gccaggtggt ggcgggaaga gcggtagatg
+     1321 tcgaaccggt ccgggttggc gaactgccga tcgtcgcggt tggcggacag cagccacggc
+     1381 aagataagcg catccgccgg gatgacctgc ccggccagtt cggtctcgac catggtcact
+     1441 cgggtgacca gggtgaacga ggagcggtaa cgcaggacct cctcgagggt ggcctcgacc
+     1501 aacgagcggt cggcgtgcag cgcggcccac acctcggggt gggcgtctag gcacagcacg
+     1561 gtgtttccga gcagcgcggt ggtggtgatg tgcccggcca gaagtagcac gagggagaag
+     1621 ttcacgacct cctcgtccgt cagtcgctgg ccgtcggcct ccacgacggc cagcctgctg
+     1681 atcaggtcat cccgtgggtg gccacgccgg tcccggcaat gctcatgcag gtaatcgagc
+     1741 agctccgcgg tggcctcatc gatcttccgg gcgaactcgg ggtcgtccgg gccggccacg
+     1801 tccagggtga gcagcttgtc cgcccaggtt cggaacagct cacggtcgga ggcgggcagg
+     1861 ccgagcagct cggcgatgac agtcaccggc agcgggtagg ccagggcaga gatgaggtcg
+     1921 aactcggtgg ctccgccggt ggcgtcgagt agctcgcggg tgacctcggc gatgcgggaa
+     1981 gcgagcccgg tgacgacttt cggactgaac gcggcaccga ccagtcgacg cagctgatgg
+     2041 tggcgcggcg gatcggtctg gagcaggttg cccgcgctga accgctgtgc cgccgggagc
+     2101 acccggccca cgtcggagga gaacacctgc gggtcggaga tcacccgcgc cacgtcggcg
+     2161 tagcggaaca catgccagac gtcgtgcgca tcgcgccaca ccgggtgttc atcgcgcatc
+     2221 tcgcgcagcc aaggcagcaa ggcgtggccg ccgtcctcgg tggtcggcgg gacagtgaat
+     2281 tgggtggtgg gtgacgttga tcccacccgc agcttcgtca tctcgacgtc ctctcccctc
+     2341 cggcggctca aacgagtaac cacaggaaga gggcaagcaa cgcccggtag atacgtcatg
+     2401 gtctgtgctg tcgtcgctgg tcgctgagga cctgcgagcg tccctgccga gcttccgtgc
+     2461 tcatcggtga ggaccaactg ccggccgagg agtgggccac cgcgccgtct ataccctctc
+     2521 ccgcaccgcc tcaagatccc gctcatatgt cagcgcccat tcggcatgac ggatctccgg
+     2581 aggcagtgcg gccagtccgg cagccaagag ttcttcggct tgctggtagc gccccagata
+     2641 gcgataagcc cgaccgcgct gcatgacgag gtaatccggc gagaagaagt agatccatgg
+     2701 cggttctcgg tcaagacggg cggcagctct gtccgctaag accgtagcca tgtcaaggcc
+     2761 atggttacag gcatcgccat cgccgagcaa agcgtgagca cgggctgcct gctggacagc
+     2821 caatgaacgc acgcccggcg aagcgcgctt gtgctgtccg gccgcctcgc tcaatccgag
+     2881 catcggacca agctggttca agcggcaggc tagatgcccc ttcattgaca agacagtcgc
+     2941 aaccatgttg gggtcgtcag cttcaagccc ccattcggtt gcccggtcgt agtaggcatg
+     3001 cgccctatgt ggttgatcgg cgctgctgtg cagccaggcc gcaaattgcg cgtactggct
+     3061 acctagtaat accacccggc gacgaaacgg accgcgcgcc tccactacca aacgctcaaa
+     3121 cagaacaagt tgcgcacgga ctgcgggcag caacggcacc gcaccaatcg catcttcgag
+     3181 ccggcgtgat tcgtgcagaa caacggccag tgacttcagc acgacacggt caacctgtcg
+     3241 cggattgtcg gcaacatacg ccaagcgatc tgcctcatcg aaggtcgaac cactggcagt
+     3301 atccgaagcc agggtgaaag tatctacaat tccctcagct cggcgaccgc tccgccaggc
+     3361 atcggctttt gctcgtacgt cggcaaggtg cgccgcttgc tgttgctggt cgcatccctg
+     3421 cttggcagct tctacctcat agaagccagc cagcaaggca ccgtttgctt ggacggcttt
+     3481 gtcagtcgct tcccaaaacc gctcgtcgcc acggcttcgg cccttctcga tgtggttcac
+     3541 ggtggtgcgg tcgcagtggg cggcttgagc aagccgacct tgggtcagct ctgcggcttc
+     3601 tcggaaggtg gcgagctgag caccgagggc acgacggcgc tcaacgatcg gctccggttc
+     3661 acgtgccatg tggatcgatc ctcatatctc tggcgagtca ctcgattcgg ctggtggaac
+     3721 atagggtagt cgcgctaccg acctgtggcc gtcacccgca cgcagtgtcg cacacccggc
+     3781 gtccttcgct tggctccctc ccacggcccc acggccggga tgacgacttc acctgcgcgg
+     3841 taggcgcctg ttggtcaggc gaaggaatgg gggtgtcacc gttgccggtt acgcctgcgc
+     3901 catatcccga atcccacccg tttgcttggt tcccacttgc ggggcagcgg catgccattg
+     3961 atcggcgtga tcgcaatgct ccgttagga
+//
+

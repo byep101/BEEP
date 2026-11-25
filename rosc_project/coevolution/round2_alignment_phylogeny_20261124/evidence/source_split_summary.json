@@ -1,0 +1,40 @@
+{
+  "comparisons": [
+    {
+      "marker": "RosC",
+      "reference": "BAM35932.1",
+      "reference_length": 405,
+      "MIBiG_protein": "QLD23833.1",
+      "MIBiG_protein_length": 410,
+      "same_sequence": false,
+      "aligned_residue_pairs": 405,
+      "identical_pairs": 353,
+      "mismatch_pairs": 52,
+      "reference_positions_without_target": 0,
+      "target_positions_without_reference": 5,
+      "paired_identity": 0.8716049382716049,
+      "reference_sequence_sha256": "1df43df3a00b69e83096b7fb3fe59a8aa77966a8d4092b538e5408dbbb83c463",
+      "target_sequence_sha256": "b3510a49d44cab9aead9cf577280e5ea1e83ba4ea98a6a06a40983a26c3d13e8"
+    },
+    {
+      "marker": "RosD",
+      "reference": "BAM35933.1",
+      "reference_length": 403,
+      "MIBiG_protein": "QLD23834.1",
+      "MIBiG_protein_length": 402,
+      "same_sequence": false,
+      "aligned_residue_pairs": 402,
+      "identical_pairs": 338,
+      "mismatch_pairs": 64,
+      "reference_positions_without_target": 1,
+      "target_positions_without_reference": 0,
+      "paired_identity": 0.8407960199004975,
+      "reference_sequence_sha256": "163565105cc0c8c789bc93fca45c7dfec1831d3cd148be311c0606e0bc600baa",
+      "target_sequence_sha256": "2035956d89c0be8bb2bce0ae5301561daeed21e5f73e73cfbc9c6b53c3846d9b"
+    }
+  ],
+  "method": "Global protein alignment, BLOSUM62, gap open -10, gap extend -0.5; deterministic first optimum",
+  "source_region": "CP058322.1:1361829..1422030",
+  "reference_locus": "AB740326.1",
+  "conclusion": "Related RosC/RosD context, different proteins and genomic sources; retain separate numbering and provenance"
+}

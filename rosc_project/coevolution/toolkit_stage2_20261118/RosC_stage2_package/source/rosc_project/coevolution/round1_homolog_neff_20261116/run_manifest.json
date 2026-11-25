@@ -1,0 +1,98 @@
+{
+  "run_id": "round1_homolog_neff_20261116",
+  "finalized_utc": "2026-11-16T00:55:29.739921+00:00",
+  "client_date": "2026-11-16",
+  "timezone": "Asia/Tokyo",
+  "scope": "Homolog, dual-reference QC, MSA, Neff only",
+  "decision": {
+    "stage1_status": "COMPLETE_VALIDATED",
+    "depth_decision": "PLANNING_TARGET_MET",
+    "biological_interpretation": "HOLD",
+    "MI_DCA": "NOT_RUN",
+    "N": 250,
+    "L": 382,
+    "Neff": 136.1173853923854,
+    "Neff_over_L": 0.35632823401148006,
+    "planning_threshold": 0.3,
+    "threshold_is_not_DCA_validity_guarantee": true,
+    "blockers": [
+      "RosC orthology/function not established",
+      "Phylogenetic/paralog grouping pending",
+      "Candidate BGC neighborhood pending",
+      "FG-loop alignment stability pending"
+    ],
+    "L176": {
+      "occupancy": 0.604,
+      "model_status": "filtered_low_occupancy",
+      "full_MSA_retained": true,
+      "threshold_unchanged": 0.7
+    },
+    "next_run_policy": "New run ID for new inputs, curated family set or method changes"
+  },
+  "reference_validation": "00_reference/reference_validation.json",
+  "search_record": "01_search/batch01_clusterednr_actinomycetota/search_record.json",
+  "search_RID": "FMMKXJ5W014",
+  "screen_settings": {
+    "identity_percent": [
+      25,
+      95
+    ],
+    "reference_span_pct_min": 70,
+    "qcovs_pct_min": 70,
+    "evalue_max": 1e-20,
+    "length_ratio": [
+      0.75,
+      1.25
+    ],
+    "ambiguity_max": 0.01,
+    "RosC_RosD_bit_score_margin": 0.05,
+    "BLAST_FIELDS": "qseqid sseqid pident length qstart qend evalue bitscore qcovs ppos"
+  },
+  "prepare_settings": {
+    "coverage_min": 0.7,
+    "occupancy_min": 0.7,
+    "theta": 0.8,
+    "shared_fraction_min": 0.7,
+    "anchors": {
+      "283": "E",
+      "286": "R",
+      "354": "C"
+    },
+    "self_included": true,
+    "exact_dedup_after_projection": true,
+    "max_naive_N": 1500
+  },
+  "methods_deviations": [
+    "NCBI URL API and EFetch used instead of manual web export",
+    "WSL computation on existing Windows-mounted repository, not a Linux-filesystem checkout"
+  ],
+  "toolkit_modified": false,
+  "all_existing_raw_inputs_unchanged": true,
+  "source_code_hashes": {
+    "coevolution/scripts/audit_reference.py": "d816c56b639a0610ea5f61993b2a6255d998effa18862ee3eb2acecfeca7d909",
+    "coevolution/scripts/finalize_stage1.py": "faca03acfd7652c1f578a44fb63133259b2fb462b34698731639d404b3f7dd32",
+    "coevolution/scripts/run_stage1.py": "7dab8ae6db28cf91bbabe9017d5691181e5ae20837899bbe2a47ad3a6bdc26fc",
+    "coevolution/scripts/search_ncbi.py": "a6dd7ec751127b899bb03f70bc0c14da4bb9088e194a4e3bd5bf7995a0a68761",
+    "coevolution/scripts/validate_stage1.py": "0db1d2dcd27a05be26c10b06c6bc51036340b6ec895a216fd7c952116a01cb1c",
+    "coevolution/toolkit_v1/RosC_Stage1_Toolkit/README.md": "2913cc872bcde5be23b0418ab7b9095c2bc56487fdb3278271d0ffb3a7e6c006",
+    "coevolution/toolkit_v1/RosC_Stage1_Toolkit/RosC_BAM35932.1.fasta": "c450ac3bf2ff936e594e8b41175253b6b4cde70291434df6d77aad65bf413b25",
+    "coevolution/toolkit_v1/RosC_Stage1_Toolkit/RosD_BAM35933.1.fasta": "c6f976b61138ee8254096dcf00bf220f9f1b1862d878e4c23565a4d8355e8331",
+    "coevolution/toolkit_v1/RosC_Stage1_Toolkit/SOURCE_SHA256SUMS.txt": "8342fe018d8ca5bb6a3b0124d7f75d1418d02b9c17aa5560a4d62bc373eb3ad9",
+    "coevolution/toolkit_v1/RosC_Stage1_Toolkit/rosc_stage1.py": "1fc71c2d22a46db9ec83b81215663db9e2467123f5defac01f38e06eeb659c65",
+    "coevolution/toolkit_v1/RosC_Stage1_Toolkit/tests/integration_mock.py": "a456e83e1d0aa02a31507ab22d3eade3cb743ec69e9bf596bb05fe095da4ee60",
+    "coevolution/toolkit_v1/RosC_Stage1_Toolkit/tests/smoke.py": "01923297cc2ec37b8b20ade61b6749bbde97001295487735b03d76c164717d04"
+  },
+  "source_archive_hashes": {
+    "operation_manual_v1.0.docx": "3866c6042751fdd40646a772faa763e1951633e17139a8851de5da8f0c5d81b9",
+    "RosC_Stage1_Toolkit_v1.zip": "4b075ba047842b43f769fa0542679be32b76ed16923fcb1d4c039622c1a681f3"
+  },
+  "authoritative_outputs": {
+    "03_msa/RosC_full_MSA.faa": "1e28fc7bfd8c95b3be6876bfac5a5326a4f8fada57d7493b1e09e1d86a3adfee",
+    "04_prepare/focus_cov70.faa": "a2d564d1d70202467660ea6e546d82ca500cc4a73cd3ac11851b63e1dff98cd7",
+    "04_prepare/column_map.tsv": "69120bd7d7ff22d7942ee6e63d2e7788e3525a1d2d55fd162ab0d24e22171788",
+    "04_prepare/weights.txt": "bf4ec28d350b8b443a16c9d1e88e4341bd62aa15a4314bcb437210bc984e0ad8"
+  },
+  "validation_file": "05_qc/independent_validation.json",
+  "hashes_file": "frozen_sha256.tsv",
+  "audit_bundle": "RosC_stage1_review_bundle.zip"
+}

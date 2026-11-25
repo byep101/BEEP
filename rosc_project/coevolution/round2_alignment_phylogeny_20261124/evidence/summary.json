@@ -1,0 +1,83 @@
+{
+  "run_id": "round2_alignment_phylogeny_20261124",
+  "sequence_preservation_pass": true,
+  "baseline_full_columns": 697,
+  "LINSI_full_columns": 672,
+  "with_RosD_full_columns": 669,
+  "L176": {
+    "reference_position": 176,
+    "baseline_occupancy": 0.604,
+    "LINSI_occupancy": 1.0,
+    "both_observed": 151,
+    "same_raw_residue": 24,
+    "both_gap": 0,
+    "changed_mapping": 226,
+    "stable_among_both_observed": 0.15894039735099338,
+    "changed_fraction_all250": 0.904,
+    "RosD_addition_changed_count": 3
+  },
+  "L176_LINSI_residue_counts": {
+    "L": 35,
+    "M": 13,
+    "P": 18,
+    "G": 13,
+    "Q": 31,
+    "V": 37,
+    "A": 21,
+    "R": 7,
+    "H": 1,
+    "E": 26,
+    "I": 20,
+    "N": 2,
+    "K": 4,
+    "S": 6,
+    "D": 10,
+    "T": 5,
+    "F": 1
+  },
+  "sites_with_any_changed_mapping": 92,
+  "FG160_195_changed_cells": 2491,
+  "FG160_195_total_cells": 9000,
+  "RosD_addition_L176_changed_count": 3,
+  "diagnostic_projection": {
+    "full_msa_length": 672,
+    "initial_rows": 250,
+    "final_rows": 250,
+    "model_length": 396,
+    "RosC_positions": {
+      "283": "E",
+      "286": "R",
+      "354": "C",
+      "107": "P",
+      "176": "L",
+      "248": "S",
+      "254": "S",
+      "277": "V",
+      "319": "I"
+    },
+    "Neff": 138.62795815295817,
+    "Neff_per_L": 0.35007060139635904,
+    "independent_weight_check": true,
+    "sequence_exclusions": 0,
+    "scope": "alignment sensitivity only; NOT curated; NOT a replacement of frozen Stage 1; no MIp/DCA",
+    "L176_model_column": 167,
+    "L176_biological_interpretation": "HOLD due to unstable residue correspondence"
+  },
+  "BGC": {
+    "queue": 16,
+    "located_candidates": 15,
+    "translation_verified": 15,
+    "no_genomic_location": [
+      "WP_152486478.1"
+    ],
+    "unreviewed_candidates": 233,
+    "candidate_windows_touching_contig_ends": 7,
+    "high_context_priority": [
+      "WP_132399640.1",
+      "WP_271685481.1"
+    ]
+  },
+  "biological_gate": "HOLD",
+  "MIp_DCA_status": "NOT_RUN",
+  "frozen_stage1_replaced": false
+}

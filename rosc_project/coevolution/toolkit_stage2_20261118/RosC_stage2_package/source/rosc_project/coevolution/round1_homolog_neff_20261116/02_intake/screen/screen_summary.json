@@ -1,0 +1,29 @@
+{
+  "completed_utc": "2026-11-16T00:50:15.787337+00:00",
+  "input_candidates": 250,
+  "auto_provisional_RosC": 249,
+  "manual_review": 0,
+  "numerical_or_nohit_excluded": 1,
+  "statuses": {
+    "exclude_numeric": 1,
+    "retain_provisional_RosC_preferred": 249
+  },
+  "coverage_definition": "local BLAST qcovs separate from ppos; best-HSP span also required",
+  "label_scope": "provisional protein similarity; RosC orthology/BGC NOT established",
+  "settings": {
+    "identity_percent": [
+      25,
+      95
+    ],
+    "reference_span_pct_min": 70,
+    "qcovs_pct_min": 70,
+    "evalue_max": 1e-20,
+    "length_ratio": [
+      0.75,
+      1.25
+    ],
+    "ambiguity_max": 0.01,
+    "RosC_RosD_bit_score_margin": 0.05,
+    "BLAST_FIELDS": "qseqid sseqid pident length qstart qend evalue bitscore qcovs ppos"
+  }
+}

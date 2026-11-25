@@ -1,0 +1,44 @@
+{
+  "completed_utc": "2026-11-24T08:29:20.316264+00:00",
+  "blast_argv": [
+    "blastp",
+    "-query",
+    "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/bgc_review/reference_markers.faa",
+    "-subject",
+    "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/bgc_review/neighborhood_proteins.faa",
+    "-evalue",
+    "1e-5",
+    "-max_target_seqs",
+    "10000",
+    "-num_threads",
+    "2",
+    "-seg",
+    "yes",
+    "-outfmt",
+    "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore qcovs"
+  ],
+  "returncode": 0,
+  "script_sha256": "60876129b7758fb4d4f7e1b14bb6e27e43a606400a28617e8eda7b860e494aab",
+  "review_queue_candidates": 16,
+  "contexts_collected": 16,
+  "errors": [
+    {
+      "sequence_id": "RosC_H000005",
+      "accession": "WP_152486478.1",
+      "error": "No mapped IPG genomic instance"
+    },
+    {
+      "sequence_id": "RosC_H000132",
+      "accession": "WP_146164341.1",
+      "error": "Candidate translation mismatch"
+    },
+    {
+      "sequence_id": "RosC_H000234",
+      "accession": "WP_157736748.1",
+      "error": "Candidate translation mismatch"
+    }
+  ],
+  "biological_gate": "HOLD",
+  "functional_assignments": "not certified",
+  "independent_translation_required": true
+}

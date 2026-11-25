@@ -1,0 +1,87 @@
+{
+  "subrun_id": "TylI_comparator_20261125",
+  "status": "EXPLORATORY_COMPLETE",
+  "N": 252,
+  "L": 395,
+  "input_sequences_preserved": true,
+  "primary_251_tree_changed": false,
+  "MIp_DCA_run": false,
+  "smallest_unrooted_split_containing_RosC_and_TylI_excluding_RosD": {
+    "size": 17,
+    "SH_like_support": "0.887",
+    "members": [
+      "RosC_H000002",
+      "RosC_H000003",
+      "RosC_H000004",
+      "RosC_H000005",
+      "RosC_H000006",
+      "RosC_H000007",
+      "RosC_H000008",
+      "RosC_H000009",
+      "RosC_H000010",
+      "RosC_H000011",
+      "RosC_H000012",
+      "RosC_H000013",
+      "RosC_H000014",
+      "RosC_H000015",
+      "RosC_H000018",
+      "RosC_REF_BAM35932.1",
+      "TylI_REF_AAA21341.1"
+    ]
+  },
+  "nearest_TylI": [
+    {
+      "sequence_id": "RosC_H000010",
+      "distance": 0.0
+    },
+    {
+      "sequence_id": "RosC_H000005",
+      "distance": 0.19086690899999997
+    },
+    {
+      "sequence_id": "RosC_H000007",
+      "distance": 0.27477639600000003
+    },
+    {
+      "sequence_id": "RosC_H000004",
+      "distance": 0.28269513599999996
+    },
+    {
+      "sequence_id": "RosC_H000008",
+      "distance": 0.287423746
+    }
+  ],
+  "support_note": "FastTree SH-like support; no bootstrap; no functional assignments",
+  "commands": [
+    [
+      "mafft",
+      "--localpair",
+      "--maxiterate",
+      "1000",
+      "--thread",
+      "2",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/functional_comparator/TylI_comparator_20261125/input252.faa"
+    ],
+    [
+      "/usr/bin/python3",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/toolkit_stage2_20261118/RosC_stage2_package/prepare_followup.py",
+      "tree-mask",
+      "--msa",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/functional_comparator/TylI_comparator_20261125/LINSI252.faa",
+      "--out",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/functional_comparator/TylI_comparator_20261125/tree_input"
+    ],
+    [
+      "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/tools/FastTree",
+      "-lg",
+      "-gamma",
+      "-seed",
+      "20261125",
+      "-log",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/functional_comparator/TylI_comparator_20261125/fasttree.log",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/rosc_project/coevolution/round2_alignment_phylogeny_20261124/functional_comparator/TylI_comparator_20261125/tree_input/RosC_RosD_tree_only.faa"
+    ]
+  ],
+  "completed_utc": "2026-11-25T01:31:02.960472+00:00",
+  "input_sha256": "9de261b7541a8365e3b62aaada328e2a173abd54093cf62dc9531010b7f85d46"
+}

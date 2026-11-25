@@ -1,0 +1,78 @@
+{
+  "status": "PASS_COMPLETED_ARTIFACTS_TREE_PENDING",
+  "verified_utc": "2026-11-25T01:51:57.529212+00:00",
+  "checks": [
+    {
+      "check": "frozen_stage1_unchanged",
+      "status": "PASS",
+      "files": 67
+    },
+    {
+      "check": "original_supplied_package_hashes",
+      "status": "PASS",
+      "files": 64
+    },
+    {
+      "check": "all_raw_sequences_preserved",
+      "status": "PASS",
+      "baseline": 250,
+      "with_RosD": 251,
+      "with_TylI": 252
+    },
+    {
+      "check": "diagnostic_projection_exact",
+      "status": "PASS",
+      "N": 250,
+      "L": 396
+    },
+    {
+      "check": "independent_integer_threshold_Neff",
+      "status": "PASS",
+      "Neff": 138.62795815295817,
+      "Neff_per_L": 0.35007060139635904
+    },
+    {
+      "check": "independent_tree_masks_and_projection",
+      "status": "PASS",
+      "trees": 2,
+      "L": 395
+    },
+    {
+      "check": "independent_residue_index_mapping",
+      "status": "PASS",
+      "positions": 405,
+      "L176_changed": 226
+    },
+    {
+      "check": "raw_context_download_hashes",
+      "status": "PASS",
+      "entries": 741
+    },
+    {
+      "check": "candidate_context_ids_and_translation_records",
+      "status": "PASS",
+      "verified": 248,
+      "unresolved": 1
+    },
+    {
+      "check": "integrated_review_complete_without_function_overclaim",
+      "status": "PASS",
+      "candidates": 249,
+      "context_priority": 9,
+      "priority_TylI_preferred": 7
+    },
+    {
+      "check": "exploratory_tree_leaves_and_lengths",
+      "status": "PASS",
+      "trees": 2
+    },
+    {
+      "check": "formal_tree_completed_and_reviewed",
+      "status": "PENDING",
+      "execution_status": "RESUMED_RUNNING"
+    }
+  ],
+  "script_sha256": "67270625e336459697ec26de6f2590c19a108d8c0a0265bf562c668eaf8c5ad5",
+  "biological_gate": "HOLD",
+  "MIp_DCA_status": "NOT_RUN"
+}
