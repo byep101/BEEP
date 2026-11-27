@@ -1,6 +1,6 @@
 ﻿# BEEP To-Do
 
-最終更新日: 2026-11-25
+最終更新日: 2026-11-27
 
 ## Phase 0: リポジトリ整理
 
@@ -60,7 +60,8 @@
 - [x] RosC: 同一250配列の L-INS-i 再アラインメント、残基索引による FG loop 感度確認、診断用 Neff 再計算を完了する。L176 は 226/250 配列で対応が変化。
 - [x] RosC: 全249候補のゲノム位置を調査し、248候補の代表 CDS と翻訳を検証する。残る1候補は IPG の位置情報なしとして明記する。
 - [x] RosC: TylI を近縁機能対照として追加し、全候補の比較表と探索樹を保存する。RosC偏好12、TylI偏好87、境界150。自動的な機能認定は行わない。
-- [ ] RosC: KC207・ACA25 と他の macrolide 途径の完全な近傍比較を進め、curated family と FG loop 対応を確定してから最終 Neff/MIp/DCA を検討する。第2段階の正式樹状態は run レポートで追跡する。
+- [x] RosC: 2026-11-27改訂計画に基づき、既存候補池の安定コア250×313で探索的MIp/DCA、同集合比較、九位点表、9VGM A鎖接触と3図を完成し、独立検証後に凍結する。Neff=118.608896、Neff/L=0.378942。DCAはROUNDING_ERROR、機能特異性はHOLD。入口は `rosc_project/coevolution/round1_scoring_freeze_20261127/README_FINAL.md`。
+- [ ] RosC第2輪: KC207・ACA25 と他の macrolide 途径の完全な近傍比較、curated family、FG loop/L176対応、最適化・正則化感度を検討する。首輪の探索的スコアとは分離し、第2段階の正式樹状態は既存runレポートで追跡する。
 
 ## Phase 5: 構造マッピング
 
@@ -78,6 +79,6 @@
 
 ## 現在の優先事項
 
-1. RosC は [第2段階レポート](rosc_project/coevolution/round2_alignment_phylogeny_20261124/README.md) の機能範囲・FG loop の未解決点を優先する。MpaDE_MpaD は共進化開始前に domain boundary を確認する。
+1. RosC の [首輪探索的結果](rosc_project/coevolution/round1_scoring_freeze_20261127/README_FINAL.md) は凍結済み。第2輪は機能範囲、FG loop/L176 と最適化感度を独立に検討する。MpaDE_MpaD は共進化開始前に domain boundary を確認する。
 2. TxtC は `coevolution/round1_pilot/` と `coevolution/round1_expanded_20261110/` を分けて保持する。Q8VS75/PDB numbering と AAW49320.1 BGC anchor の対応を保ち、expanded broad-P450 run の限界を README に明記する。
 3. TamI: MSA/MIp/DCA は完了（`tami_project/coevolution/`）。次は 6XA2/6XA3 への構造マッピングと DCA 最適化状態の再確認。

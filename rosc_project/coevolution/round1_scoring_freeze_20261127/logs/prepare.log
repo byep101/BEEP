@@ -1,0 +1,19 @@
+{
+  "N": 250,
+  "L": 313,
+  "Neff": 118.60889614771195,
+  "Neff_per_L": 0.3789421602163321,
+  "input_N": 250,
+  "input_L": 396,
+  "masked_reference_positions": 92,
+  "masked_source_columns": 83,
+  "static_stable_columns": 313,
+  "duplicates_removed": 0,
+  "filter_events": 0,
+  "iterations": 1,
+  "depth_status": "ADEQUATE_PROJECT_HEURISTIC",
+  "reference": "RosC_REF_BAM35932.1",
+  "weight_definition": "10*shared>=7*L and 5*identical>=4*shared; include self; w=1/neighbors",
+  "variable_definition": "at least two distinct non-gap amino acids",
+  "duplicate_policy": "reference first; otherwise earliest source FASTA record; iterate to stability"
+}
