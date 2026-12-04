@@ -4,7 +4,7 @@ BEEP (BGC-Heme Enzyme Evolution Project) は、生合成遺伝子クラスター
 
 本プロジェクトの目的は、BGC レベルの代謝経路情報、P450 配列の共進化シグナル、三次元構造情報、文献証拠を統合し、機能決定残基 Functional Determinant Residues (FDetR) を推定するための再利用可能な解析基盤を構築することである。
 
-最終更新日: 2026-11-27
+最終更新日: 2026-12-04
 
 ## 現在の進捗
 
@@ -13,7 +13,8 @@ BEEP (BGC-Heme Enzyme Evolution Project) は、生合成遺伝子クラスター
 - TxtC 共進化 round-one 拡張解析を 2026-11-10 に実行し、入力・QC・MIp/DCA・構造接触結果を `txtc_project/coevolution/round1_expanded_20261110/` に独立保存。これは broad-P450 の探索結果であり、TxtC-specific 結論ではなく、plmc も `MAXIMUMITERATION` で未収束扱い。
 - RosC 首輪探索的スコアリング: 既存候補池の安定コア250配列×313位置、Neff=118.608896、Neff/L=0.378942で MIp/DCA と9VGM構造接触解析を完了。Top20/50/100重複は7/16/32、Spearman=0.732965。DCA は `ROUNDING_ERROR` で未収束扱い、L176は対応不確実性により除外。RosC特異的な機能解釈は引き続き HOLD。独立検証と凍結状態は [首輪最終結果](rosc_project/coevolution/round1_scoring_freeze_20261127/README_FINAL.md) を参照。
 - RosC 第2段階: 同一250配列の再アラインメントと249候補のゲノム位置確認を実施し、248候補で CDS 翻訳一致を確認。系統樹とBGC証拠は [第2段階レポート](rosc_project/coevolution/round2_alignment_phylogeny_20261124/README.md) で独立追跡する。
-- 次段階: RosC の機能範囲、FG loop と最適化の未解決事項を第2輪で検討する。MpaDE_MpaD は domain 境界、TxtC は orthology/BGC context と DCA 最適化状態を再確認する。
+- MpaD 第1段階: 融合参考 52–501 の固定窓、E364/R367/C449、Pfam 37.0 の参照陽性対照を確認。UniProt の双ドメイン注釈21件から既知の別経路酵素 AndK を除いた補足モデルは8配列×446位置、Neff=4.166667、Neff/L=0.00934230で HOLD。MIp/DCA は未実行。RefSeq 主検索は結果取得待ちで、補足モデルと区別する。詳細は [MpaD 解析索引](mpade_mpad_project/coevolution/README.md)。
+- 次段階: RosC の機能範囲、FG loop と最適化の未解決事項を第2輪で検討する。MpaDE_MpaD は CYP631 単ドメイン候補と BGC 証拠による同源集拡張、TxtC は orthology/BGC context と DCA 最適化状態を再確認する。
 
 ## 現在の範囲
 
@@ -57,7 +58,7 @@ BEEP/
       round1_pilot/              # 8-sequence low-depth pipeline snapshot
       round1_expanded_20261110/  # exploratory broad-P450 analysis, separate from the pilot
   rosc_project/                    # coevolution/ に凍結 round 1 と第2段階復核
-  mpade_mpad_project/               # normalized project skeleton
+  mpade_mpad_project/               # MpaD 参照QC・補足MSA/Neff、RefSeq 主検索
   config/, scripts/, tests/, reports/
   backup/
 ```
@@ -128,6 +129,8 @@ MpaDE_MpaD は `metadata/core_bgc_p450_dataset_v0.1_master.csv` の v0.1 統合�
 - Domain architecture: N-terminal MpaD/CYP631B5 P450 + C-terminal MpaE Zn-dependent hydrolase/lactone synthase
 
 注意点: MpaDE_MpaD は一つの比較体系として記録する。後続解析では full-fusion numbering と P450-domain-only numbering を分けて扱う必要がある。
+
+2026-12-04 の補足解析は固定窓52–501に限定する。AndK除外後の8×446モデルは深度不足のため HOLD であり、MpaDの機能特異的スコアや融合ドメイン間共進化の結果ではない。Pfam envelopeは天然ドメイン境界の実験的決定とは区別する。
 
 ## 解析方針
 

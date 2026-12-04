@@ -1,0 +1,36 @@
+{
+  "source": "UniProtKB 2026_04; architecture annotation-selected supplementary pool",
+  "collected_date_JST": "2026-12-04",
+  "local_blast_command": [
+    "blastp",
+    "-query",
+    "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/supplement_uniprot_20261204/query.faa",
+    "-subject",
+    "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/supplement_uniprot_20261204/complete_sequences.faa",
+    "-evalue",
+    "1e-20",
+    "-seg",
+    "yes",
+    "-max_target_seqs",
+    "500",
+    "-dbsize",
+    "1000000000000",
+    "-outfmt",
+    "5"
+  ],
+  "local_blast_version": "blastp: 2.12.0+",
+  "note": "Fixed effective database size 1e12 is a declared local search parameter, not measured RefSeq size. Remote RefSeq cohort remains separate.",
+  "accession_policy": "UniProt accessions plus sequence versions in sequence_audit.tsv; no fabricated accession.version suffixes",
+  "input_pool": 21,
+  "local_blast_hits": 15,
+  "no_hit_at_declared_threshold": [
+    "A0A364NF87",
+    "A0A401KXV5",
+    "A0A4Z1PH51",
+    "A0A8H5NS38",
+    "A0A9P5HA58",
+    "A0ACC1SBC1"
+  ],
+  "started_utc": "2026-12-04T03:20:01.848432+00:00",
+  "adapter_sha256": "f7fe51cabf2edab96f70107cdd77756989d0fa3cf578040b56cb607fa9b61153"
+}
