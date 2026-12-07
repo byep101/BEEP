@@ -1,6 +1,6 @@
 ﻿# BEEP To-Do
 
-最終更新日: 2026-12-04
+最終更新日: 2026-12-07
 
 ## Phase 0: リポジトリ整理
 
@@ -53,6 +53,7 @@
 - [x] TamI: 最初の軽量 baseline として MIp/APC を実行する。80,200 pair。2026-10-20。
 - [x] TamI: DCA (plmc) を実行する。80,200 pair。最適化状態は `MINIMUMSTEP`（未収束扱い、`scores_generated_optimization_review`）。2026-10-20。
 - [ ] TamI: DCA の最適化状態を構造マッピング・BGC 証拠と併せて再確認する。MIp/DCA の top20 重複は 4/20、top50 は 10/50。
+- [x] TamI: 2026-12-07 構造検証で全75,137適格対を6XA2/6XA3にmappingし、配列間隔一致nullと3回のDCA診断を保存する。全診断ROUNDING_ERRORのため収束問題とBGC確認は継続。入口は `tami_project/coevolution/structure_validation_20261207/README.md`。
 - [x] TxtC: 拡張 broad-P450 set で探索的 Neff/MIp/DCA と構造接触解析を実行し、run を独立保存する。TxtC orthology 未確認、plmc は `MAXIMUMITERATION` のため biological conclusion には使わない。
 - [ ] TxtC: TxtC/TxtE paralog と BGC context を確認した curated homolog set を作り、Neff/MIp/DCA を再実行する。現行 broad-P450 run は curated ortholog set の代替にしない。
 - [ ] TamI: 新規追加配列の TamI orthology と BGC 近傍を確認する（現状は P450 注釈、数値 QC、motif のみ）。
@@ -69,7 +70,7 @@
 
 ## Phase 5: 構造マッピング
 
-- [ ] TamI の共進化スコアを 6XA2 と 6XA3 にマッピングする。
+- [x] TamI の共進化スコアを 6XA2 と 6XA3 にマッピングする。2026-12-07、両構造A鎖の全適格対、欠損座標、接触率、基質/Fe距離を記録。
 - [ ] TxtC の共進化スコアを Q8VS75/PDB numbering で 6F0B と 6F0C にマッピングする。
 - [ ] region、PDB availability、ligand/heme proximity、literature support を含む residue annotation table を作成する。
 - [ ] SRS、BC loop、FG loop、substrate channel、heme-proximal residues をどのように score 化するか決める。
@@ -85,4 +86,4 @@
 
 1. RosC の [首輪探索的結果](rosc_project/coevolution/round1_scoring_freeze_20261127/README_FINAL.md) は凍結済み。第2輪は機能範囲、FG loop/L176 と最適化感度を独立に検討する。MpaD は固定窓と参照QCを完了したが、[補足モデル](mpade_mpad_project/coevolution/README.md) は深度不足でHOLD。RefSeq主検索の取得とCYP631同源集の拡張を優先する。
 2. TxtC は `coevolution/round1_pilot/` と `coevolution/round1_expanded_20261110/` を分けて保持する。Q8VS75/PDB numbering と AAW49320.1 BGC anchor の対応を保ち、expanded broad-P450 run の限界を README に明記する。
-3. TamI: MSA/MIp/DCA は完了（`tami_project/coevolution/`）。次は 6XA2/6XA3 への構造マッピングと DCA 最適化状態の再確認。
+3. TamI: [構造検証とDCA再確認](tami_project/coevolution/structure_validation_20261207/README.md) を完了。次はDCAの数値安定性・収束条件とTamI orthology/BGC近傍の確認。H297–L321、T299–L399、およびDCA単独で回収したL295–I400を証拠付き候補として維持する。

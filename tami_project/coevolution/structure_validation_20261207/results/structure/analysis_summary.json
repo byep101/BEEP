@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-07",
+  "eligible_pairs": 75137,
+  "reference_length": 413,
+  "model_length": 401,
+  "N": 457,
+  "frozen_Neff": 190.19749270403068,
+  "shared_top50": 10,
+  "Spearman_MIp_DCA": 0.7210908539645999,
+  "null": {
+    "seed": 20261207,
+    "replicates": 10000,
+    "matching": "exact reference sequence separation",
+    "sampling": "without replacement within each separation stratum; evaluable eligible pair pool",
+    "inference": "structural enrichment conditional on this pool; not a phylogeny-aware MSA null or functional accuracy"
+  },
+  "structures": [
+    {
+      "pdb": "6XA2",
+      "native_mapped": 412,
+      "observed_native": 399,
+      "unresolved_native": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        172,
+        173,
+        174,
+        175,
+        412,
+        413
+      ],
+      "outside_native_construct": [
+        1
+      ],
+      "substrate_atoms": 28,
+      "heme_Fe_atoms": 1,
+      "cif_sha256": "2c04826330fe88b9f6ec3b5be3f1aaa9c51bcac5b66dc876e831eafb210719e6",
+      "native_sequence_mismatches": 0,
+      "mapping": "CIF polymer scheme -> reference 2..413 (6XA2), 2..412 (6XA3); exact amino-acid checks; author chain A fixed in advance",
+      "atom_policy": "model 1; occupancy>0; non-H/D; highest occupancy per atom, lexical altloc ties"
+    },
+    {
+      "pdb": "6XA3",
+      "native_mapped": 411,
+      "observed_native": 392,
+      "unresolved_native": [
+        42,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        412
+      ],
+      "outside_native_construct": [
+        1,
+        413
+      ],
+      "substrate_atoms": 0,
+      "heme_Fe_atoms": 1,
+      "cif_sha256": "1480c30d7f4a724a09ed6b080a0f5df0233096be05010968c5ec4776a95a88dc",
+      "native_sequence_mismatches": 0,
+      "mapping": "CIF polymer scheme -> reference 2..413 (6XA2), 2..412 (6XA3); exact amino-acid checks; author chain A fixed in advance",
+      "atom_policy": "model 1; occupancy>0; non-H/D; highest occupancy per atom, lexical altloc ties"
+    }
+  ],
+  "software": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "biopython": "1.84",
+    "matplotlib": "3.9.2"
+  }
+}

@@ -20,3 +20,5 @@ This folder contains the initial standardized dataset skeleton for TamI-tirandam
 TamI raw data collection for v0.1 is complete as of 2026-06-09. The current package includes MIBiG JSON, NCBI and UniProt FASTA files, RCSB PDB/mmCIF structure files, metadata CSV, literature note, data collection log, operation manual, and the 6.10 progress report.
 
 TamI v0.1 dataset is ready for use as the first benchmark system.
+
+The 2026-12-07 [structural validation and DCA review](coevolution/structure_validation_20261207/README.md) reproduces the supplied manual and maps all 75,137 eligible pairs to 6XA2/6XA3. Frozen DCA Top50 contacts are 31/50 in 6XA2 A; the ten shared Top50 pairs have 9/10 and 7/10 contacts in the two conformations. Three independent optimizer/regularization diagnostics remain unconverged. The original round-two inputs and scores are preserved.
