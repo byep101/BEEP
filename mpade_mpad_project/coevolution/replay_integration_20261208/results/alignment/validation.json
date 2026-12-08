@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "USalign_binary_sha256": "dc6624938b7800a4bded5a7bde837b84ca04e4c14c7006ee0bf8a8fb83236408",
+  "USalign_archive_sha256": "af5ad073c0f732de22e6dd62c5abf25b2cbad9c791d436fff32231c61576b7a3",
+  "source": "https://zhanggroup.org/US-align/bin/module/USalignLinux64.zip",
+  "commands": [
+    [
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/tools/USalign/USalign",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/structure/MpaD_CA.pdb",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/structure/TamI_CA.pdb",
+      "-mol",
+      "prot",
+      "-mm",
+      "0",
+      "-ter",
+      "2",
+      "-do",
+      "-m",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/alignment/MpaD_TamI_matrix.txt"
+    ],
+    [
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/tools/USalign/USalign",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/structure/MpaD_CA.pdb",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/structure/TxtC_CA.pdb",
+      "-mol",
+      "prot",
+      "-mm",
+      "0",
+      "-ter",
+      "2",
+      "-do",
+      "-m",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/alignment/MpaD_TxtC_matrix.txt"
+    ],
+    [
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/tools/USalign/USalign",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/structure/MpaD_CA.pdb",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/structure/RosC_CA.pdb",
+      "-mol",
+      "prot",
+      "-mm",
+      "0",
+      "-ter",
+      "2",
+      "-do",
+      "-m",
+      "/mnt/c/Users/31441/Desktop/work/BEEP/mpade_mpad_project/coevolution/replay_integration_20261208/results/alignment/MpaD_RosC_matrix.txt"
+    ]
+  ],
+  "transforms": {
+    "TamI": {
+      "rotation": [
+        [
+          0.5382171839,
+          0.1898103575,
+          -0.8211542432
+        ],
+        [
+          -0.4031364152,
+          -0.7976419453,
+          -0.4486071308
+        ],
+        [
+          -0.7401373478,
+          0.5724852445,
+          -0.3527851345
+        ]
+      ],
+      "translation": [
+        20.8335942633,
+        -34.7726953485,
+        99.2127291735
+      ],
+      "anchors": {
+        "364": 287,
+        "367": 290,
+        "449": 359
+      }
+    },
+    "TxtC": {
+      "rotation": [
+        [
+          -0.2360461428,
+          0.4801382126,
+          0.8448369756
+        ],
+        [
+          0.6854000904,
+          -0.5340384188,
+          0.4950047306
+        ],
+        [
+          0.6888460891,
+          0.6958952968,
+          -0.2030290655
+        ]
+      ],
+      "translation": [
+        -28.2208438903,
+        -8.4250082505,
+        -4.1048381445
+      ],
+      "anchors": {
+        "364": 272,
+        "367": 275,
+        "449": 344
+      }
+    },
+    "RosC": {
+      "rotation": [
+        [
+          0.4277676857,
+          -0.4602099579,
+          0.7779598973
+        ],
+        [
+          0.1299362546,
+          0.8830504002,
+          0.4509307713
+        ],
+        [
+          -0.8945006298,
+          -0.0918084172,
+          0.4375383843
+        ]
+      ],
+      "translation": [
+        74.6739126975,
+        136.7150991852,
+        89.7167016981
+      ],
+      "anchors": {
+        "364": 283,
+        "367": 286,
+        "449": 354
+      }
+    }
+  },
+  "CA_distance_recalculation_tolerance_A": 0.0006,
+  "export_policy": "CA-only PDB inputs rounded to 0.001 A; USalign printed distances checked against these exact inputs; mapping residuals then recalculated using native coordinates",
+  "local_fit_descriptor": "both endpoint CA residuals <=3 A is a descriptive filter, not a calibrated equivalence probability",
+  "scope": "sequence-independent core structural alignment; does not establish orthology, equivalent function, or mutation transferability"
+}

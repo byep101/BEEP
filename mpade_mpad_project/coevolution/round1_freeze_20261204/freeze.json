@@ -1,0 +1,80 @@
+{
+  "freeze_date_JST": "2026-12-04",
+  "source_commit": "f81f8bc1d284606eb7dde0c20e464160e5e11cf1",
+  "reference": "DAA35181.1",
+  "window_1based": [
+    52,
+    501
+  ],
+  "retrieved_refseq_hits": 500,
+  "refseq_default": {
+    "reference": "DAA35181.1",
+    "window": [
+      52,
+      501
+    ],
+    "query_sha256": "d3729482989a9b0bd3a8fb799813978ea2547f1ee6b67c92e182885768bae4e5",
+    "retrieved": 500,
+    "scope": "MpaD-like P450 core",
+    "N": 8,
+    "L": 445,
+    "Neff": 3.0,
+    "Neff_over_L": 0.006741573033707865,
+    "decision": "HOLD",
+    "reason": "Neff/L below 0.30",
+    "admitted_before_msa": 7,
+    "final_architecture_counts": {
+      "fusion": 7
+    }
+  },
+  "reviewed_union": {
+    "reference": "DAA35181.1",
+    "window": [
+      52,
+      501
+    ],
+    "query_sha256": "d3729482989a9b0bd3a8fb799813978ea2547f1ee6b67c92e182885768bae4e5",
+    "retrieved": 513,
+    "scope": "reviewed_union",
+    "N": 14,
+    "L": 446,
+    "Neff": 5.285714285714286,
+    "Neff_over_L": 0.01185137732222934,
+    "decision": "HOLD",
+    "reason": "Neff/L below 0.30",
+    "admitted_before_msa": 14,
+    "final_architecture_counts": {
+      "fusion": 12,
+      "D_only_candidate": 1
+    }
+  },
+  "fungal_p450_background": {
+    "reference": "DAA35181.1",
+    "window": [
+      52,
+      501
+    ],
+    "query_sha256": "d3729482989a9b0bd3a8fb799813978ea2547f1ee6b67c92e182885768bae4e5",
+    "retrieved": 500,
+    "scope": "fungal_p450_background",
+    "N": 480,
+    "L": 437,
+    "Neff": 191.99290283012127,
+    "Neff_over_L": 0.4393430270712157,
+    "decision": "GO",
+    "reason": "eligible for exploratory core scoring",
+    "admitted_before_msa": 488,
+    "final_architecture_counts": {
+      "D_only_candidate": 472,
+      "fusion": 7
+    }
+  },
+  "frozen_scope": "exploratory scores for broad fungal P450 background",
+  "MIp_DCA_reviewed_union": false,
+  "MIp_DCA_fungal_background": true,
+  "convergence_confirmed": false,
+  "background_validation": "background_validation.json",
+  "AFDB_source": "https://alphafold.ebi.ac.uk/entry/I7LRH3",
+  "third_party_coordinates": "AlphaFold Protein Structure Database, AF-I7LRH3-F1 model v6, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "next_round": "independent homolog evidence for MpaD-specific inference; external structural validation and optimizer sensitivity if needed"
+}

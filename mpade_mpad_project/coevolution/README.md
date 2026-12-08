@@ -1,18 +1,23 @@
 # MpaDE / MpaD 共进化分析
 
-2026-12-04：参考、固定版模型和补充批次分析已完成。已完成批次均为 **HOLD（独立信息不足）**；未生成 MIp/DCA。
+2026-12-08：已导入12月4日冻结结果，并完成复算包验收、完整MSA/权重复核、四体系表和结构叠合。**广义真菌P450背景可用于探索性比较；MpaD证据限定集仍为HOLD，DCA仍未确认收敛。**
 
-| 批次 | 来源与范围 | N | L | Neff | Neff/L | 判定 |
-| --- | --- | ---: | ---: | ---: | ---: | --- |
-| [UniProt，默认双域筛选（含 AndK）](supplement_uniprot_20261204/README.md) | 双域注释补充池 | 9 | 445 | 5.166667 | 0.01161049 | HOLD |
-| [UniProt，排除有异途径证据的 AndK](supplement_uniprot_reviewed_20261204/README.md) | 双域注释补充池 | 8 | 446 | 4.166667 | 0.00934230 | HOLD |
+| 数据集 | N × L | Neff | Neff/L | 判定 |
+| --- | ---: | ---: | ---: | --- |
+| refseq_default | 8 × 445 | 3.000000 | 0.00674157 | HOLD |
+| reviewed_union | 14 × 446 | 5.285714 | 0.01185138 | HOLD |
+| fungal_p450_background | 480 × 437 | 191.992903 | 0.43934303 | GO |
 
-RefSeq 主批次：尚未获得完整搜索结果，无有效阶段判定。RID `H4B37NZA014`，状态 `WAITING`，最后查询 UTC `2026-12-04T03:32:23.181328+00:00`。
+广义背景的两方法Top20/50/100交集为5/12/29；12对冻结Top50共识全部在复算中重现。AF v6中有7/12对预测接触；各方法自身Top50分别为MIp 12/50、DCA 24/50。这些分母分别报告。
 
-融合主参考 DAA35181.1 为 853 aa，固定比较窗口 52–501；E364、R367、C449 三个锚点不可放宽。Pfam 37.0 原始库已通过官方 MD5 和 gzip 校验；参考的 PF00067 envelope 33–494、PF00753 envelope 558–685，顺序与锚点阳性对照通过。HMM envelope 不等于完整天然域边界。
+- [本轮报告、图件、独立验证与复现命令](replay_integration_20261208/README.md)
+- [四体系完整统计表](replay_integration_20261208/results/four_system_summary.csv)
+- [十二对共识的跨体系结构对应](replay_integration_20261208/results/alignment/MpaD_consensus12_cross_system.csv)
+- [12月4日冻结目录](round1_freeze_20261204/README_FINAL.md)
+- [已完成RefSeq主批快照](round1_refseq_completed_20261204/README_FINAL.md)
 
-本轮最直接的限制是同源多样性。双域注释与序列相似性也不能证明 MPA 特异功能：AndK 是已发现的实例；自动注释的其他条目还需审查。
+`round1_stage1_01/`保留本地最初的等待历史；它不再代表最新进度。此前UniProt补充批及AndK排除版本也原样保留，见 [默认补充批](supplement_uniprot_20261204/README.md) 和 [AndK审查后补充批](supplement_uniprot_reviewed_20261204/README.md)。不要把8×446的旧补充集、8×445的RefSeq默认集、14×446的证据合并集与480×437的背景集混为一套模型。
 
-下一步先取回 RefSeq 主批次，核实单域候选的 CYP631 家族证据与 BGC 背景，按独立序列补样并在新运行目录重算。两个已定位的文献单域对照见 [CYP631 对照说明](../literature_notes/known_CYP631_controls_20261204/README.md)：TSTA_060710 / XP_002339966.1（CYP631B4），SNOG_06679 / XP_001797041.1（CYP631C2）。相同基因座的 EAT86510.2 不重复计数。
+融合参考DAA35181.1为853 aa，比较窗口52–501，锚点E364/R367/C449。所有MpaD评分坐标使用融合参考编号；437个模型列另行映射。没有对MpaE或P450–水解酶跨域耦合评分。
 
-原 ZIP 和未修改工具在 `toolkit_stage1_20261204/`。新增执行脚本在 `scripts/`，NCBI 联系邮箱只在 Git 忽略的本地文件中保存。手册仅作为方法背景；所有判定来自本地实际输出和独立复核。
+下一阶段是以CYP631家族和BGC证据补充独立同源，以及单独检查DCA数值终止。两个文献单域对照见 [CYP631说明](../literature_notes/known_CYP631_controls_20261204/README.md)。

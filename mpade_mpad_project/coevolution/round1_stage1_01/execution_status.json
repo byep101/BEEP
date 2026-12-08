@@ -1,6 +1,6 @@
 {
   "started_utc": "2026-12-04T03:00:57.503750+00:00",
-  "status": "PENDING_REMOTE_RESULT",
+  "status": "RESULTS_RECOVERED_FROM_FROZEN_COMMIT",
   "stages": [
     {
       "stage": "poll",
@@ -355,5 +355,9 @@
   "error": "TimeoutError('Search did not finish in 30 minutes; resume same RID')",
   "finished_utc": "2026-12-04T03:31:15.902862+00:00",
   "local_wait_limit_reached": true,
-  "server_search_cancelled": false
+  "server_search_cancelled": false,
+  "recovered_date_JST": "2026-12-08",
+  "recovered_commit": "af3583833e69d57dadb0af2d0d8fa8a385d22a8e",
+  "completed_snapshot": "../round1_refseq_completed_20261204",
+  "note": "Original local waiting logs retained; completed result verified from supplied bundle, not a new BLAST submission"
 }

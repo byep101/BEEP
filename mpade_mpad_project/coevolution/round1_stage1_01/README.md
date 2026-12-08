@@ -1,3 +1,5 @@
+> 2026-12-08更新：该RID的完成结果已从冻结提交恢复并独立核验。最新入口为[已完成RefSeq快照](../round1_refseq_completed_20261204/README_FINAL.md)和[整合报告](../replay_integration_20261208/README.md)。以下文字记录的是此前的本地等待历史。
+
 # RefSeq 主批次恢复记录
 
 本文件记录 2026-12-04 的恢复过程，**不是最终分析结果**。最新执行状态见 `execution_status.json`，最新服务端搜索状态见 `url_api/search_record.json`。如已生成，最终判定以 `analysis/decision.json` 和 `README_FINAL.md` 为准。

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": [
+    "supplied toolkit and ZIP are unchanged",
+    "all supplied-analysis SHA256SUMS match",
+    "reference Pfam domain control passes with exactly the same fixed profiles",
+    "all raw XML2 HSPs survive normalization; complete FASTA IDs/lengths match",
+    "N/L, reference projection, unique rows, coverage, occupancy, and all anchors pass",
+    "neighbor graph, individual weights, Neff, ratio and GO/HOLD independently recomputed"
+  ],
+  "retrieved": 500,
+  "architecture_counts": {
+    "D_only_candidate": 483,
+    "unresolved": 9,
+    "fusion": 8
+  },
+  "screen_counts": {
+    "unresolved_scope": 491,
+    "keep": 7,
+    "blast_qc": 2
+  },
+  "N": 8,
+  "L": 445,
+  "Neff": 3.0,
+  "Neff_over_L": 0.006741573033707865,
+  "decision": "HOLD"
+}

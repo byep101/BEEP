@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "source_hashes_verified": 19,
+  "N_weights": 480,
+  "L": 437,
+  "Neff": 191.99290283012127,
+  "Neff_over_L": 0.4393430270712157,
+  "all_pairs": 95266,
+  "eligible_pairs": 88080,
+  "Spearman_rho": 0.66589371464583,
+  "overlaps": {
+    "20": 5,
+    "50": 12,
+    "100": 29
+  },
+  "APC_max_absolute_error": 4.315354740214161e-10,
+  "MIp_arithmetic_max_absolute_error": 5.838898408825829e-10,
+  "frozen_consensus_preserved": 12,
+  "frozen_consensus_reported_contacts": 7,
+  "frozen_consensus_CN_max_delta": 1.6999999999996185e-05,
+  "optimizer_status": "ROUNDING_ERROR",
+  "actual_iterations": 83,
+  "optimizer_converged": false,
+  "independently_verified": [
+    "archive hashes",
+    "unique complete pair keys",
+    "finite scores",
+    "reference coordinates and residue letters",
+    "off-diagonal APC formula from raw MI matrix",
+    "same eligible pair space",
+    "stable score rankings and TopK intersections",
+    "external weight count and sum",
+    "optimizer log and status",
+    "all 12 supplied frozen consensus keys and replay ranks"
+  ],
+  "not_independently_verified": [
+    "MI weighted empirical frequencies without frozen MSA",
+    "neighbor graph and per-sequence weighting without frozen MSA",
+    "full frozen-versus-replay MIp/CN maximum differences without full frozen scores",
+    "frozen 480-sequence membership and metadata without frozen bundle"
+  ],
+  "source_claims_only": {
+    "frozen_summary": {
+      "rho": 0.6659394224694003,
+      "overlap": [
+        5,
+        12,
+        29
+      ]
+    },
+    "old_optimizer": {
+      "max_iterations": 100,
+      "actual_iterations": 82,
+      "termination_messages": [
+        "Gradient optimization: MINIMUMSTEP"
+      ],
+      "status": "MINIMUMSTEP",
+      "lambda_h": 0.01,
+      "lambda_e": 91.77,
+      "threads": 4,
+      "source": "debbiemarkslab/plmc@18c9e55e3bd2f14f4968be19a807b401996c929a",
+      "parameters_precision": "single; make all-openmp32",
+      "gap_mode": true,
+      "binary_sha256": "92be38207d3ec5e9d49a62da0c1b78fec4122e52759bf1691c69834e90368f6a"
+    },
+    "global_max_abs_MIp": 0.0,
+    "global_max_abs_CN": 5.199999999999996e-05
+  }
+}

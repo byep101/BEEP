@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "frozen_hashes_verified": 90,
+  "cohorts": {
+    "refseq_default": {
+      "N": 8,
+      "L": 445,
+      "Neff": 3.0,
+      "Neff_over_L": 0.006741573033707865,
+      "decision": "HOLD",
+      "architecture_counts": {
+        "fusion": 7
+      },
+      "all_neighbors_weights_projection_anchors_verified": true
+    },
+    "reviewed_union": {
+      "N": 14,
+      "L": 446,
+      "Neff": 5.285714285714286,
+      "Neff_over_L": 0.01185137732222934,
+      "decision": "HOLD",
+      "architecture_counts": {
+        "fusion": 12,
+        "D_only_candidate": 1
+      },
+      "all_neighbors_weights_projection_anchors_verified": true
+    },
+    "fungal_p450_background": {
+      "N": 480,
+      "L": 437,
+      "Neff": 191.99290283012127,
+      "Neff_over_L": 0.4393430270712157,
+      "decision": "GO",
+      "architecture_counts": {
+        "D_only_candidate": 472,
+        "fusion": 7
+      },
+      "all_neighbors_weights_projection_anchors_verified": true
+    }
+  },
+  "independently_recomputed_MI_pairs": 95266,
+  "MSA_MI_max_error_vs_rounded_frozen": {
+    "raw_MI": 4.883098370100925e-10,
+    "APC": 4.3224357426652205e-10,
+    "MIp": 4.999670122352029e-11
+  },
+  "frozen_replay_global_max_abs_MIp": 0.0,
+  "frozen_replay_global_max_abs_CN": 5.199999999999996e-05,
+  "frozen_eligible_pairs": 88080,
+  "frozen_Spearman_rho": 0.6659394224694003,
+  "frozen_topK_overlap": {
+    "20": 5,
+    "50": 12,
+    "100": 29
+  },
+  "scope": "broad fungal P450 background scores; MpaD evidence-limited cohort remains HOLD"
+}

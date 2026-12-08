@@ -1,6 +1,6 @@
 ﻿# BEEP To-Do
 
-最終更新日: 2026-12-07
+最終更新日: 2026-12-08
 
 ## Phase 0: リポジトリ整理
 
@@ -65,7 +65,9 @@
 - [ ] RosC第2輪: KC207・ACA25 と他の macrolide 途径の完全な近傍比較、curated family、FG loop/L176対応、最適化・正則化感度を検討する。首輪の探索的スコアとは分離し、第2段階の正式樹状態は既存runレポートで追跡する。
 - [x] MpaD: 融合参考52–501、E364/R367/C449、Pfam 37.0の参照ドメイン陽性対照を検証する。
 - [x] MpaD: UniProt双ドメイン注釈21件を別バッチで確認し、既知AndK除外前後のMSA/Neffを独立復核する。除外後は8×446、Neff=4.166667、Neff/L=0.00934230でHOLD。MIp/DCA未実行。
-- [ ] MpaD: 実行中のRefSeq主検索を同じRIDから取得し、正式な候補表・MSA・Neff判定を完成する。補足UniProtモデルで置き換えない。
+- [x] MpaD: 同じRIDのRefSeq500件と完成済み既定モデルを凍結bundleから回収し、accession.version・全長・MSA・重みを独立核証する。既定8×445、Neff=3、HOLD。
+- [x] MpaD: 証拠合併14×446（HOLD）と広義真菌P450背景480×437を区別し、全95,266対のMIp再計算、DCA全対差分、12対共識の再現性を核証する。最適化収束は未確認。
+- [x] MpaD: AF v6で12共識対と各方法Top100を再計算し、四体系50共識対の統計・幾何表、構造叠合と局所対応誤差を保存する。探索的な構造比較として扱う。
 - [ ] MpaD: CYP631B4/C2の文献対照、単ドメイン候補、BGC近傍を照合し、多様な独立同源を追加する。AndKなど別経路の機能証拠を新規review runで管理する。
 
 ## Phase 5: 構造マッピング
@@ -84,6 +86,6 @@
 
 ## 現在の優先事項
 
-1. RosC の [首輪探索的結果](rosc_project/coevolution/round1_scoring_freeze_20261127/README_FINAL.md) は凍結済み。第2輪は機能範囲、FG loop/L176 と最適化感度を独立に検討する。MpaD は固定窓と参照QCを完了したが、[補足モデル](mpade_mpad_project/coevolution/README.md) は深度不足でHOLD。RefSeq主検索の取得とCYP631同源集の拡張を優先する。
+1. RosC の [首輪探索的結果](rosc_project/coevolution/round1_scoring_freeze_20261127/README_FINAL.md) は凍結済み。第2輪は機能範囲、FG loop/L176 と最適化感度を独立に検討する。MpaDの[広義背景スコア・四体系比較](mpade_mpad_project/coevolution/replay_integration_20261208/README.md)は復核済み。次はCYP631/BGC証拠による機能範囲の確認・深度拡張と、別runでのDCA精度・線探索診断を優先する。
 2. TxtC は `coevolution/round1_pilot/` と `coevolution/round1_expanded_20261110/` を分けて保持する。Q8VS75/PDB numbering と AAW49320.1 BGC anchor の対応を保ち、expanded broad-P450 run の限界を README に明記する。
 3. TamI: [構造検証とDCA再確認](tami_project/coevolution/structure_validation_20261207/README.md) を完了。次はDCAの数値安定性・収束条件とTamI orthology/BGC近傍の確認。H297–L321、T299–L399、およびDCA単独で回収したL295–I400を証拠付き候補として維持する。
